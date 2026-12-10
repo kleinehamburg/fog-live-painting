@@ -33,6 +33,18 @@ test('API returns JSON contract and security headers', async () => {
   }
 });
 
+test('server exposes the static-compatible data path', async () => {
+  const { server, base } = await startServer();
+  try {
+    const response = await fetch(`${base}/data/fog.json`);
+    assert.equal(response.status, 200);
+    const payload = await response.json();
+    assert.ok(Array.isArray(payload.stations));
+  } finally {
+    await new Promise((resolve) => server.close(resolve));
+  }
+});
+
 test('server rejects path traversal', async () => {
   const { server, base } = await startServer();
   try {

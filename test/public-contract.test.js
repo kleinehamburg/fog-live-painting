@@ -21,6 +21,7 @@ test('renderer wires live data and interaction uniforms', async () => {
   ]);
   assert.match(renderer, /u_stationCount/);
   assert.match(renderer, /u_pollution/);
+  assert.match(main, /data\/fog\.json/);
   assert.match(main, /requestFullscreen/);
   assert.match(main, /pointerdown/);
   assert.match(fragment, /for \(int i = 0; i < 64; i\+\+\)/);

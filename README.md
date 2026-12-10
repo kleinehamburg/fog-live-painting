@@ -24,6 +24,22 @@ http://127.0.0.1:4173
 PORT=8080 HOST=0.0.0.0 node server/index.js
 ```
 
+## 公网版本
+
+作品部署在 GitHub Pages：
+
+```text
+https://kleinehamburg.github.io/fog-live-painting/
+```
+
+GitHub Actions 每 10 分钟抓取并提交一份新的实时空气快照，随后自动发布到 GitHub Pages。即使抓取暂时失败，也会保留最后一次成功数据。
+
+源码仓库：
+
+```text
+https://github.com/kleinehamburg/fog-live-painting
+```
+
 ## 数据来源
 
 默认使用中国环境监测总站「全国城市空气质量实时发布」公开接口：

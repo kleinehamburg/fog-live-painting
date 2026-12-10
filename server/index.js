@@ -57,7 +57,7 @@ export function createAppServer({
       return;
     }
 
-    if (pathname === '/api/fog') {
+    if (pathname === '/api/fog' || pathname === '/data/fog.json') {
       if (req.method !== 'GET') {
         res.writeHead(405, { Allow: 'GET' });
         res.end('Method Not Allowed');

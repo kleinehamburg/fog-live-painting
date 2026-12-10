@@ -8,6 +8,7 @@ const fogCanvas = document.querySelector('#fog');
 const fallbackCanvas = document.querySelector('#fallback');
 const hud = createHud(stage);
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const DATA_URL = new URL('./data/fog.json', document.baseURI);
 
 let renderer = null;
 let fallback = null;
@@ -35,7 +36,7 @@ async function loadFogData() {
   if (fetchPending) return;
   fetchPending = true;
   try {
-    const response = await fetch('/api/fog', {
+    const response = await fetch(`${DATA_URL.href}?t=${Date.now()}`, {
       cache: 'no-store',
       signal: AbortSignal.timeout(12_000)
     });
