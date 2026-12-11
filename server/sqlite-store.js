@@ -114,7 +114,7 @@ export function createStore({ databasePath }) {
     latestDeviceParticipant(deviceHash, since = 0) {
       const row = db.prepare(`
         SELECT * FROM participants
-        WHERE device_hash = ? AND joined_at >= ?
+        WHERE device_hash = ? AND joined_at > ?
         ORDER BY joined_at DESC, id DESC LIMIT 1
       `).get(deviceHash, since);
       return participantFromRow(row);
@@ -122,7 +122,7 @@ export function createStore({ databasePath }) {
 
     countIpJoinsSince(ipHash, since) {
       const row = db.prepare(`
-        SELECT COUNT(*) AS count FROM participants WHERE ip_hash = ? AND joined_at >= ?
+        SELECT COUNT(*) AS count FROM participants WHERE ip_hash = ? AND joined_at > ?
       `).get(ipHash, since);
       return Number(row.count);
     },
