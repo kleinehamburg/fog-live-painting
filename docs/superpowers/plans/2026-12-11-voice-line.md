@@ -631,10 +631,10 @@ export function createStore({ databasePath }) {
       return findParticipant.get(Number(result.lastInsertRowid));
     },
     latestDeviceParticipant(deviceHash, since = 0) {
-      return db.prepare('SELECT * FROM participants WHERE device_hash = ? AND joined_at >= ? ORDER BY joined_at DESC, id DESC LIMIT 1').get(deviceHash, since) || null;
+      return db.prepare('SELECT * FROM participants WHERE device_hash = ? AND joined_at > ? ORDER BY joined_at DESC, id DESC LIMIT 1').get(deviceHash, since) || null;
     },
     countIpJoinsSince(ipHash, since) {
-      return db.prepare('SELECT COUNT(*) AS count FROM participants WHERE ip_hash = ? AND joined_at >= ?').get(ipHash, since).count;
+      return db.prepare('SELECT COUNT(*) AS count FROM participants WHERE ip_hash = ? AND joined_at > ?').get(ipHash, since).count;
     },
     createSession({ participantId, joinedAt }) {
       const result = db.prepare('INSERT INTO sessions (participant_id, status, joined_at) VALUES (?, ?, ?)').run(participantId, 'queued', joinedAt);
