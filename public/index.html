@@ -9,17 +9,34 @@
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <main class="stage">
+  <main class="stage" id="stage">
     <canvas id="drawing" aria-label="由所有参与者声音共同绘制的共享画布"></canvas>
     <div class="paper-grain" aria-hidden="true"></div>
+    <div class="edge-light" aria-hidden="true"></div>
+
     <header class="identity">
       <h1>声迹</h1>
       <p>VOICE TRACE · A SHARED SOUND DRAWING</p>
     </header>
+
     <aside class="room-ui" aria-live="polite">
       <p id="status">连接作品…</p>
-      <button id="join" type="button" disabled>参与创作</button>
+      <div class="meter" id="meter" hidden aria-hidden="true">
+        <span id="meter-fill"></span>
+      </div>
+      <div class="actions">
+        <button id="join" class="button" type="button" disabled>参与创作</button>
+        <button id="finish" class="button button-quiet" type="button" hidden>完成本次</button>
+        <button id="retry" class="button button-quiet" type="button" hidden>重试麦克风</button>
+      </div>
+      <label class="sim-toggle" id="sim-toggle" hidden>
+        <input id="simulate" type="checkbox">
+        <span>模拟声音</span>
+      </label>
+      <p class="hint" id="hint">对着麦克风说话、唱歌或制造声音</p>
     </aside>
+
+    <div class="rotate-hint">将设备横向放置，以完整观看画布</div>
   </main>
   <noscript>请启用 JavaScript 以参与《声迹》。</noscript>
   <script type="module" src="./app.js"></script>
