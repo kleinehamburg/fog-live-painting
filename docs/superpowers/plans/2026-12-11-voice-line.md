@@ -545,7 +545,7 @@ test('persists participants, sessions and points across reopen', async () => {
   store.close();
 
   store = createStore({ databasePath });
-  assert.equal(store.latestDeviceParticipant('dev', 5000).cooldownUntil, 2000);
+  assert.equal(store.latestDeviceParticipant('dev', 0).cooldownUntil, 2000);
   assert.equal(store.activeSession().tokenHash, 'hash');
   assert.deepEqual(store.lastPoint(), {
     sessionId: session.id, seq: 0, x: 900, y: 500, width: 8, hue: 210, lightness: 40, saturation: 70, alpha: 0.8
