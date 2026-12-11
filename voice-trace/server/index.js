@@ -42,6 +42,7 @@ timer.unref?.();
 
 function shutdown() {
   clearInterval(timer);
+  hub.close();
   server.close(() => {
     store.close();
     process.exit(0);

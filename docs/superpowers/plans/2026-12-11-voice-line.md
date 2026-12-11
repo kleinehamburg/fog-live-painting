@@ -93,7 +93,7 @@ voice-trace/
 - Produces: `serveStatic(req, res, {rootDir, publicDir, log}): Promise<void>`
 - Produces: `createHttpServer({rootDir, room, store, log}): http.Server`，Task 6 在此函数上增加 API。
 
-- [ ] **Step 1: Write the failing static server tests**
+- [x] **Step 1: Write the failing static server tests**
 
 ```js
 // voice-trace/test/static-server.test.js
@@ -119,12 +119,12 @@ test('rejects traversal and malformed paths', () => {
 });
 ```
 
-- [ ] **Step 2: Run the test to verify it fails**
+- [x] **Step 2: Run the test to verify it fails**
 
 Run: `cd voice-trace && node --test test/static-server.test.js`  
 Expected: FAIL because `server/static-server.js` does not exist.
 
-- [ ] **Step 3: Create the project and static server**
+- [x] **Step 3: Create the project and static server**
 
 ```json
 // voice-trace/package.json
@@ -350,7 +350,7 @@ resize();
 document.querySelector('#status').textContent = '画布已就绪';
 ```
 
-- [ ] **Step 4: Run tests and smoke-test the page**
+- [x] **Step 4: Run tests and smoke-test the page**
 
 Run: `cd voice-trace && node --test test/static-server.test.js`  
 Expected: PASS all 3 tests.
@@ -358,7 +358,7 @@ Expected: PASS all 3 tests.
 Run: `cd voice-trace && node server/index.js`  
 Open `http://127.0.0.1:4173` and verify a 16:9 warm-white canvas, title and disabled participation button render without console errors.
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add voice-trace/package.json voice-trace/.gitignore voice-trace/server voice-trace/public voice-trace/test/static-server.test.js
@@ -380,7 +380,7 @@ git commit -m "feat: scaffold voice trace static artwork"
 - `feature: {level, pitch, centroid, flux, voiced}`
 - `Point: {x, y, width, hue, lightness, saturation, alpha}`
 
-- [ ] **Step 1: Write the failing trace engine tests**
+- [x] **Step 1: Write the failing trace engine tests**
 
 ```js
 // voice-trace/test/trace-engine.test.js
@@ -435,12 +435,12 @@ test('points reflect at every boundary and remain inside the margins', () => {
 });
 ```
 
-- [ ] **Step 2: Run the test to verify it fails**
+- [x] **Step 2: Run the test to verify it fails**
 
 Run: `cd voice-trace && node --test test/trace-engine.test.js`  
 Expected: FAIL because `server/trace-engine.js` does not exist.
 
-- [ ] **Step 3: Implement the trace engine**
+- [x] **Step 3: Implement the trace engine**
 
 ```js
 // voice-trace/server/trace-engine.js
@@ -499,12 +499,12 @@ export function advanceTrace(previous, feature) {
 }
 ```
 
-- [ ] **Step 4: Run the trace tests**
+- [x] **Step 4: Run the trace tests**
 
 Run: `cd voice-trace && node --test test/trace-engine.test.js`  
 Expected: PASS all 5 tests.
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add voice-trace/server/trace-engine.js voice-trace/test/trace-engine.test.js
@@ -523,7 +523,7 @@ git commit -m "feat: map voice features to reflected trace geometry"
 - Produces: `createStore({databasePath}): Store`
 - Store methods: `addParticipant`, `latestDeviceParticipant`, `countIpJoinsSince`, `createSession`, `latestDeviceSession`, `activeSession`, `queuedSessions`, `startSession`, `touchSession`, `finishSession`, `appendPoint`, `allPoints`, `lastPoint`, `healthCheck`, `close`.
 
-- [ ] **Step 1: Write the failing SQLite store tests**
+- [x] **Step 1: Write the failing SQLite store tests**
 
 ```js
 // voice-trace/test/sqlite-store.test.js
@@ -566,12 +566,12 @@ test('counts IP participation inside a rolling window only', async () => {
 });
 ```
 
-- [ ] **Step 2: Run the test to verify it fails**
+- [x] **Step 2: Run the test to verify it fails**
 
 Run: `cd voice-trace && node --test test/sqlite-store.test.js`  
 Expected: FAIL because `server/sqlite-store.js` does not exist.
 
-- [ ] **Step 3: Implement the store and schema**
+- [x] **Step 3: Implement the store and schema**
 
 ```js
 // voice-trace/server/sqlite-store.js
@@ -682,12 +682,12 @@ export function createStore({ databasePath }) {
 }
 ```
 
-- [ ] **Step 4: Run the store tests**
+- [x] **Step 4: Run the store tests**
 
 Run: `cd voice-trace && node --test test/sqlite-store.test.js`  
 Expected: PASS both tests.
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add voice-trace/server/sqlite-store.js voice-trace/test/sqlite-store.test.js
@@ -712,7 +712,7 @@ git commit -m "feat: persist room state in sqlite"
 - Produces: `createEligibility({store, cooldownMs=86400000, maxIpHits=3}): {check({deviceHash, ipHash, now}): Eligibility}`
 - `Eligibility: {eligible: true} | {eligible: false, reason: 'device-cooldown'|'ip-limit', retryAt: number}`
 
-- [ ] **Step 1: Write the failing security and eligibility tests**
+- [x] **Step 1: Write the failing security and eligibility tests**
 
 ```js
 // voice-trace/test/security-eligibility.test.js
@@ -770,12 +770,12 @@ test('limits an IP hash to three participants in 24 hours', async () => {
 });
 ```
 
-- [ ] **Step 2: Run the test to verify it fails**
+- [x] **Step 2: Run the test to verify it fails**
 
 Run: `cd voice-trace && node --test test/security-eligibility.test.js`  
 Expected: FAIL because both server modules do not exist.
 
-- [ ] **Step 3: Implement security and eligibility**
+- [x] **Step 3: Implement security and eligibility**
 
 ```js
 // voice-trace/server/security.js
@@ -843,12 +843,12 @@ export function createEligibility({ store, cooldownMs = DAY_MS, maxIpHits = 3 })
 }
 ```
 
-- [ ] **Step 4: Run the tests**
+- [x] **Step 4: Run the tests**
 
 Run: `cd voice-trace && node --test test/security-eligibility.test.js`  
 Expected: PASS all 5 tests.
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add voice-trace/server/security.js voice-trace/server/eligibility.js voice-trace/test/security-eligibility.test.js
@@ -869,7 +869,7 @@ git commit -m "feat: enforce signed device and ip participation limits"
 - `snapshot(): {serverTime, canvas, room, points, lastPoint}`
 - `join({deviceId, ipHash}): {viewer}`；当用户立即获得画笔时，`viewer.sessionToken` 存在。
 
-- [ ] **Step 1: Write the failing room service tests**
+- [x] **Step 1: Write the failing room service tests**
 
 ```js
 // voice-trace/test/room-service.test.js
@@ -974,12 +974,12 @@ test('heartbeat timeout releases the brush while silence does not', async () => 
 });
 ```
 
-- [ ] **Step 2: Run the test to verify it fails**
+- [x] **Step 2: Run the test to verify it fails**
 
 Run: `cd voice-trace && node --test test/room-service.test.js`  
 Expected: FAIL because `server/room-service.js` does not exist.
 
-- [ ] **Step 3: Implement the room service**
+- [x] **Step 3: Implement the room service**
 
 ```js
 // voice-trace/server/room-service.js
@@ -1152,12 +1152,12 @@ export function createRoomService({
 }
 ```
 
-- [ ] **Step 4: Run the room service tests**
+- [x] **Step 4: Run the room service tests**
 
 Run: `cd voice-trace && node --test test/room-service.test.js`  
 Expected: PASS all 4 tests.
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add voice-trace/server/room-service.js voice-trace/test/room-service.test.js
@@ -1182,7 +1182,7 @@ git commit -m "feat: add authoritative shared drawing room"
 - `POST /api/heartbeat` body: `{token}`
 - `POST /api/finish` body: `{token}`
 
-- [ ] **Step 1: Write the failing HTTP API tests**
+- [x] **Step 1: Write the failing HTTP API tests**
 
 ```js
 // voice-trace/test/http-app.test.js
@@ -1270,12 +1270,12 @@ test('rejects cross-origin writes and oversized feature batches', async () => {
 });
 ```
 
-- [ ] **Step 2: Run the test to verify it fails**
+- [x] **Step 2: Run the test to verify it fails**
 
 Run: `cd voice-trace && node --test test/http-app.test.js`  
 Expected: FAIL because the API routes and SSE hub do not exist.
 
-- [ ] **Step 3: Implement SSE hub**
+- [x] **Step 3: Implement SSE hub**
 
 ```js
 // voice-trace/server/sse-hub.js
@@ -1316,7 +1316,7 @@ export function createSseHub({ heartbeatMs = 15000 } = {}) {
 }
 ```
 
-- [ ] **Step 4: Replace `http-app.js` with the complete API**
+- [x] **Step 4: Replace `http-app.js` with the complete API**
 
 The server must:
 
@@ -1458,7 +1458,7 @@ catch { throw Object.assign(new Error('invalid json'), { status: 400 }); }
 
 Errors map `error.status || (error.code === 'NOT_ACTIVE' ? 409 : 500)` and never expose stack traces.
 
-- [ ] **Step 5: Wire runtime services in `server/index.js`**
+- [x] **Step 5: Wire runtime services in `server/index.js`**
 
 Use these runtime defaults:
 
@@ -1491,12 +1491,12 @@ server.on('close', () => { clearInterval(timer); hub.close(); store.close(); });
 
 `createHttpServer` must use the injected `hub` when provided; otherwise it creates its own hub for tests. Log startup address and database path without IP or user data.
 
-- [ ] **Step 6: Run API and existing tests**
+- [x] **Step 6: Run API and existing tests**
 
 Run: `cd voice-trace && node --test test/http-app.test.js test/room-service.test.js test/sqlite-store.test.js`  
 Expected: PASS all tests.
 
-- [ ] **Step 7: Commit**
+- [x] **Step 7: Commit**
 
 ```bash
 git add voice-trace/server/http-app.js voice-trace/server/sse-hub.js voice-trace/server/index.js voice-trace/test/http-app.test.js
@@ -1520,7 +1520,7 @@ git commit -m "feat: expose shared room over http and sse"
 - Produces: `createDrawingView(canvas): {setPoints(points), addPoint(point), setTip(tip), clear()}`
 - Produces: `createRoomClient({onState, onPoint, onRoom, onError}): {start, refresh, join, sendFeatures, heartbeat, finish, close}`
 
-- [ ] **Step 1: Write the failing drawing data test**
+- [x] **Step 1: Write the failing drawing data test**
 
 ```js
 // voice-trace/test/drawing-data.test.js
@@ -1539,12 +1539,12 @@ test('orders history by session and sequence and removes duplicates', () => {
 });
 ```
 
-- [ ] **Step 2: Run the test to verify it fails**
+- [x] **Step 2: Run the test to verify it fails**
 
 Run: `cd voice-trace && node --test test/drawing-data.test.js`  
 Expected: FAIL because `public/drawing-view.js` does not exist.
 
-- [ ] **Step 3: Implement the drawing view and room client**
+- [x] **Step 3: Implement the drawing view and room client**
 
 `drawing-view.js` must:
 
@@ -1687,7 +1687,7 @@ export function createRoomClient({ onState, onPoint, onRoom, onError }) {
 }
 ```
 
-- [ ] **Step 4: Wire view and state presentation in `app.js`**
+- [x] **Step 4: Wire view and state presentation in `app.js`**
 
 `app.js` must:
 
@@ -1700,14 +1700,14 @@ export function createRoomClient({ onState, onPoint, onRoom, onError }) {
 - Format cooldown using `Intl.DateTimeFormat('zh-CN', { dateStyle: 'medium', timeStyle: 'short' })`.
 - Show `第 N 位等待` for queue and `剩余 60 秒` for active.
 
-- [ ] **Step 5: Run tests and browser sync check**
+- [x] **Step 5: Run tests and browser sync check**
 
 Run: `cd voice-trace && node --test test/drawing-data.test.js test/http-app.test.js`  
 Expected: PASS.
 
 Run two browser tabs against `node server/index.js`; use two devices or dev mode in Task 8 and verify a confirmed point in one tab appears in the other through SSE without reload.
 
-- [ ] **Step 6: Commit**
+- [x] **Step 6: Commit**
 
 ```bash
 git add voice-trace/public voice-trace/test/drawing-data.test.js
@@ -1731,7 +1731,7 @@ git commit -m "feat: render and synchronize shared drawing history"
 - Produces: `createAudioAnalyzer({onFeature, onError}): {start(): Promise<void>, stop(): void}`
 - Produces: `createSimulator({onFeature}): {start(), stop()}`
 
-- [ ] **Step 1: Write the failing audio analyzer tests**
+- [x] **Step 1: Write the failing audio analyzer tests**
 
 ```js
 // voice-trace/test/audio-analyzer.test.js
@@ -1785,12 +1785,12 @@ test('spectral change produces positive flux', () => {
 });
 ```
 
-- [ ] **Step 2: Run the test to verify it fails**
+- [x] **Step 2: Run the test to verify it fails**
 
 Run: `cd voice-trace && node --test test/audio-analyzer.test.js`  
 Expected: FAIL because `public/audio-analyzer.js` does not exist.
 
-- [ ] **Step 3: Implement pure feature analysis**
+- [x] **Step 3: Implement pure feature analysis**
 
 ```js
 // voice-trace/public/audio-analyzer.js
@@ -1872,7 +1872,7 @@ stream = await navigator.mediaDevices.getUserMedia({
 
 Use `AnalyserNode` with `fftSize = 4096`, `smoothingTimeConstant = 0.55`. Analyze on `requestAnimationFrame`, but emit at most once per 80ms. On stop, stop tracks and close AudioContext.
 
-- [ ] **Step 4: Implement simulator and participation UI**
+- [x] **Step 4: Implement simulator and participation UI**
 
 `simulator.js` generates a deterministic voice-like sequence:
 
@@ -1913,7 +1913,7 @@ Participation behavior in `app.js`:
 - On mic error, show a visible retry button and keep the page in watching mode.
 - In `DEV_MODE`, show a `模拟声音` toggle and a `结束本次` button; in production, show only `结束本次`.
 
-- [ ] **Step 5: Run tests and perform manual microphone test**
+- [x] **Step 5: Run tests and perform manual microphone test**
 
 Run: `cd voice-trace && node --test test/audio-analyzer.test.js test/trace-engine.test.js`  
 Expected: PASS all tests.
@@ -1921,7 +1921,7 @@ Expected: PASS all tests.
 Run: `cd voice-trace && DEV_MODE=1 IP_HASH_SECRET=local-secret node server/index.js`  
 Open two tabs with `?dev=1`. Draw with the simulator in one tab, verify the second tab receives a continuous line; switch to real microphone and verify volume, pitch and timbre produce visible changes.
 
-- [ ] **Step 6: Commit**
+- [x] **Step 6: Commit**
 
 ```bash
 git add voice-trace/public voice-trace/test/audio-analyzer.test.js
@@ -1945,7 +1945,7 @@ git commit -m "feat: add microphone analysis and participant controls"
 - Produces: `GET /api/health` returning `{ok: true}` while the database is writable.
 - Produces: Docker runtime command `node server/index.js`, volume `/data`, port `4173`.
 
-- [ ] **Step 1: Write the failing end-to-end acceptance test**
+- [x] **Step 1: Write the failing end-to-end acceptance test**
 
 ```js
 // voice-trace/test/acceptance.test.js
@@ -1998,12 +1998,12 @@ test('two participants create one continuous persisted artwork', async () => {
 });
 ```
 
-- [ ] **Step 2: Run the acceptance test to verify it fails or exposes continuity bugs**
+- [x] **Step 2: Run the acceptance test to verify it fails or exposes continuity bugs**
 
 Run: `cd voice-trace && node --test test/acceptance.test.js`  
 Expected: FAIL until the second stroke starts from the persisted last point and the snapshot restores all three points.
 
-- [ ] **Step 3: Add deployment files and participant-facing copy**
+- [x] **Step 3: Add deployment files and participant-facing copy**
 
 `.env.example`:
 
@@ -2070,7 +2070,7 @@ node --test
 
 Update root `README.md` with a short section linking `voice-trace/README.md` and explaining that it is a separate second artwork.
 
-- [ ] **Step 4: Polish visual states and accessibility**
+- [x] **Step 4: Polish visual states and accessibility**
 
 Apply these exact UI requirements:
 
@@ -2082,7 +2082,7 @@ Apply these exact UI requirements:
 - On viewport aspect ratios narrower than 4:3, show the 16:9 stage at maximum width and a short rotate-device hint outside the canvas.
 - Never overlay the active tip indicator with the status controls.
 
-- [ ] **Step 5: Run the full test suite and manual acceptance**
+- [x] **Step 5: Run the full test suite and manual acceptance**
 
 Run: `cd voice-trace && node --test`  
 Expected: PASS every test file.
@@ -2100,7 +2100,7 @@ Run the full checklist:
 9. Restart the server and confirm the artwork, completed sessions and cooldown data remain.
 10. Visit `/api/health` and confirm `{ "ok": true }`.
 
-- [ ] **Step 6: Commit**
+- [x] **Step 6: Commit**
 
 ```bash
 git add README.md voice-trace/.env.example voice-trace/Dockerfile voice-trace/README.md voice-trace/public voice-trace/test/acceptance.test.js

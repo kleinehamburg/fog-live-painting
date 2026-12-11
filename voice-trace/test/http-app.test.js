@@ -7,20 +7,24 @@ import { createStore } from '../server/sqlite-store.js';
 import { createEligibility } from '../server/eligibility.js';
 import { createRoomService } from '../server/room-service.js';
 import { createHttpServer } from '../server/http-app.js';
+import { createSseHub } from '../server/sse-hub.js';
 
 async function startApp() {
   const dir = await mkdtemp(path.join(tmpdir(), 'voice-trace-'));
   const store = createStore({ databasePath: path.join(dir, 'room.sqlite') });
+  const hub = createSseHub({ heartbeatMs: 100000 });
   const room = createRoomService({
     store,
     eligibility: createEligibility({ store }),
     now: () => 1000,
-    tokenFactory: () => 'token'
+    tokenFactory: () => 'token',
+    onEvent: (event, payload) => hub.broadcast(event, payload)
   });
   const server = createHttpServer({
     rootDir: path.resolve('.'),
     room,
     store,
+    hub,
     cookieSecret: 'test-secret',
     ipHashSecret: 'ip-secret',
     log: () => {}
@@ -82,6 +86,53 @@ test('features require the active token and valid feature shape', async () => {
     const body = await response.json();
     assert.equal(body.accepted, 1);
   } finally {
+    await app.close();
+  }
+});
+
+test('SSE emits the initial snapshot and live points', async () => {
+  const app = await startApp();
+  const controller = new AbortController();
+  try {
+    let response = await fetch(`${app.base}/api/join`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Origin: app.base },
+      body: '{}'
+    });
+    const { viewer } = await response.json();
+    const cookie = response.headers.get('set-cookie').split(';')[0];
+    response = await fetch(`${app.base}/api/events`, {
+      headers: { Cookie: cookie },
+      signal: controller.signal
+    });
+    assert.equal(response.status, 200);
+    assert.match(response.headers.get('content-type'), /text\/event-stream/);
+    const reader = response.body.getReader();
+    const decoder = new TextDecoder();
+    let buffer = '';
+
+    async function readUntil(marker) {
+      while (!buffer.includes(marker)) {
+        const { value, done } = await reader.read();
+        if (done) throw new Error(`stream ended before ${marker}`);
+        buffer += decoder.decode(value, { stream: true });
+      }
+    }
+
+    await readUntil('event: snapshot');
+    await fetch(`${app.base}/api/features`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Origin: app.base },
+      body: JSON.stringify({
+        token: viewer.sessionToken,
+        features: [{ level: 0.8, pitch: 0.4, centroid: 0.5, flux: 0.1, voiced: true }]
+      })
+    });
+    await readUntil('event: point');
+    assert.match(buffer, /"sessionId":1/);
+    await reader.cancel();
+  } finally {
+    controller.abort();
     await app.close();
   }
 });
