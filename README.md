@@ -128,4 +128,6 @@ public/
 
 《声迹》是一件公网多人共同创作的声音绘画。参与者通过声音让彩色线条在 16:9 白色画布上生长；同一时刻只有一位创作者，所有历史轨迹持续累积，下一位从上一笔终点继续。
 
-源码、运行方式、Render 公网部署步骤见 [voice-trace/README.md](./voice-trace/README.md)。仓库根目录的 `render.yaml` 已加入独立的 `voice-trace` 服务配置。
+公网作品：https://voice-trace-orkt.onrender.com
+
+源码、运行方式、Render 公网部署步骤见 [voice-trace/README.md](./voice-trace/README.md)。正式 Render 服务从 `voice-trace-render` 部署分支构建。

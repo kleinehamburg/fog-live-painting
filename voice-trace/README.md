@@ -1,5 +1,7 @@
 # 声迹 / VOICE TRACE
 
+**公网作品：** https://voice-trace-orkt.onrender.com
+
 一件由公网参与者的声音共同绘制的作品。每位参与者拥有 60 秒创作时间，同一设备每 24 小时最多参与一次。同一时刻只有一支画笔，其他观众实时观看并在队伍中等待。
 
 ## 创作规则
@@ -25,7 +27,7 @@ DEV_MODE=1 IP_HASH_SECRET=local-secret COOKIE_SECRET=local-cookie node server/in
 
 ## Render 公网部署
 
-仓库根目录的 `render.yaml` 已包含 `voice-trace` 服务，配置为新加坡区、Node 24、1GB 持久化磁盘，并将磁盘挂载到 `/data`。
+正式部署使用 GitHub 的 `voice-trace-render` 分支。该分支根目录的 `render.yaml` 配置为新加坡区、Node 24、1GB 持久化磁盘，并将磁盘挂载到 `/data`。
 
 1. 在 Render 控制台选择 **New → Blueprint**，连接本仓库。
 2. 确认 `voice-trace` 服务使用 Starter 或更高实例；持久化磁盘不能使用免费实例。
