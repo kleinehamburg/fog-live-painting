@@ -13,3 +13,33 @@ services:
         value: 0.0.0.0
       - key: NODE_ENV
         value: production
+
+  - type: web
+    name: voice-trace
+    runtime: node
+    plan: starter
+    region: singapore
+    rootDir: voice-trace
+    buildCommand: npm install --omit=dev --no-audit --no-fund
+    startCommand: node server/index.js
+    healthCheckPath: /api/health
+    autoDeploy: true
+    disk:
+      name: voice-trace-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /data
+      - key: TRUST_PROXY
+        value: 1
+      - key: DEV_MODE
+        value: 0
+      - key: IP_HASH_SECRET
+        generateValue: true
+      - key: COOKIE_SECRET
+        generateValue: true

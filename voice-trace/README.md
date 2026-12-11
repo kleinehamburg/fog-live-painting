@@ -23,6 +23,19 @@ DEV_MODE=1 IP_HASH_SECRET=local-secret COOKIE_SECRET=local-cookie node server/in
 
 公网麦克风访问要求 HTTPS；`localhost` 是浏览器的安全例外。
 
+## Render 公网部署
+
+仓库根目录的 `render.yaml` 已包含 `voice-trace` 服务，配置为新加坡区、Node 24、1GB 持久化磁盘，并将磁盘挂载到 `/data`。
+
+1. 在 Render 控制台选择 **New → Blueprint**，连接本仓库。
+2. 确认 `voice-trace` 服务使用 Starter 或更高实例；持久化磁盘不能使用免费实例。
+3. Render 会根据 Blueprint 自动生成 `IP_HASH_SECRET` 与 `COOKIE_SECRET`，不需要手动填写。
+4. 首次部署完成后，使用 Render 提供的 `https://...onrender.com` 地址访问。
+5. 检查 `https://你的域名/api/health` 返回 `{ "ok": true }`。
+6. 首次上线后重启一次服务，确认画布仍然存在，以验证磁盘已正确挂载。
+
+持久化磁盘会让服务重新部署时保留 SQLite 文件；SSE 是普通 HTTP 长连接，Render Node 服务可以直接支持。公网麦克风必须通过 HTTPS 使用。
+
 ## 公网部署
 
 作品需要带持久化磁盘的 Node 主机，GitHub Pages 等纯静态托管无法保存共享画布、队列和冷却状态。
