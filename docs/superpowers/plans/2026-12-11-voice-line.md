@@ -966,7 +966,7 @@ test('heartbeat timeout releases the brush while silence does not', async () => 
   assert.equal(room.viewerState('a').status, 'active');
   clock.advance(1500);
   room.tick();
-  assert.equal(room.viewerState('a').status, 'finished');
+  assert.equal(room.viewerState('a').status, 'cooldown');
   assert.equal(room.viewerState('b').status, 'active');
   assert.ok(a.viewer.sessionToken);
   store.close();
