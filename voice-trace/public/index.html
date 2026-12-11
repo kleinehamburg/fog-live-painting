@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f1ea">
+  <meta name="description" content="《声迹》是一件由所有人的声音共同绘制的实时作品。">
+  <title>声迹 · VOICE TRACE</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="drawing" aria-label="由所有参与者声音共同绘制的共享画布"></canvas>
+    <div class="paper-grain" aria-hidden="true"></div>
+    <header class="identity">
+      <h1>声迹</h1>
+      <p>VOICE TRACE · A SHARED SOUND DRAWING</p>
+    </header>
+    <aside class="room-ui" aria-live="polite">
+      <p id="status">连接作品…</p>
+      <button id="join" type="button" disabled>参与创作</button>
+    </aside>
+  </main>
+  <noscript>请启用 JavaScript 以参与《声迹》。</noscript>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
