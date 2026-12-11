@@ -1,0 +1,14 @@
+{
+  "name": "voice-trace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A shared voice-drawn public artwork.",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
