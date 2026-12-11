@@ -61,6 +61,12 @@ export function createDrawingView(canvas) {
     context.restore();
   }
 
+  function syncDebugState() {
+    canvas.dataset.pointCount = String(history.length);
+    canvas.dataset.lastSession = String(currentTip?.sessionId ?? '');
+    canvas.dataset.lastSeq = String(currentTip?.seq ?? '');
+  }
+
   function redraw() {
     context.clearRect(0, 0, 1920, 1080);
     let last = null;
@@ -70,6 +76,7 @@ export function createDrawingView(canvas) {
     }
     previous = last;
     if (currentTip) drawTip(currentTip);
+    syncDebugState();
   }
 
   function resize() {
@@ -97,11 +104,13 @@ export function createDrawingView(canvas) {
     previous = point;
     currentTip = point;
     drawTip(point);
+    syncDebugState();
   }
 
   function setTip(tip) {
     currentTip = tip;
     if (tip) drawTip(tip);
+    syncDebugState();
   }
 
   new ResizeObserver(resize).observe(canvas);
