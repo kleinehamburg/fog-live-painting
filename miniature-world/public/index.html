@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#eee7d8">
+    <title>Mirror City · A Reported American Day</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="stage">
+      <section class="frame" id="world-frame" aria-label="Mirror City, a flat ink-wash American urban map">
+        <canvas id="world-canvas" width="1920" height="1080" aria-label="A flat Chinese ink-wash urban map of a fictional American city">
+          This browser cannot draw the Mirror City canvas. Please use a modern browser with Canvas 2D support.
+        </canvas>
+
+        <header class="topbar" id="main-ui">
+          <div class="brand">
+            <p class="brand-kicker">Flat ink-wash urban map · A reported American day</p>
+            <h1>MIRROR CITY</h1>
+            <p class="brand-en">A WORLD SEEN THROUGH ANOTHER LENS</p>
+            <div class="profile-chips">
+              <span>Lens: Chinese media</span>
+              <span>Subject: The United States</span>
+            </div>
+          </div>
+          <div class="top-actions">
+            <span class="status-pill is-loading" id="status-pill" aria-live="polite">
+              <i aria-hidden="true"></i>
+              <span id="status-text">Reading today's U.S. reports</span>
+            </span>
+            <button class="icon-button" id="pause-button" type="button" aria-label="Pause scene">Pause</button>
+            <button class="icon-button" id="hide-button" type="button" aria-label="Hide interface">Hide interface</button>
+            <button class="icon-button" id="fullscreen-button" type="button" aria-label="Enter fullscreen">Fullscreen</button>
+          </div>
+        </header>
+
+        <div class="loading-overlay" id="loading-overlay" aria-live="polite">
+          <div class="loading-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <p>Brushing the city from today's reports</p>
+          <small>Ink, streets and civic life are being translated from the source perspective.</small>
+        </div>
+
+        <button class="story-strip" id="story-strip" type="button" aria-label="View the source evidence and spatial translation">
+          <span class="story-meta">
+            <small id="source-name">Loading source</small>
+            <span class="source-language">Source text · Chinese</span>
+            <span class="theme-tag" id="theme-tag">Generating</span>
+          </span>
+          <span class="story-headline" id="headline">Reading today's mirror city…</span>
+          <span class="story-more">View evidence <b>＋</b></span>
+        </button>
+
+        <button class="dissolve-button" id="dissolve-button" type="button">
+          <span>DISSOLVE &amp; REINTERPRET</span>
+          <small>Ink bleed + fireworks · same report, new city</small>
+        </button>
+
+        <aside class="details-panel" id="details-panel" aria-hidden="true" aria-labelledby="detail-title">
+          <button class="close-button" id="close-details" type="button" aria-label="Close source and translation details">×</button>
+          <p class="detail-eyebrow">Source evidence / Spatial translation</p>
+          <div class="source-language-block">
+            <span class="source-language">Source text · Chinese</span>
+            <h2 id="detail-title">Loading report</h2>
+            <p class="detail-summary" id="detail-summary"></p>
+          </div>
+
+          <div class="source-line">
+            <span id="detail-source">Source</span>
+            <span id="detail-date">Date</span>
+          </div>
+
+          <div class="translation-card">
+            <span>Translated into</span>
+            <strong id="detail-theme">—</strong>
+            <p class="district-line" id="detail-district">—</p>
+            <p id="reasoning-text">Waiting for matched terms.</p>
+          </div>
+
+          <section class="scene-output" aria-labelledby="scene-output-title">
+            <h3 id="scene-output-title">What appears in the city</h3>
+            <p class="output-line"><span>Buildings</span><b id="output-buildings">—</b></p>
+            <p class="output-line"><span>People</span><b id="output-people">—</b></p>
+            <p class="output-line"><span>Traffic</span><b id="output-traffic">—</b></p>
+            <p class="output-line"><span>Activities</span><b id="output-activities">—</b></p>
+          </section>
+
+          <p class="disclaimer">This is an artistic translation of a reported perspective, not an objective representation of the United States.</p>
+          <a class="article-link" id="article-link" href="#" target="_blank" rel="noopener noreferrer">View source report ↗</a>
+
+          <div class="panel-actions">
+            <button class="primary-button" id="refresh-button" type="button">Regenerate from today's reports</button>
+            <button class="secondary-button" id="demo-button" type="button">Show demonstration city</button>
+          </div>
+        </aside>
+
+        <button class="restore-ui" id="restore-ui" type="button">Show interface</button>
+        <div class="tooltip" id="tooltip" role="status" aria-hidden="true"></div>
+        <div class="controls-hint" id="controls-hint">Drag to pan · Scroll to zoom · Space to pause · H to hide · D to dissolve</div>
+        <div class="toast" id="status-message" role="status" aria-live="polite"></div>
+      </section>
+
+      <footer class="under-caption">
+        <span>Reported perspective, brushed as a city.</span>
+        <span>MIRROR CITY · FLAT INK-WASH URBAN MAP</span>
+      </footer>
+    </main>
+
+    <script type="module" src="/main.js?v=8"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "miniature-world",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A daily news-driven hand-drawn miniature world.",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

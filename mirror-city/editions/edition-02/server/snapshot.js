@@ -1,0 +1,2 @@
+const URL_OK=(v)=>!v||/^https?:\/\//.test(v);
+export function validateSnapshot(v){return Boolean(v&&v.version===1&&v.edition==='edition-02'&&['live','cached','demo'].includes(v.status)&&v.lens==='U.S. mainstream media'&&v.subject==='China'&&v.visualStyle==='abstract-expressionist-drip-map'&&v.renderMode==='flat-2d'&&v.dissolveStyle==='paint-splash-cover'&&v.uiLanguage==='en'&&v.article?.title&&URL_OK(v.article.url)&&v.theme?.label&&Array.isArray(v.theme.colorField)&&Number.isInteger(v.seed))?{ok:true,snapshot:v}:{ok:false,error:'INVALID_SNAPSHOT'};}

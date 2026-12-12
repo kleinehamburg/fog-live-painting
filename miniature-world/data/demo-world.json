@@ -1,0 +1,72 @@
+{
+  "version": 3,
+  "status": "demo",
+  "day": "2026-12-12",
+  "lens": "Chinese media",
+  "subject": "United States",
+  "cityProfile": "meridian-composite-us",
+  "visualStyle": "chinese-ink-urban-map",
+  "dissolveStyle": "ink-fireworks",
+  "contentLanguage": "zh-CN",
+  "uiLanguage": "en",
+  "generatedAt": "2026-12-12T00:00:00.000Z",
+  "fetchedAt": null,
+  "source": {
+    "name": "Mirror City demo",
+    "url": "",
+    "publishedAt": null
+  },
+  "article": {
+    "title": "演示：中国媒体中的美国一日",
+    "summary": "当前没有可用的美国相关报道，正在展示明确标注的生成演示城市。",
+    "url": ""
+  },
+  "theme": {
+    "id": "federal-hearing",
+    "label": "Federal Hearing",
+    "category": "politics",
+    "district": "Meridian Federal District",
+    "hero": "hearing-hall",
+    "palette": [
+      "#4b4a45",
+      "#7f877f",
+      "#d8d3c7",
+      "#9d3e33"
+    ],
+    "supporting": [
+      "courthouse",
+      "media-plaza",
+      "security-perimeter",
+      "transit-station"
+    ],
+    "people": [
+      "official",
+      "journalist",
+      "lawyer",
+      "resident"
+    ],
+    "traffic": [
+      "black-sedan",
+      "bus",
+      "news-van"
+    ],
+    "activities": [
+      "hearing",
+      "press-standup",
+      "commuting",
+      "community-meeting"
+    ],
+    "motif": [
+      "column",
+      "microphone"
+    ]
+  },
+  "reasoning": {
+    "matchedTitleTerms": [],
+    "matchedSummaryTerms": [],
+    "categoryScore": 0,
+    "fallback": true
+  },
+  "seed": 28173542,
+  "renderMode": "flat-2d"
+}

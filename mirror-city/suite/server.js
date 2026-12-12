@@ -1,0 +1,39 @@
+import { createServer } from 'node:http';
+import { readFile } from 'node:fs/promises';
+import { extname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { EDITIONS } from '../core/edition-registry.js';
+const root = fileURLToPath(new URL('./public/', import.meta.url));
+const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8' };
+const publicEditions = EDITIONS.map((edition) => ({
+  ...edition,
+  url: edition.number === 1
+    ? process.env.EDITION_01_URL || 'http://127.0.0.1:4318/'
+    : edition.number === 2
+      ? process.env.EDITION_02_URL || 'http://127.0.0.1:4319/'
+      : null
+}));
+const frameSources = [...new Set(publicEditions.filter((edition) => edition.url).map((edition) => new URL(edition.url).origin))].join(' ');
+const server = createServer(async (req, res) => {
+  try {
+    const url = new URL(req.url, 'http://127.0.0.1');
+    const headers = {
+      'X-Content-Type-Options': 'nosniff',
+      'Content-Security-Policy': `default-src 'self'; script-src 'self'; style-src 'self'; frame-src ${frameSources}; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'`
+    };
+    if (url.pathname === '/api/editions') {
+      res.writeHead(200, { ...headers, 'content-type': 'application/json; charset=utf-8' });
+      res.end(JSON.stringify(publicEditions));
+      return;
+    }
+    const rel = url.pathname === '/' ? 'index.html' : url.pathname.replace(/^\/+/, '');
+    const body = await readFile(root + rel);
+    res.writeHead(200, { ...headers, 'content-type': MIME[extname(rel)] || 'application/octet-stream' });
+    res.end(body);
+  } catch {
+    res.writeHead(404);
+    res.end('Not found');
+  }
+});
+const port = Number(process.env.PORT || 4320);
+server.listen(port, process.env.HOST || '127.0.0.1', () => console.log(`Mirror City suite running on port ${port}`));

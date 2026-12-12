@@ -1,0 +1,1 @@
+import{createEdition02Service}from'./world-service.js';import{startServer}from'./static-server.js';const service=createEdition02Service({dataDir:new URL('../data/',import.meta.url)});await service.init();await startServer({service,publicDir:new URL('../public/',import.meta.url)});console.log('Drip Mirror running at http://127.0.0.1:4319');service.refresh();
