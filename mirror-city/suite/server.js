@@ -7,7 +7,11 @@ const root = fileURLToPath(new URL('./public/', import.meta.url));
 const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8' };
 const publicEditions = EDITIONS.map((edition) => ({
   ...edition,
-  url: edition.number === 1 ? process.env.EDITION_01_URL || 'http://127.0.0.1:4318/' : null
+  url: edition.number === 1
+    ? process.env.EDITION_01_URL || 'http://127.0.0.1:4318/'
+    : edition.number === 2
+      ? process.env.EDITION_02_URL || 'http://127.0.0.1:4319/'
+      : null
 }));
 const frameSources = [...new Set(publicEditions.filter((edition) => edition.url).map((edition) => new URL(edition.url).origin))].join(' ');
 const server = createServer(async (req, res) => {

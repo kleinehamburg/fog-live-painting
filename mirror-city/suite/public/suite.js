@@ -72,6 +72,59 @@ function drawCombinedThumbnail(context) {
   context.stroke();
 }
 
+function drawLanternSymphonyThumbnail(context) {
+  context.save();
+  context.beginPath();
+  context.rect(0, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#9f2f24';
+  context.fillRect(0, 0, 47, 94);
+  context.strokeStyle = '#e4b34c';
+  context.lineWidth = 4;
+  context.beginPath();
+  context.moveTo(4, 48);
+  context.bezierCurveTo(15, 22, 31, 28, 46, 48);
+  context.bezierCurveTo(30, 68, 15, 73, 4, 48);
+  context.stroke();
+  context.fillStyle = '#f0d78e';
+  context.beginPath();
+  context.arc(34, 43, 3, 0, Math.PI * 2);
+  context.fill();
+  context.restore();
+
+  context.save();
+  context.beginPath();
+  context.rect(47, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#e9e1cf';
+  context.fillRect(47, 0, 47, 94);
+  context.strokeStyle = '#6e6758';
+  context.lineWidth = 1;
+  for (let line = 0; line < 5; line += 1) {
+    context.beginPath();
+    context.moveTo(50, 30 + line * 7);
+    context.lineTo(92, 30 + line * 7);
+    context.stroke();
+  }
+  context.fillStyle = '#c5a34f';
+  context.beginPath();
+  context.arc(74, 46, 5, 0, Math.PI * 2);
+  context.fill();
+  context.strokeStyle = '#8d3038';
+  context.beginPath();
+  context.moveTo(74, 46);
+  context.lineTo(74, 64);
+  context.stroke();
+  context.restore();
+
+  context.strokeStyle = '#24262266';
+  context.lineWidth = 1;
+  context.beginPath();
+  context.moveTo(47, 0);
+  context.lineTo(47, 94);
+  context.stroke();
+}
+
 function render() {
   const rect = ring.getBoundingClientRect();
   const positions = positionLenses({
@@ -93,6 +146,8 @@ function render() {
     const context = canvas.getContext('2d');
     if (edition.number === 1) {
       drawCombinedThumbnail(context);
+    } else if (edition.number === 2) {
+      drawLanternSymphonyThumbnail(context);
     } else {
       context.fillStyle = '#e9e2d6';
       context.fillRect(0, 0, 94, 94);
