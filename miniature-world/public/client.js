@@ -16,13 +16,13 @@ async function requestJson(url, options) {
 }
 
 export function getWorld() {
-  return requestJson('/api/world');
+  return requestJson('./api/world');
 }
 
 export function refreshWorld() {
-  return requestJson('/api/refresh', { method: 'POST' });
+  return requestJson('./api/refresh', { method: 'POST' });
 }
 
 export function getDemo() {
-  return requestJson('/api/world?demo=1');
+  return requestJson('./api/world?demo=1');
 }

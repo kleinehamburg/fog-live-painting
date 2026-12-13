@@ -23,5 +23,6 @@ test('page exposes canvas, details, controls and module entry', () => {
   assert.match(html, /id="refresh-button"/);
   assert.match(html, /id="demo-button"/);
   assert.match(html, /id="details-panel"/);
-  assert.match(html, /type="module"[^>]+src="\/main\.js(?:\?[^\"]+)?"/);
+  assert.match(html, /type="module"[^>]+src="\.\/main\.js(?:\?[^\"]+)?"/);
+  assert.match(html, /href="\.\/styles\.css"/);
 });
