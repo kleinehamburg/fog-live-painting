@@ -1,6 +1,7 @@
 import { hashString } from '../../../../shared/deterministic.js';
 import { planFishLanternScene } from './planner.js';
 import { drawFishLanternScene } from './renderer.js';
+import { createRippleState, drawRippleDissolve, sampleRippleState } from './ripple.js';
 
 const canvas = document.querySelector('#canvas');
 const ctx = canvas.getContext('2d');
@@ -13,9 +14,11 @@ let paused = false;
 let time = 0;
 let last = performance.now();
 let introStarted = performance.now();
-let fade = 0;
 let replay = 0;
 let dissolving = false;
+let rippleState = null;
+let dissolveSource = null;
+let dissolveStarted = 0;
 
 function setStatus(status) {
   $('status').textContent = status === 'live' ? 'LIVE' : status === 'cached' ? 'CACHED' : 'DEMO';
@@ -50,24 +53,12 @@ async function api(path, options) {
   return response.json();
 }
 
-async function regenerate() {
-  if (dissolving || !snapshot) return;
-  dissolving = true;
-  $('dissolve').disabled = true;
-  $('dissolve').firstElementChild.textContent = 'RIPPLING…';
-  const started = performance.now();
-  await new Promise((resolve) => {
-    const step = (now) => {
-      fade = Math.min(1, (now - started) / 900);
-      if (fade < 1) requestAnimationFrame(step);
-      else resolve();
-    };
-    requestAnimationFrame(step);
-  });
+function finishDissolve() {
   replay += 1;
   scene = planFishLanternScene({ ...snapshot, seed: hashString(`${snapshot.seed}:${snapshot.theme.id}:${replay}`) });
   introStarted = performance.now();
-  fade = 0;
+  rippleState = null;
+  dissolveSource = null;
   dissolving = false;
   $('dissolve').disabled = false;
   $('dissolve').firstElementChild.textContent = 'DISSOLVE & REINTERPRET';
@@ -76,19 +67,33 @@ async function regenerate() {
   setTimeout(() => $('toast').classList.remove('show'), 2400);
 }
 
+function regenerate() {
+  if (dissolving || !snapshot) return;
+  dissolving = true;
+  $('dissolve').disabled = true;
+  $('dissolve').firstElementChild.textContent = 'RIPPLING…';
+  dissolveSource = document.createElement('canvas');
+  dissolveSource.width = 1920;
+  dissolveSource.height = 1080;
+  dissolveSource.getContext('2d').drawImage(canvas, 0, 0);
+  rippleState = createRippleState(snapshot.seed, 1920, 1080);
+  dissolveStarted = performance.now();
+}
+
 function render(now) {
   const delta = paused ? 0 : Math.min(0.05, (now - last) / 1000);
   last = now;
   time += delta;
   const intro = Math.min(1, (now - introStarted) / 2200);
   if (scene) {
-    drawFishLanternScene(ctx, scene, { time, intro });
-    if (fade > 0) {
-      ctx.save();
-      ctx.globalAlpha = Math.min(0.92, fade);
-      ctx.fillStyle = '#f1d9a5';
-      ctx.fillRect(0, 0, 1920, 1080);
-      ctx.restore();
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (dissolving && rippleState && dissolveSource) {
+      const duration = reducedMotion ? 900 : 4200;
+      const progress = Math.min(1, (now - dissolveStarted) / duration);
+      drawRippleDissolve(ctx, rippleState, sampleRippleState(rippleState, progress, { reducedMotion }), dissolveSource);
+      if (progress >= 1) finishDissolve();
+    } else {
+      drawFishLanternScene(ctx, scene, { time, intro });
     }
   }
   requestAnimationFrame(render);
