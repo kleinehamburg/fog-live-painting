@@ -1,13 +1,12 @@
 export const EDITIONS = [
-  { id: 'edition-01', number: 1, title: 'Ink Mirror', lens: 'Chinese media', subject: 'United States', port: 4318, status: 'active', visualStyle: 'chinese-ink-urban-map', dissolveStyle: 'ink-fireworks' },
-  { id: 'edition-02', number: 2, title: 'Drip Mirror', lens: 'U.S. mainstream media', subject: 'China', port: 4319, status: 'active', visualStyle: 'abstract-expressionist-drip-map', dissolveStyle: 'paint-splash-cover' },
-  ...Array.from({ length: 8 }, (_, index) => ({
-    id: `edition-${String(index + 3).padStart(2, '0')}`,
-    number: index + 3,
-    title: `Reserved Lens ${index + 3}`,
+  { id: 'edition-01', number: 1, title: 'Dual Mirror', lens: 'Two-way political lens', subject: 'United States / China', port: 4318, status: 'active', visualStyle: 'ink-and-drip dual map', dissolveStyle: 'ink fireworks and paint rain' },
+  ...Array.from({ length: 9 }, (_, index) => ({
+    id: `edition-${String(index + 2).padStart(2, '0')}`,
+    number: index + 2,
+    title: `Reserved Lens ${index + 2}`,
     lens: 'Reserved lens',
     subject: 'Reserved subject',
-    port: 4321 + index,
+    port: 4319 + index,
     status: 'coming-soon',
     visualStyle: 'reserved',
     dissolveStyle: 'reserved'

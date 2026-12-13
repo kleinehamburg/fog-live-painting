@@ -1,6 +1,135 @@
-import{positionLenses}from'/geometry.js';
-let editions=[],selected=0,rotation=-90,pointer=null;const ring=document.querySelector('#lens-ring'),frame=document.querySelector('#edition-frame');
-async function init(){editions=await(await fetch('/api/editions')).json();render();select(0)}
-function select(index){if(editions[index].status!=='active')return;selected=index;const e=editions[index];frame.src=e.url;document.querySelector('#lens').textContent=`Lens: ${e.lens}`;document.querySelector('#subject').textContent=`Subject: ${e.subject}`;document.querySelector('#editionNo').textContent=`EDITION ${String(e.number).padStart(2,'0')}`;document.querySelector('#editionTitle').textContent=e.title;document.querySelector('#editionStyle').textContent=e.visualStyle.replaceAll('-',' ');render()}
-function render(){const rect=ring.getBoundingClientRect();const cx=rect.width/2,cy=rect.height/2;const pos=positionLenses({count:editions.length,rotation,radiusX:rect.width*.46,radiusY:rect.height*.45,centerX:cx,centerY:cy});ring.innerHTML='';editions.forEach((e,i)=>{const b=document.createElement('button');b.className=`lens ${i===selected?'active':''} ${e.status==='coming-soon'?'soon':''}`;b.style.left=pos[i].x+'px';b.style.top=pos[i].y+'px';const c=document.createElement('canvas');c.width=c.height=94;const x=c.getContext('2d');x.fillStyle=e.number===1?'#ded6c6':'#e9e2d6';x.fillRect(0,0,94,94);if(e.number===1){x.strokeStyle='#4a4d47';x.lineWidth=4;for(let k=0;k<7;k++){x.beginPath();x.moveTo(8,16+k*10);x.bezierCurveTo(30,5+k*8,55,30+k*3,86,12+k*11);x.stroke()}}else if(e.number===2){[['#171816',10,10],['#8a4036',50,15],['#bd7d3f',20,55],['#61787d',55,55]].forEach(([col,x0,y0])=>{x.strokeStyle=col;x.lineWidth=3;x.beginPath();x.moveTo(x0,y0);x.bezierCurveTo(x0+25,y0-20,x0+40,y0+35,x0+60,y0+12);x.stroke()})}else{x.strokeStyle='#888';x.lineWidth=2;x.beginPath();x.arc(47,47,28,0,Math.PI*2);x.stroke()}b.appendChild(c);const s=document.createElement('span');s.textContent=e.status==='active'?String(e.number).padStart(2,'0'):'COMING SOON';b.appendChild(s);b.setAttribute('aria-label',`${e.title}, ${e.lens}, ${e.subject}, ${e.status}`);b.onclick=()=>select(i);ring.appendChild(b)})}
-window.addEventListener('resize',render);document.addEventListener('pointerdown',e=>{pointer=e.clientX});document.addEventListener('pointerup',e=>{if(pointer===null)return;const d=e.clientX-pointer;if(Math.abs(d)>35){const step=d<0?1:-1;selected=(selected+step+editions.length)%editions.length;rotation+=step*36;select(selected)}pointer=null});window.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowDown'){rotation+=36;selected=(selected+1)%10;select(selected)}if(e.key==='ArrowLeft'||e.key==='ArrowUp'){rotation-=36;selected=(selected+9)%10;select(selected)}if(e.key==='Enter')select(selected)});init();
+import { positionLenses } from '/geometry.js';
+
+let editions = [];
+let selected = 0;
+let rotation = -90;
+let pointer = null;
+
+const ring = document.querySelector('#lens-ring');
+const frame = document.querySelector('#edition-frame');
+
+async function init() {
+  editions = await (await fetch('/api/editions')).json();
+  select(0);
+}
+
+function select(index) {
+  selected = index;
+  const edition = editions[index];
+  if (edition.status === 'active' && frame.dataset.src !== edition.url) {
+    frame.src = edition.url;
+    frame.dataset.src = edition.url;
+  }
+  document.querySelector('#lens').textContent = `Lens: ${edition.lens}`;
+  document.querySelector('#subject').textContent = `Subject: ${edition.subject}`;
+  document.querySelector('#editionNo').textContent = `EDITION ${String(edition.number).padStart(2, '0')}`;
+  document.querySelector('#editionTitle').textContent = edition.title;
+  document.querySelector('#editionStyle').textContent = edition.status === 'active'
+    ? edition.visualStyle.replaceAll('-', ' ')
+    : 'COMING SOON';
+  render();
+}
+
+function drawCombinedThumbnail(context) {
+  context.fillStyle = '#ded6c6';
+  context.fillRect(0, 0, 94, 94);
+
+  context.save();
+  context.beginPath();
+  context.rect(0, 0, 47, 94);
+  context.clip();
+  context.strokeStyle = '#4a4d47';
+  context.lineWidth = 4;
+  for (let index = 0; index < 7; index += 1) {
+    context.beginPath();
+    context.moveTo(3, 16 + index * 10);
+    context.bezierCurveTo(18, 5 + index * 8, 35, 30 + index * 3, 50, 12 + index * 11);
+    context.stroke();
+  }
+  context.restore();
+
+  context.save();
+  context.beginPath();
+  context.rect(47, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#e9e2d6';
+  context.fillRect(47, 0, 47, 94);
+  [['#171816', 48, 12], ['#8a4036', 64, 21], ['#bd7d3f', 51, 52], ['#61787d', 70, 62]].forEach(([color, x, y]) => {
+    context.strokeStyle = color;
+    context.lineWidth = 3;
+    context.beginPath();
+    context.moveTo(x, y);
+    context.bezierCurveTo(x + 10, y - 16, x + 20, y + 28, x + 36, y + 8);
+    context.stroke();
+  });
+  context.restore();
+
+  context.strokeStyle = '#24262266';
+  context.lineWidth = 1;
+  context.beginPath();
+  context.moveTo(47, 0);
+  context.lineTo(47, 94);
+  context.stroke();
+}
+
+function render() {
+  const rect = ring.getBoundingClientRect();
+  const positions = positionLenses({
+    count: editions.length,
+    rotation,
+    radiusX: rect.width * 0.46,
+    radiusY: rect.height * 0.45,
+    centerX: rect.width / 2,
+    centerY: rect.height / 2
+  });
+  ring.innerHTML = '';
+  editions.forEach((edition, index) => {
+    const button = document.createElement('button');
+    button.className = `lens ${index === selected ? 'active' : ''} ${edition.status === 'coming-soon' ? 'soon' : ''}`;
+    button.style.left = `${positions[index].x}px`;
+    button.style.top = `${positions[index].y}px`;
+    const canvas = document.createElement('canvas');
+    canvas.width = canvas.height = 94;
+    const context = canvas.getContext('2d');
+    if (edition.number === 1) {
+      drawCombinedThumbnail(context);
+    } else {
+      context.fillStyle = '#e9e2d6';
+      context.fillRect(0, 0, 94, 94);
+      context.strokeStyle = '#888';
+      context.lineWidth = 2;
+      context.beginPath();
+      context.arc(47, 47, 28, 0, Math.PI * 2);
+      context.stroke();
+    }
+    button.appendChild(canvas);
+    const label = document.createElement('span');
+    label.textContent = edition.status === 'active' ? String(edition.number).padStart(2, '0') : 'COMING SOON';
+    button.appendChild(label);
+    button.setAttribute('aria-label', `${edition.title}, ${edition.lens}, ${edition.subject}, ${edition.status}`);
+    button.onclick = () => select(index);
+    ring.appendChild(button);
+  });
+}
+
+function rotate(step) {
+  selected = (selected + step + editions.length) % editions.length;
+  rotation += step * 36;
+  select(selected);
+}
+
+window.addEventListener('resize', render);
+document.addEventListener('pointerdown', (event) => { pointer = event.clientX; });
+document.addEventListener('pointerup', (event) => {
+  if (pointer === null) return;
+  const distance = event.clientX - pointer;
+  if (Math.abs(distance) > 35) rotate(distance < 0 ? 1 : -1);
+  pointer = null;
+});
+window.addEventListener('keydown', (event) => {
+  if (event.key === 'ArrowRight' || event.key === 'ArrowDown') rotate(1);
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') rotate(-1);
+  if (event.key === 'Enter') select(selected);
+});
+
+init();

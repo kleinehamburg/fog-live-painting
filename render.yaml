@@ -49,7 +49,7 @@ services:
     runtime: node
     plan: free
     region: singapore
-    rootDir: miniature-world
+    rootDir: mirror-city/dual
     buildCommand: npm install --omit=dev --no-audit --no-fund
     startCommand: node server/index.js
     healthCheckPath: /api/health
@@ -93,5 +93,3 @@ services:
         value: production
       - key: EDITION_01_URL
         value: https://mirror-city-edition-01.onrender.com/
-      - key: EDITION_02_URL
-        value: https://mirror-city-edition-02.onrender.com/
