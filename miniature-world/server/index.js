@@ -12,7 +12,7 @@ const { url } = await startServer({
   sharedDir: new URL('../shared/', import.meta.url)
 });
 
-console.log(`Mirror City running at ${url}`);
+console.log(`Lens City running at ${url}`);
 service.refresh().catch((error) => {
   console.error('[miniature-world] refresh failed', error.message);
 });

@@ -28,5 +28,5 @@ const { url } = await startDualServer({
   services: { ink, drip }
 });
 
-console.log(`Dual Mirror running at ${url}`);
+console.log(`Dual Lens running at ${url}`);
 void Promise.allSettled([ink.refresh({ force: true }), drip.refresh()]);

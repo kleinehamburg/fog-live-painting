@@ -5,7 +5,7 @@ import { readFile } from 'node:fs/promises';
 const html = await readFile(new URL('../public/index.html', import.meta.url), 'utf8');
 
 test('page is English-first and preserves Chinese source labeling', () => {
-  assert.match(html, /Mirror City/);
+  assert.match(html, /Lens City/);
   assert.match(html, /Flat ink-wash urban map/i);
   assert.match(html, /Lens: Chinese media/);
   assert.match(html, /Subject: The United States/);

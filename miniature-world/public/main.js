@@ -168,7 +168,7 @@ async function bootstrap() {
       applyWorld(await getDemo());
       overlay.toast('The local news service is not ready. The demonstration city is shown instead.');
     } catch {
-      overlay.elements.loading.querySelector('p').textContent = 'Mirror City service is unavailable';
+      overlay.elements.loading.querySelector('p').textContent = 'Lens City service is unavailable';
       overlay.elements.loading.querySelector('small').textContent = 'Check that the local service is running on port 4318.';
       overlay.setStatus('demo', 'OFFLINE');
     }

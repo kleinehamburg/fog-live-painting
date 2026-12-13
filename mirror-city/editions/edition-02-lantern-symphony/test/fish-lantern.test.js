@@ -28,7 +28,7 @@ test('different reports create different lantern choreography', () => {
 
 test('lantern page is English-first with Chinese source evidence and relative assets', async () => {
   const html = await readFile(new URL('../public/lantern/index.html', import.meta.url), 'utf8');
-  assert.match(html, /LANTERN MIRROR/);
+  assert.match(html, /LANTERN LENS/);
   assert.match(html, /Source text · Chinese/);
   assert.match(html, /DISSOLVE &amp; REINTERPRET|DISSOLVE & REINTERPRET/);
   assert.match(html, /href="\.\/styles\.css"/);

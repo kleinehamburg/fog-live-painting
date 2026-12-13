@@ -1,5 +1,5 @@
 export const EDITIONS = [
-  { id: 'edition-01', number: 1, title: 'Dual Mirror', lens: 'Two-way political lens', subject: 'United States / China', port: 4318, status: 'active', visualStyle: 'ink-and-drip dual map', dissolveStyle: 'ink fireworks and paint rain' },
+  { id: 'edition-01', number: 1, title: 'Dual Lens', lens: 'Two-way political lens', subject: 'United States / China', port: 4318, status: 'active', visualStyle: 'ink-and-drip dual map', dissolveStyle: 'ink fireworks and paint rain' },
   { id: 'edition-02', number: 2, title: 'Lantern / Symphony', lens: 'Sino-German mutual media lens', subject: 'Germany / China', port: 4319, status: 'active', visualStyle: 'Lingnan fish-lantern and symphonic score dual work', dissolveStyle: 'water ripples and orchestral exit' },
   ...Array.from({ length: 8 }, (_, index) => ({
     id: `edition-${String(index + 3).padStart(2, '0')}`,

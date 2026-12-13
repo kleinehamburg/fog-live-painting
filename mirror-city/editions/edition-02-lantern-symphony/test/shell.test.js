@@ -6,6 +6,7 @@ import { normalizePerspective } from '../public/shell/perspectives.js';
 const html = await readFile(new URL('../public/shell/index.html', import.meta.url), 'utf8');
 
 test('shell exposes both perspectives and both renderers', () => {
+  assert.match(html, /SINO-GERMAN LENS/);
   assert.match(html, /CHINA → GERMANY/);
   assert.match(html, /GERMANY → CHINA/);
   assert.match(html, /src="\/lantern\/"/);

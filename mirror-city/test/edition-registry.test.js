@@ -4,6 +4,7 @@ import { EDITIONS, getActiveEditions, getEdition, isAllowedEditionUrl } from '..
 test('registry contains two active editions and eight reserved lenses', () => {
   assert.equal(EDITIONS.length, 10);
   assert.deepEqual(getActiveEditions().map((edition) => edition.id), ['edition-01', 'edition-02']);
+  assert.equal(getEdition('edition-01').title, 'Dual Lens');
   assert.equal(getEdition('edition-02').title, 'Lantern / Symphony');
   assert.equal(getEdition('edition-02').port, 4319);
   assert.equal(getEdition('edition-03').status, 'coming-soon');

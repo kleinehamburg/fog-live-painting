@@ -1,4 +1,4 @@
-# Mirror City: A Reported American Day
+# Lens City: A Reported American Day
 
 A flat 16:9 Chinese ink-wash urban map generated from U.S.-related reporting in Chinese media.
 

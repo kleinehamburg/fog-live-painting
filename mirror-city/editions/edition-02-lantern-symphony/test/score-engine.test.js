@@ -27,7 +27,7 @@ test('the lead theme changes instrument prominence', () => {
 
 test('score page is English-first with German source evidence and sound opt-in', async () => {
   const html = await readFile(new URL('../public/score/index.html', import.meta.url), 'utf8');
-  assert.match(html, /SCORE MIRROR/);
+  assert.match(html, /SCORE LENS/);
   assert.match(html, /Source text · German/);
   assert.match(html, /SOUND ON/);
   assert.match(html, /DISSOLVE &amp; REINTERPRET|DISSOLVE & REINTERPRET/);
