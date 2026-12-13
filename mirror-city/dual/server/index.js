@@ -24,6 +24,7 @@ const { url } = await startDualServer({
   inkHandler,
   dripHandler,
   shellDir: new URL('../public/', import.meta.url),
+  sharedDir: new URL('../../../miniature-world/shared/', import.meta.url),
   services: { ink, drip }
 });
 

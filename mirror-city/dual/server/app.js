@@ -42,8 +42,11 @@ async function dispatchMounted(req, res, url, prefix, handler) {
   return true;
 }
 
-export function createDualHandler({ inkHandler, dripHandler, shellDir, services }) {
+export function createDualHandler({ inkHandler, dripHandler, shellDir, sharedDir, services }) {
   const root = resolve(typeof shellDir === 'string' ? shellDir : fileURLToPath(shellDir));
+  const sharedRoot = sharedDir
+    ? resolve(typeof sharedDir === 'string' ? sharedDir : fileURLToPath(sharedDir))
+    : null;
 
   return async function handler(req, res) {
     try {
@@ -74,9 +77,13 @@ export function createDualHandler({ inkHandler, dripHandler, shellDir, services 
       }
       if (decoded.includes('\0')) return sendJson(res, 400, { code: 'BAD_PATH' });
 
-      const relative = decoded === '/' ? 'index.html' : decoded.replace(/^\/+/, '');
-      const target = resolve(root, relative);
-      if (target !== root && !target.startsWith(`${root}${sep}`)) {
+      const isShared = Boolean(sharedRoot && decoded.startsWith('/shared/'));
+      const staticRoot = isShared ? sharedRoot : root;
+      const relative = isShared
+        ? decoded.slice('/shared/'.length)
+        : decoded === '/' ? 'index.html' : decoded.replace(/^\/+/, '');
+      const target = resolve(staticRoot, relative);
+      if (target !== staticRoot && !target.startsWith(`${staticRoot}${sep}`)) {
         return sendJson(res, 403, { code: 'FORBIDDEN' });
       }
 

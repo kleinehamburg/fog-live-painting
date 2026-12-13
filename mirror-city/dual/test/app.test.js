@@ -8,6 +8,8 @@ import { createDualHandler } from '../server/app.js';
 
 const shellDir = await mkdtemp(join(tmpdir(), 'dual-shell-'));
 await writeFile(join(shellDir, 'index.html'), '<h1>DUAL MIRROR</h1>');
+const sharedDir = await mkdtemp(join(tmpdir(), 'dual-shared-'));
+await writeFile(join(sharedDir, 'deterministic.js'), 'export const shared = true;');
 
 const jsonHandler = (payload) => async (req, res) => {
   res.writeHead(200, { 'content-type': 'application/json' });
@@ -19,6 +21,7 @@ async function withServer(run) {
     inkHandler: jsonHandler({ perspective: 'cn-us' }),
     dripHandler: jsonHandler({ perspective: 'us-cn' }),
     shellDir,
+    sharedDir,
     services: {
       ink: { getHealth: () => ({ status: 'live' }) },
       drip: { getHealth: () => ({ status: 'cached' }) }
@@ -47,11 +50,20 @@ test('combined health reports both perspectives', async () => {
   });
 });
 
+test('serves shared renderer modules at the root shared path', async () => {
+  await withServer(async (base) => {
+    const response = await fetch(`${base}/shared/deterministic.js`);
+    assert.equal(response.status, 200);
+    assert.match(await response.text(), /shared = true/);
+  });
+});
+
 test('a failing drip mount does not prevent the ink mount from answering', async () => {
   const server = createServer(createDualHandler({
     inkHandler: jsonHandler({ perspective: 'cn-us' }),
     dripHandler: async () => { throw new Error('DRIP_DOWN'); },
     shellDir,
+    sharedDir,
     services: {
       ink: { getHealth: () => ({ status: 'live' }) },
       drip: { getHealth: () => ({ status: 'demo' }) }
