@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111310">
+  <title>Dual Mirror · Two-Way Political Lens</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="dual-stage">
+    <div class="dual-identity">DUAL MIRROR · TWO-WAY POLITICAL LENS</div>
+    <nav class="perspective-switch" role="group" aria-label="Choose a political perspective">
+      <button type="button" data-perspective="cn-us" aria-pressed="true">
+        <small>CHINESE MEDIA LENS</small><b>CHINA → UNITED STATES</b>
+      </button>
+      <button type="button" data-perspective="us-cn" aria-pressed="false">
+        <small>U.S. MAINSTREAM MEDIA LENS</small><b>UNITED STATES → CHINA</b>
+      </button>
+    </nav>
+    <section class="perspective-surfaces" aria-label="Dual Mirror perspectives">
+      <iframe class="perspective-frame is-active" data-perspective="cn-us" src="/ink/" title="China to United States ink-wash perspective"></iframe>
+      <iframe class="perspective-frame" data-perspective="us-cn" src="/drip/" title="United States to China drip-paint perspective"></iframe>
+    </section>
+    <p id="perspective-announcer" class="sr-only" aria-live="polite"></p>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
