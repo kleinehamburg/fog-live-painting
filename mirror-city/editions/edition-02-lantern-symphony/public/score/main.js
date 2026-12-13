@@ -1,24 +1,42 @@
 import { hashString } from '../../../../shared/deterministic.js';
 import { buildSymphonicScore } from './score-engine.js';
 import { drawScoreCity } from './renderer.js';
+import { createSymphonyAudio } from './audio-engine.js';
+import { drawOrchestralExit, planOrchestralExit } from './orchestral-dissolve.js';
 
 const canvas = document.querySelector('#canvas');
 const ctx = canvas.getContext('2d');
 const $ = (id) => document.getElementById(id);
+const audio = createSymphonyAudio();
 
 let snapshot = null;
 let score = null;
 let paused = false;
 let soundEnabled = false;
+let soundAvailable = true;
+let perspectiveActive = true;
 let time = 0;
 let last = performance.now();
 let introStarted = performance.now();
 let replay = 0;
 let dissolving = false;
-let fade = 0;
+let exitSource = null;
+let exitPlan = null;
+let exitStarted = 0;
 
 function setStatus(status) {
   $('status').textContent = status === 'live' ? 'LIVE' : status === 'cached' ? 'CACHED' : 'DEMO';
+}
+
+function updateSoundUi() {
+  if (!soundAvailable) {
+    $('sound').textContent = 'AUDIO UNAVAILABLE';
+    $('sound').setAttribute('aria-pressed', 'false');
+    $('sound').disabled = true;
+    return;
+  }
+  $('sound').textContent = soundEnabled ? 'SOUND OFF' : 'SOUND ON';
+  $('sound').setAttribute('aria-pressed', String(soundEnabled));
 }
 
 function apply(next) {
@@ -46,41 +64,64 @@ function apply(next) {
   } else {
     link.style.display = 'none';
   }
+  if (soundEnabled && perspectiveActive && !paused) audio.playScore(score);
 }
 
 async function api(path, options) {
   return (await fetch(path, options)).json();
 }
 
-function updateSoundUi() {
-  $('sound').textContent = soundEnabled ? 'SOUND OFF' : 'SOUND ON';
-  $('sound').setAttribute('aria-pressed', String(soundEnabled));
+async function toggleSound() {
+  if (!soundAvailable) return;
+  if (!soundEnabled) {
+    const result = await audio.enable();
+    if (!result.ok) {
+      soundAvailable = false;
+      updateSoundUi();
+      $('toast').textContent = 'Web Audio is unavailable in this browser. The visual score remains active.';
+      $('toast').classList.add('show');
+      setTimeout(() => $('toast').classList.remove('show'), 2800);
+      return;
+    }
+    soundEnabled = true;
+    audio.playScore(score);
+    $('toast').textContent = 'Original symphonic motif enabled.';
+    $('toast').classList.add('show');
+    setTimeout(() => $('toast').classList.remove('show'), 1800);
+  } else {
+    await audio.disable();
+    soundEnabled = false;
+  }
+  updateSoundUi();
 }
 
-async function regenerate() {
-  if (dissolving || !snapshot) return;
-  dissolving = true;
-  $('dissolve').disabled = true;
-  $('dissolve').firstElementChild.textContent = 'ORCHESTRA EXIT…';
-  const started = performance.now();
-  await new Promise((resolve) => {
-    const step = (now) => {
-      fade = Math.min(1, (now - started) / 1400);
-      if (fade < 1) requestAnimationFrame(step);
-      else resolve();
-    };
-    requestAnimationFrame(step);
-  });
+function finishExit() {
   replay += 1;
   score = buildSymphonicScore({ ...snapshot, seed: hashString(`${snapshot.seed}:${snapshot.theme.id}:${replay}`) });
   introStarted = performance.now();
-  fade = 0;
   dissolving = false;
+  exitSource = null;
+  exitPlan = null;
   $('dissolve').disabled = false;
   $('dissolve').firstElementChild.textContent = 'DISSOLVE & REINTERPRET';
   $('toast').textContent = 'A new city has been scored from the same report.';
   $('toast').classList.add('show');
   setTimeout(() => $('toast').classList.remove('show'), 2400);
+  if (soundEnabled && perspectiveActive && !paused) audio.playScore(score);
+}
+
+function beginExit() {
+  if (dissolving || !snapshot || !score) return;
+  dissolving = true;
+  $('dissolve').disabled = true;
+  $('dissolve').firstElementChild.textContent = 'ORCHESTRA EXIT…';
+  exitSource = document.createElement('canvas');
+  exitSource.width = 1920;
+  exitSource.height = 1080;
+  exitSource.getContext('2d').drawImage(canvas, 0, 0);
+  exitPlan = planOrchestralExit(score);
+  exitStarted = performance.now();
+  if (soundEnabled && perspectiveActive) audio.startExit(score);
 }
 
 function render(now) {
@@ -89,13 +130,14 @@ function render(now) {
   time += delta;
   const intro = Math.min(1, (now - introStarted) / 1800);
   if (score) {
-    drawScoreCity(ctx, score, { time, intro });
-    if (fade > 0) {
-      ctx.save();
-      ctx.globalAlpha = fade * 0.94;
-      ctx.fillStyle = '#e9e1cf';
-      ctx.fillRect(0, 0, 1920, 1080);
-      ctx.restore();
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (dissolving && exitSource && exitPlan) {
+      const duration = reducedMotion ? 900 : exitPlan.duration;
+      const progress = Math.min(1, (now - exitStarted) / duration);
+      drawOrchestralExit(ctx, exitSource, exitPlan, progress, reducedMotion);
+      if (progress >= 1) finishExit();
+    } else {
+      drawScoreCity(ctx, score, { time, intro });
     }
   }
   requestAnimationFrame(render);
@@ -112,18 +154,23 @@ $('close').onclick = () => {
 $('pause').onclick = () => {
   paused = !paused;
   $('pause').textContent = paused ? 'Resume' : 'Pause';
+  if (paused) audio.stop();
+  else if (soundEnabled && perspectiveActive) audio.playScore(score);
 };
 $('hide').onclick = () => document.body.classList.toggle('hidden');
-$('sound').onclick = () => {
-  soundEnabled = !soundEnabled;
-  updateSoundUi();
-};
-$('dissolve').onclick = regenerate;
+$('sound').onclick = toggleSound;
+$('dissolve').onclick = beginExit;
 $('refresh').onclick = async () => apply(await api('./api/refresh', { method: 'POST' }));
 $('demo').onclick = async () => apply(await api('./api/world?demo=1'));
 window.addEventListener('keydown', (event) => {
   if (event.code === 'Space') { event.preventDefault(); $('pause').click(); }
-  if (event.key.toLowerCase() === 'd') regenerate();
+  if (event.key.toLowerCase() === 'd') beginExit();
+});
+window.addEventListener('message', (event) => {
+  if (event.origin !== location.origin || event.data?.type !== 'perspective') return;
+  perspectiveActive = event.data.value === 'de-cn' && event.data.active === true;
+  if (!perspectiveActive) audio.stop();
+  else if (soundEnabled && !paused) audio.playScore(score);
 });
 
 updateSoundUi();
