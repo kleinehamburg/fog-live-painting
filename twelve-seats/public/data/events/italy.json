@@ -1,0 +1,3214 @@
+[
+  {
+    "id": "it-parri-1945-parri-government-formed",
+    "countryId": "ita",
+    "termId": "it-parri-1945",
+    "date": "1945-06-21",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Parri government formed",
+    "displayDescription": "A coalition drawn from the liberation movement forms Italy's first postwar government.",
+    "modelTags": [
+      "liberation",
+      "reconstruction",
+      "coalition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-parri-1945-government-crisis",
+    "countryId": "ita",
+    "termId": "it-parri-1945",
+    "date": "1945-12-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Government crisis",
+    "displayDescription": "Ferruccio Parri resigns after coalition disagreements over reconstruction policy.",
+    "modelTags": [
+      "crisis",
+      "government",
+      "transition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-degasperi-1945-republic-referendum",
+    "countryId": "ita",
+    "termId": "it-degasperi-1945",
+    "date": "1946-06-02",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Republic referendum",
+    "displayDescription": "Italian voters choose a republic in the institutional referendum.",
+    "modelTags": [
+      "republic",
+      "referendum",
+      "constitution"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-degasperi-1945-paris-peace-treaty",
+    "countryId": "ita",
+    "termId": "it-degasperi-1945",
+    "date": "1947-02-10",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Paris Peace Treaty",
+    "displayDescription": "Italy signs the postwar peace treaty and accepts the new international settlement.",
+    "modelTags": [
+      "peace-treaty",
+      "postwar",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-degasperi-1945-republican-constitution",
+    "countryId": "ita",
+    "termId": "it-degasperi-1945",
+    "date": "1948-01-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Republican Constitution",
+    "displayDescription": "The new Italian Constitution enters into force.",
+    "modelTags": [
+      "constitution",
+      "republic",
+      "law"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-degasperi-1945-1948-general-election",
+    "countryId": "ita",
+    "termId": "it-degasperi-1945",
+    "date": "1948-04-18",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1948 general election",
+    "displayDescription": "The first parliamentary election of the republican era confirms Christian Democratic leadership.",
+    "modelTags": [
+      "election",
+      "republic",
+      "democracy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-degasperi-1945-nato-founding",
+    "countryId": "ita",
+    "termId": "it-degasperi-1945",
+    "date": "1949-04-04",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "NATO founding",
+    "displayDescription": "Italy becomes a founding member of the North Atlantic Treaty Organization.",
+    "modelTags": [
+      "nato",
+      "alliance",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-degasperi-1945-cassa-per-il-mezzogiorno",
+    "countryId": "ita",
+    "termId": "it-degasperi-1945",
+    "date": "1950-08-10",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Cassa per il Mezzogiorno",
+    "displayDescription": "A national development fund is created for southern Italy.",
+    "modelTags": [
+      "south",
+      "development",
+      "economy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-pella-1953-trieste-crisis",
+    "countryId": "ita",
+    "termId": "it-pella-1953",
+    "date": "1953-10-08",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Trieste crisis",
+    "displayDescription": "The government confronts a new dispute over the status of Trieste.",
+    "modelTags": [
+      "trieste",
+      "territory",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-pella-1953-pella-resigns",
+    "countryId": "ita",
+    "termId": "it-pella-1953",
+    "date": "1954-01-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Pella resigns",
+    "displayDescription": "Giuseppe Pella resigns after a budget and coalition dispute.",
+    "modelTags": [
+      "budget",
+      "coalition",
+      "crisis"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-fanfani-1954a-minority-cabinet-formed",
+    "countryId": "ita",
+    "termId": "it-fanfani-1954a",
+    "date": "1954-01-19",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Minority cabinet formed",
+    "displayDescription": "Amintore Fanfani forms a short-lived centrist government.",
+    "modelTags": [
+      "cabinet",
+      "coalition",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-fanfani-1954a-confidence-crisis",
+    "countryId": "ita",
+    "termId": "it-fanfani-1954a",
+    "date": "1954-02-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Confidence crisis",
+    "displayDescription": "The Fanfani ministry loses parliamentary support after less than a month.",
+    "modelTags": [
+      "confidence",
+      "crisis",
+      "parliament"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-scelba-1954-trieste-returns-to-italy",
+    "countryId": "ita",
+    "termId": "it-scelba-1954",
+    "date": "1954-10-26",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Trieste returns to Italy",
+    "displayDescription": "The city and surrounding territory return to Italian administration.",
+    "modelTags": [
+      "trieste",
+      "territory",
+      "sovereignty"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-scelba-1954-public-order-legislation",
+    "countryId": "ita",
+    "termId": "it-scelba-1954",
+    "date": "1955-01-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Public-order legislation",
+    "displayDescription": "The government tightens public-order policy amid labour and political unrest.",
+    "modelTags": [
+      "public-order",
+      "security",
+      "politics"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-scelba-1954-scelba-government-ends",
+    "countryId": "ita",
+    "termId": "it-scelba-1954",
+    "date": "1955-07-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Scelba government ends",
+    "displayDescription": "The coalition dissolves after internal disagreement over economic policy.",
+    "modelTags": [
+      "coalition",
+      "transition",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-segni-1955-italy-joins-the-united-nations",
+    "countryId": "ita",
+    "termId": "it-segni-1955",
+    "date": "1955-12-14",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Italy joins the United Nations",
+    "displayDescription": "Italy is admitted to the United Nations as a full member.",
+    "modelTags": [
+      "united-nations",
+      "membership",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-segni-1955-suez-crisis",
+    "countryId": "ita",
+    "termId": "it-segni-1955",
+    "date": "1956-10-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Suez crisis",
+    "displayDescription": "The government manages the international shock of the Suez crisis.",
+    "modelTags": [
+      "suez",
+      "crisis",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-segni-1955-treaty-of-rome-signed",
+    "countryId": "ita",
+    "termId": "it-segni-1955",
+    "date": "1957-03-25",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Treaty of Rome signed",
+    "displayDescription": "Italy signs the treaty establishing the European Economic Community.",
+    "modelTags": [
+      "rome-treaty",
+      "europe",
+      "integration"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-zoli-1957-zoli-government-formed",
+    "countryId": "ita",
+    "termId": "it-zoli-1957",
+    "date": "1957-05-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Zoli government formed",
+    "displayDescription": "Adone Zoli forms a narrow centre-right cabinet.",
+    "modelTags": [
+      "cabinet",
+      "coalition",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-zoli-1957-1958-general-election",
+    "countryId": "ita",
+    "termId": "it-zoli-1957",
+    "date": "1958-05-25",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1958 general election",
+    "displayDescription": "The election sets the stage for a new phase of coalition politics.",
+    "modelTags": [
+      "election",
+      "parliament",
+      "democracy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-fanfani-1958-centre-left-opening",
+    "countryId": "ita",
+    "termId": "it-fanfani-1958",
+    "date": "1958-07-02",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Centre-left opening",
+    "displayDescription": "The government begins a cautious opening toward the Socialist Party.",
+    "modelTags": [
+      "centre-left",
+      "coalition",
+      "reform"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-fanfani-1958-government-crisis",
+    "countryId": "ita",
+    "termId": "it-fanfani-1958",
+    "date": "1959-01-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Government crisis",
+    "displayDescription": "The Fanfani ministry resigns after internal coalition conflict.",
+    "modelTags": [
+      "crisis",
+      "coalition",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-segni-1959-second-segni-government",
+    "countryId": "ita",
+    "termId": "it-segni-1959",
+    "date": "1959-02-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Second Segni government",
+    "displayDescription": "Antonio Segni forms a new centrist cabinet during the economic boom.",
+    "modelTags": [
+      "cabinet",
+      "economy",
+      "coalition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-segni-1959-economic-boom-continues",
+    "countryId": "ita",
+    "termId": "it-segni-1959",
+    "date": "1960-02-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic boom continues",
+    "displayDescription": "Industrial growth and rising consumption mark the final phase of the Segni government.",
+    "modelTags": [
+      "economic-boom",
+      "industry",
+      "consumption"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-tambroni-1960-tambroni-cabinet-formed",
+    "countryId": "ita",
+    "termId": "it-tambroni-1960",
+    "date": "1960-03-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Tambroni cabinet formed",
+    "displayDescription": "Fernando Tambroni forms a government dependent on right-wing parliamentary support.",
+    "modelTags": [
+      "cabinet",
+      "right-wing",
+      "parliament"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-tambroni-1960-genoa-demonstrations",
+    "countryId": "ita",
+    "termId": "it-tambroni-1960",
+    "date": "1960-06-28",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Genoa demonstrations",
+    "displayDescription": "Large anti-fascist demonstrations challenge the Tambroni government.",
+    "modelTags": [
+      "protest",
+      "genoa",
+      "legitimacy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-tambroni-1960-tambroni-resigns",
+    "countryId": "ita",
+    "termId": "it-tambroni-1960",
+    "date": "1960-07-19",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Tambroni resigns",
+    "displayDescription": "The government resigns after nationwide protests and loss of political support.",
+    "modelTags": [
+      "resignation",
+      "crisis",
+      "protest"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-fanfani-1960-rome-olympics",
+    "countryId": "ita",
+    "termId": "it-fanfani-1960",
+    "date": "1960-08-25",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Rome Olympics",
+    "displayDescription": "Rome hosts the Summer Olympics during the economic boom.",
+    "modelTags": [
+      "olympics",
+      "rome",
+      "international"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-fanfani-1960-second-vatican-council",
+    "countryId": "ita",
+    "termId": "it-fanfani-1960",
+    "date": "1962-10-11",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Second Vatican Council",
+    "displayDescription": "The Second Vatican Council opens in Rome and signals a period of institutional change.",
+    "modelTags": [
+      "vatican",
+      "council",
+      "modernization"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-fanfani-1960-electricity-nationalization",
+    "countryId": "ita",
+    "termId": "it-fanfani-1960",
+    "date": "1962-11-06",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Electricity nationalization",
+    "displayDescription": "Italy creates a national electricity authority and expands public control of energy.",
+    "modelTags": [
+      "electricity",
+      "nationalization",
+      "energy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-fanfani-1960-1963-general-election",
+    "countryId": "ita",
+    "termId": "it-fanfani-1960",
+    "date": "1963-04-28",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1963 general election",
+    "displayDescription": "The election precedes a difficult transition to a full centre-left government.",
+    "modelTags": [
+      "election",
+      "centre-left",
+      "parliament"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-leone-1963-leone-cabinet-formed",
+    "countryId": "ita",
+    "termId": "it-leone-1963",
+    "date": "1963-06-22",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Leone cabinet formed",
+    "displayDescription": "Giovanni Leone forms a short centre-left government.",
+    "modelTags": [
+      "cabinet",
+      "centre-left",
+      "coalition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-leone-1963-vajont-disaster",
+    "countryId": "ita",
+    "termId": "it-leone-1963",
+    "date": "1963-10-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Vajont disaster",
+    "displayDescription": "A landslide and flood at the Vajont dam cause a national tragedy.",
+    "modelTags": [
+      "vajont",
+      "disaster",
+      "infrastructure"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-leone-1963-coalition-crisis",
+    "countryId": "ita",
+    "termId": "it-leone-1963",
+    "date": "1963-12-05",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Coalition crisis",
+    "displayDescription": "The short Leone ministry ends during negotiations over the centre-left alliance.",
+    "modelTags": [
+      "coalition",
+      "crisis",
+      "transition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-moro-1963-centre-left-coalition",
+    "countryId": "ita",
+    "termId": "it-moro-1963",
+    "date": "1963-12-05",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Centre-left coalition",
+    "displayDescription": "Aldo Moro forms a government including the Socialist Party.",
+    "modelTags": [
+      "centre-left",
+      "coalition",
+      "reform"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-moro-1963-florence-flood",
+    "countryId": "ita",
+    "termId": "it-moro-1963",
+    "date": "1966-11-04",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Florence flood",
+    "displayDescription": "Florence and the Arno valley suffer a major flood, prompting national and international recovery efforts.",
+    "modelTags": [
+      "florence",
+      "flood",
+      "heritage"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-moro-1963-student-protests",
+    "countryId": "ita",
+    "termId": "it-moro-1963",
+    "date": "1968-03-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Student protests",
+    "displayDescription": "University protests challenge the government and the older party system.",
+    "modelTags": [
+      "students",
+      "protest",
+      "1968"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-moro-1963-1968-general-election",
+    "countryId": "ita",
+    "termId": "it-moro-1963",
+    "date": "1968-05-19",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1968 general election",
+    "displayDescription": "The election confirms Christian Democratic strength while revealing social change.",
+    "modelTags": [
+      "election",
+      "parliament",
+      "society"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-leone-1968-leone-ii-cabinet-formed",
+    "countryId": "ita",
+    "termId": "it-leone-1968",
+    "date": "1968-06-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Leone II cabinet formed",
+    "displayDescription": "Giovanni Leone returns to lead a transitional centre-right cabinet.",
+    "modelTags": [
+      "cabinet",
+      "transition",
+      "coalition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-leone-1968-government-transition",
+    "countryId": "ita",
+    "termId": "it-leone-1968",
+    "date": "1968-12-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Government transition",
+    "displayDescription": "The Leone ministry gives way after a brief period of coalition bargaining.",
+    "modelTags": [
+      "transition",
+      "crisis",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-rumor-1968-rumor-government-formed",
+    "countryId": "ita",
+    "termId": "it-rumor-1968",
+    "date": "1968-12-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Rumor government formed",
+    "displayDescription": "Mariano Rumor forms a centre-left coalition during a period of labour unrest.",
+    "modelTags": [
+      "cabinet",
+      "centre-left",
+      "labour"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-rumor-1968-piazza-fontana-bombing",
+    "countryId": "ita",
+    "termId": "it-rumor-1968",
+    "date": "1969-12-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Piazza Fontana bombing",
+    "displayDescription": "A bomb in Milan begins the anni di piombo and a long period of political violence.",
+    "modelTags": [
+      "piazza-fontana",
+      "bombing",
+      "terrorism"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-rumor-1968-regional-governments-established",
+    "countryId": "ita",
+    "termId": "it-rumor-1968",
+    "date": "1970-06-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Regional governments established",
+    "displayDescription": "Italy implements the ordinary regions provided for by the Constitution.",
+    "modelTags": [
+      "regionalism",
+      "decentralization",
+      "constitution"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-rumor-1968-government-crisis",
+    "countryId": "ita",
+    "termId": "it-rumor-1968",
+    "date": "1970-07-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Government crisis",
+    "displayDescription": "The coalition collapses amid policy disagreements and labor unrest.",
+    "modelTags": [
+      "crisis",
+      "coalition",
+      "labour"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-colombo-1970-colombo-government-formed",
+    "countryId": "ita",
+    "termId": "it-colombo-1970",
+    "date": "1970-08-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Colombo government formed",
+    "displayDescription": "Emilio Colombo forms a new centre-left cabinet.",
+    "modelTags": [
+      "cabinet",
+      "centre-left",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-colombo-1970-divorce-law",
+    "countryId": "ita",
+    "termId": "it-colombo-1970",
+    "date": "1970-12-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Divorce law",
+    "displayDescription": "Italy introduces civil divorce despite opposition from the Catholic Church.",
+    "modelTags": [
+      "divorce",
+      "secularization",
+      "rights"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-colombo-1970-leone-elected-president",
+    "countryId": "ita",
+    "termId": "it-colombo-1970",
+    "date": "1971-12-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Leone elected president",
+    "displayDescription": "Parliament elects Giovanni Leone as president of the republic.",
+    "modelTags": [
+      "president",
+      "parliament",
+      "institutions"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-colombo-1970-government-transition",
+    "countryId": "ita",
+    "termId": "it-colombo-1970",
+    "date": "1972-02-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Government transition",
+    "displayDescription": "The Colombo government ends before the 1972 election.",
+    "modelTags": [
+      "transition",
+      "election",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-andreotti-1972-andreotti-cabinet-formed",
+    "countryId": "ita",
+    "termId": "it-andreotti-1972",
+    "date": "1972-02-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Andreotti cabinet formed",
+    "displayDescription": "Giulio Andreotti forms a centre-right government before the early election.",
+    "modelTags": [
+      "cabinet",
+      "centre-right",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-andreotti-1972-1972-general-election",
+    "countryId": "ita",
+    "termId": "it-andreotti-1972",
+    "date": "1972-05-07",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1972 general election",
+    "displayDescription": "The election returns a fragmented parliament and a centre-right coalition.",
+    "modelTags": [
+      "election",
+      "parliament",
+      "coalition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-andreotti-1972-andreotti-government-resigns",
+    "countryId": "ita",
+    "termId": "it-andreotti-1972",
+    "date": "1973-06-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Andreotti government resigns",
+    "displayDescription": "Coalition tensions force the government to resign.",
+    "modelTags": [
+      "resignation",
+      "coalition",
+      "crisis"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-rumor-1973-rumor-returns",
+    "countryId": "ita",
+    "termId": "it-rumor-1973",
+    "date": "1973-07-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Rumor returns",
+    "displayDescription": "Mariano Rumor forms a new centre-left coalition.",
+    "modelTags": [
+      "cabinet",
+      "centre-left",
+      "coalition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-rumor-1973-oil-embargo",
+    "countryId": "ita",
+    "termId": "it-rumor-1973",
+    "date": "1973-10-17",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Oil embargo",
+    "displayDescription": "The international oil embargo sharply raises energy costs and pressures the economy.",
+    "modelTags": [
+      "oil-crisis",
+      "energy",
+      "economy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-rumor-1973-divorce-referendum",
+    "countryId": "ita",
+    "termId": "it-rumor-1973",
+    "date": "1974-05-12",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Divorce referendum",
+    "displayDescription": "Italian voters reject an attempt to repeal the divorce law.",
+    "modelTags": [
+      "divorce",
+      "referendum",
+      "secularization"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-moro-1974-moro-returns",
+    "countryId": "ita",
+    "termId": "it-moro-1974",
+    "date": "1974-11-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Moro returns",
+    "displayDescription": "Aldo Moro forms a new centre-left government during economic uncertainty.",
+    "modelTags": [
+      "cabinet",
+      "centre-left",
+      "economy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-moro-1974-regional-elections",
+    "countryId": "ita",
+    "termId": "it-moro-1974",
+    "date": "1975-06-15",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Regional elections",
+    "displayDescription": "Regional elections show gains for the left and change the political balance.",
+    "modelTags": [
+      "election",
+      "regions",
+      "left"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-moro-1974-1976-general-election",
+    "countryId": "ita",
+    "termId": "it-moro-1974",
+    "date": "1976-06-20",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1976 general election",
+    "displayDescription": "The election produces a new parliament and a stronger Communist Party.",
+    "modelTags": [
+      "election",
+      "parliament",
+      "communist-party"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-andreotti-1976-historic-compromise-cabinet",
+    "countryId": "ita",
+    "termId": "it-andreotti-1976",
+    "date": "1976-07-30",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Historic compromise cabinet",
+    "displayDescription": "Andreotti forms a government supported by the Communist Party without direct participation.",
+    "modelTags": [
+      "historic-compromise",
+      "coalition",
+      "communist-party"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-andreotti-1976-moro-kidnapping",
+    "countryId": "ita",
+    "termId": "it-andreotti-1976",
+    "date": "1978-03-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Moro kidnapping",
+    "displayDescription": "The Red Brigades kidnap former prime minister Aldo Moro.",
+    "modelTags": [
+      "moro",
+      "kidnapping",
+      "red-brigades"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-andreotti-1976-moro-found-dead",
+    "countryId": "ita",
+    "termId": "it-andreotti-1976",
+    "date": "1978-05-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Moro found dead",
+    "displayDescription": "Aldo Moro is found dead after weeks of national crisis.",
+    "modelTags": [
+      "moro",
+      "murder",
+      "terrorism"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-andreotti-1976-abortion-law",
+    "countryId": "ita",
+    "termId": "it-andreotti-1976",
+    "date": "1978-05-22",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Abortion law",
+    "displayDescription": "Italy adopts a national law regulating abortion.",
+    "modelTags": [
+      "abortion",
+      "rights",
+      "health"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-andreotti-1976-1979-general-election",
+    "countryId": "ita",
+    "termId": "it-andreotti-1976",
+    "date": "1979-06-03",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1979 general election",
+    "displayDescription": "The election ends the historic compromise phase and opens a new coalition period.",
+    "modelTags": [
+      "election",
+      "parliament",
+      "transition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-cossiga-1979-cossiga-government-formed",
+    "countryId": "ita",
+    "termId": "it-cossiga-1979",
+    "date": "1979-08-05",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Cossiga government formed",
+    "displayDescription": "Francesco Cossiga forms a centre-left government after the 1979 election.",
+    "modelTags": [
+      "cabinet",
+      "centre-left",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-cossiga-1979-bologna-bombing",
+    "countryId": "ita",
+    "termId": "it-cossiga-1979",
+    "date": "1980-08-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Bologna bombing",
+    "displayDescription": "A bombing at Bologna station causes a large loss of life and deep national shock.",
+    "modelTags": [
+      "bologna",
+      "bombing",
+      "terrorism"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-cossiga-1979-cossiga-government-ends",
+    "countryId": "ita",
+    "termId": "it-cossiga-1979",
+    "date": "1980-10-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Cossiga government ends",
+    "displayDescription": "The coalition dissolves after a period of labour and political tension.",
+    "modelTags": [
+      "crisis",
+      "coalition",
+      "labour"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-forlani-1980-forlani-government-formed",
+    "countryId": "ita",
+    "termId": "it-forlani-1980",
+    "date": "1980-10-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Forlani government formed",
+    "displayDescription": "Arnaldo Forlani forms a centre-left coalition.",
+    "modelTags": [
+      "cabinet",
+      "centre-left",
+      "coalition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-forlani-1980-irpinia-earthquake",
+    "countryId": "ita",
+    "termId": "it-forlani-1980",
+    "date": "1980-11-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Irpinia earthquake",
+    "displayDescription": "A major earthquake devastates parts of Campania and Basilicata.",
+    "modelTags": [
+      "irpinia",
+      "earthquake",
+      "emergency"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-forlani-1980-p2-lodge-scandal",
+    "countryId": "ita",
+    "termId": "it-forlani-1980",
+    "date": "1981-05-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "P2 lodge scandal",
+    "displayDescription": "The discovery of the secret P2 masonic lodge shakes the political establishment.",
+    "modelTags": [
+      "p2",
+      "scandal",
+      "institutions"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-spadolini-1981-first-non-christian-democratic-prime-minister",
+    "countryId": "ita",
+    "termId": "it-spadolini-1981",
+    "date": "1981-06-28",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "First non-Christian Democratic prime minister",
+    "displayDescription": "Giovanni Spadolini becomes the first prime minister outside Christian Democracy.",
+    "modelTags": [
+      "spadolini",
+      "coalition",
+      "republic"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-spadolini-1981-world-cup-victory",
+    "countryId": "ita",
+    "termId": "it-spadolini-1981",
+    "date": "1982-07-11",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "World Cup victory",
+    "displayDescription": "Italy wins the FIFA World Cup, creating a moment of national celebration.",
+    "modelTags": [
+      "world-cup",
+      "sport",
+      "national-mood"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-spadolini-1981-lebanon-peacekeeping",
+    "countryId": "ita",
+    "termId": "it-spadolini-1981",
+    "date": "1982-08-25",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Lebanon peacekeeping",
+    "displayDescription": "Italy joins the multinational peacekeeping force in Lebanon.",
+    "modelTags": [
+      "lebanon",
+      "peacekeeping",
+      "defence"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-spadolini-1981-government-transition",
+    "countryId": "ita",
+    "termId": "it-spadolini-1981",
+    "date": "1982-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Government transition",
+    "displayDescription": "The Spadolini coalition ends after a period of parliamentary tension.",
+    "modelTags": [
+      "transition",
+      "coalition",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-fanfani-1982-fanfani-caretaker-cabinet",
+    "countryId": "ita",
+    "termId": "it-fanfani-1982",
+    "date": "1982-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Fanfani caretaker cabinet",
+    "displayDescription": "Amintore Fanfani forms a government to manage the end of the legislature.",
+    "modelTags": [
+      "caretaker",
+      "cabinet",
+      "transition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-fanfani-1982-1983-general-election",
+    "countryId": "ita",
+    "termId": "it-fanfani-1982",
+    "date": "1983-06-26",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1983 general election",
+    "displayDescription": "The election produces a new balance and prepares the transition to the Craxi era.",
+    "modelTags": [
+      "election",
+      "parliament",
+      "transition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-craxi-1983-craxi-government-formed",
+    "countryId": "ita",
+    "termId": "it-craxi-1983",
+    "date": "1983-08-04",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Craxi government formed",
+    "displayDescription": "Bettino Craxi becomes Italy's first Socialist prime minister.",
+    "modelTags": [
+      "craxi",
+      "socialist",
+      "coalition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-craxi-1983-revised-concordat",
+    "countryId": "ita",
+    "termId": "it-craxi-1983",
+    "date": "1984-02-18",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Revised Concordat",
+    "displayDescription": "Italy and the Holy See replace the Lateran Concordat with a new agreement.",
+    "modelTags": [
+      "concordat",
+      "vatican",
+      "secularization"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-craxi-1983-sigonella-crisis",
+    "countryId": "ita",
+    "termId": "it-craxi-1983",
+    "date": "1985-10-07",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Sigonella crisis",
+    "displayDescription": "A confrontation over the Achille Lauro hijacking tests Italy's relationship with the United States.",
+    "modelTags": [
+      "sigonella",
+      "achille-lauro",
+      "united-states"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-craxi-1983-chernobyl-response",
+    "countryId": "ita",
+    "termId": "it-craxi-1983",
+    "date": "1986-04-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Chernobyl response",
+    "displayDescription": "Italy manages public-health concerns after the Chernobyl nuclear disaster.",
+    "modelTags": [
+      "chernobyl",
+      "nuclear",
+      "public-health"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-craxi-1983-coalition-tension",
+    "countryId": "ita",
+    "termId": "it-craxi-1983",
+    "date": "1987-03-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Coalition tension",
+    "displayDescription": "Coalition disagreements intensify as the Craxi government approaches the end of the legislature.",
+    "modelTags": [
+      "coalition",
+      "tension",
+      "transition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-fanfani-1987-caretaker-government",
+    "countryId": "ita",
+    "termId": "it-fanfani-1987",
+    "date": "1987-04-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Caretaker government",
+    "displayDescription": "Amintore Fanfani forms a short caretaker cabinet after Craxi resigns.",
+    "modelTags": [
+      "caretaker",
+      "cabinet",
+      "transition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-fanfani-1987-1987-general-election",
+    "countryId": "ita",
+    "termId": "it-fanfani-1987",
+    "date": "1987-06-14",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1987 general election",
+    "displayDescription": "The election prepares a new five-party coalition.",
+    "modelTags": [
+      "election",
+      "coalition",
+      "parliament"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-goria-1987-goria-government-formed",
+    "countryId": "ita",
+    "termId": "it-goria-1987",
+    "date": "1987-07-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Goria government formed",
+    "displayDescription": "Giovanni Goria forms a coalition after the 1987 election.",
+    "modelTags": [
+      "cabinet",
+      "coalition",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-goria-1987-budget-discipline",
+    "countryId": "ita",
+    "termId": "it-goria-1987",
+    "date": "1988-03-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Budget discipline",
+    "displayDescription": "The government pursues fiscal consolidation amid coalition pressure.",
+    "modelTags": [
+      "budget",
+      "fiscal-policy",
+      "coalition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-demita-1988-de-mita-government-formed",
+    "countryId": "ita",
+    "termId": "it-demita-1988",
+    "date": "1988-04-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "De Mita government formed",
+    "displayDescription": "Ciriaco De Mita forms a five-party coalition.",
+    "modelTags": [
+      "cabinet",
+      "coalition",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-demita-1988-1989-european-election",
+    "countryId": "ita",
+    "termId": "it-demita-1988",
+    "date": "1989-06-18",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1989 European election",
+    "displayDescription": "The European election reshapes party competition before the end of the government.",
+    "modelTags": [
+      "european-election",
+      "parties",
+      "europe"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-andreotti-1989-andreotti-government-formed",
+    "countryId": "ita",
+    "termId": "it-andreotti-1989",
+    "date": "1989-07-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Andreotti government formed",
+    "displayDescription": "Giulio Andreotti forms a coalition at the end of the Cold War.",
+    "modelTags": [
+      "cabinet",
+      "coalition",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-andreotti-1989-berlin-wall-falls",
+    "countryId": "ita",
+    "termId": "it-andreotti-1989",
+    "date": "1989-11-09",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Berlin Wall falls",
+    "displayDescription": "The fall of the Berlin Wall transforms Italy's international environment.",
+    "modelTags": [
+      "berlin-wall",
+      "cold-war",
+      "europe"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-andreotti-1989-gulf-crisis",
+    "countryId": "ita",
+    "termId": "it-andreotti-1989",
+    "date": "1990-08-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Gulf crisis",
+    "displayDescription": "Iraq invades Kuwait and Italy joins the international response.",
+    "modelTags": [
+      "gulf-war",
+      "kuwait",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-andreotti-1989-maastricht-treaty",
+    "countryId": "ita",
+    "termId": "it-andreotti-1989",
+    "date": "1992-02-07",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Maastricht Treaty",
+    "displayDescription": "Italy signs the treaty that creates the European Union.",
+    "modelTags": [
+      "maastricht",
+      "european-union",
+      "integration"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-andreotti-1989-capaci-bombing",
+    "countryId": "ita",
+    "termId": "it-andreotti-1989",
+    "date": "1992-05-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Capaci bombing",
+    "displayDescription": "A Mafia attack kills judge Giovanni Falcone and members of his escort.",
+    "modelTags": [
+      "mafia",
+      "capaci",
+      "falcone"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-amato-1992-amato-government-formed",
+    "countryId": "ita",
+    "termId": "it-amato-1992",
+    "date": "1992-06-28",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Amato government formed",
+    "displayDescription": "Giuliano Amato forms a government during a currency and political crisis.",
+    "modelTags": [
+      "cabinet",
+      "currency",
+      "crisis"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-amato-1992-lira-crisis",
+    "countryId": "ita",
+    "termId": "it-amato-1992",
+    "date": "1992-09-17",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Lira crisis",
+    "displayDescription": "Italy leaves the European Exchange Rate Mechanism as the lira comes under severe pressure.",
+    "modelTags": [
+      "lira",
+      "currency-crisis",
+      "europe"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-amato-1992-electoral-referendum",
+    "countryId": "ita",
+    "termId": "it-amato-1992",
+    "date": "1993-04-18",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Electoral referendum",
+    "displayDescription": "Voters approve changes that accelerate Italy's transition from the old party system.",
+    "modelTags": [
+      "referendum",
+      "electoral-reform",
+      "democracy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-ciampi-1993-ciampi-government-formed",
+    "countryId": "ita",
+    "termId": "it-ciampi-1993",
+    "date": "1993-04-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Ciampi government formed",
+    "displayDescription": "Carlo Azeglio Ciampi leads a technocratic government through institutional reform.",
+    "modelTags": [
+      "technocracy",
+      "reform",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-ciampi-1993-electoral-reform",
+    "countryId": "ita",
+    "termId": "it-ciampi-1993",
+    "date": "1993-08-04",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Electoral reform",
+    "displayDescription": "Parliament adopts a new mixed electoral system.",
+    "modelTags": [
+      "electoral-reform",
+      "parliament",
+      "democracy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-ciampi-1993-1994-general-election",
+    "countryId": "ita",
+    "termId": "it-ciampi-1993",
+    "date": "1994-03-27",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1994 general election",
+    "displayDescription": "The election brings new political parties and a centre-right majority.",
+    "modelTags": [
+      "election",
+      "parties",
+      "transition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-berlusconi-1994-berlusconi-government-formed",
+    "countryId": "ita",
+    "termId": "it-berlusconi-1994",
+    "date": "1994-05-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Berlusconi government formed",
+    "displayDescription": "Silvio Berlusconi forms Italy's first centre-right government of the Second Republic.",
+    "modelTags": [
+      "berlusconi",
+      "centre-right",
+      "second-republic"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-berlusconi-1994-naples-g7",
+    "countryId": "ita",
+    "termId": "it-berlusconi-1994",
+    "date": "1994-07-09",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Naples G7",
+    "displayDescription": "Italy hosts the G7 summit in Naples.",
+    "modelTags": [
+      "g7",
+      "naples",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-berlusconi-1994-coalition-collapse",
+    "countryId": "ita",
+    "termId": "it-berlusconi-1994",
+    "date": "1994-12-19",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Coalition collapse",
+    "displayDescription": "The Northern League withdraws support and the government loses its majority.",
+    "modelTags": [
+      "coalition",
+      "lega",
+      "crisis"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-dini-1995-dini-government-formed",
+    "countryId": "ita",
+    "termId": "it-dini-1995",
+    "date": "1995-01-17",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Dini government formed",
+    "displayDescription": "Lamberto Dini leads a technocratic cabinet after the Berlusconi government falls.",
+    "modelTags": [
+      "technocracy",
+      "cabinet",
+      "transition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-dini-1995-pension-reform",
+    "countryId": "ita",
+    "termId": "it-dini-1995",
+    "date": "1995-06-30",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Pension reform",
+    "displayDescription": "The government introduces a major pension reform to stabilize public finances.",
+    "modelTags": [
+      "pension",
+      "reform",
+      "public-finance"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-dini-1995-1996-general-election",
+    "countryId": "ita",
+    "termId": "it-dini-1995",
+    "date": "1996-04-21",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1996 general election",
+    "displayDescription": "The election produces a centre-left majority and ends the technocratic phase.",
+    "modelTags": [
+      "election",
+      "centre-left",
+      "transition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-prodi-1996-prodi-government-formed",
+    "countryId": "ita",
+    "termId": "it-prodi-1996",
+    "date": "1996-05-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Prodi government formed",
+    "displayDescription": "Romano Prodi leads a centre-left coalition committed to European integration.",
+    "modelTags": [
+      "prodi",
+      "centre-left",
+      "europe"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-prodi-1996-amsterdam-treaty",
+    "countryId": "ita",
+    "termId": "it-prodi-1996",
+    "date": "1997-10-02",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Amsterdam Treaty",
+    "displayDescription": "Italy signs the Amsterdam Treaty deepening European integration.",
+    "modelTags": [
+      "amsterdam-treaty",
+      "europe",
+      "integration"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-prodi-1996-euro-qualification",
+    "countryId": "ita",
+    "termId": "it-prodi-1996",
+    "date": "1998-05-02",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Euro qualification",
+    "displayDescription": "Italy confirms its place among the first group of euro-area members.",
+    "modelTags": [
+      "euro",
+      "economy",
+      "europe"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-dalema-1998-dalema-government-formed",
+    "countryId": "ita",
+    "termId": "it-dalema-1998",
+    "date": "1998-10-21",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "D'Alema government formed",
+    "displayDescription": "Massimo D'Alema forms a new centre-left government after Prodi resigns.",
+    "modelTags": [
+      "dalema",
+      "centre-left",
+      "coalition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-dalema-1998-euro-introduced",
+    "countryId": "ita",
+    "termId": "it-dalema-1998",
+    "date": "1999-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Euro introduced",
+    "displayDescription": "The euro is introduced as an accounting currency and Italy enters the new monetary framework.",
+    "modelTags": [
+      "euro",
+      "currency",
+      "europe"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-dalema-1998-kosovo-operation",
+    "countryId": "ita",
+    "termId": "it-dalema-1998",
+    "date": "1999-03-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Kosovo operation",
+    "displayDescription": "Italy participates in the NATO operation during the Kosovo crisis.",
+    "modelTags": [
+      "kosovo",
+      "nato",
+      "defence"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-amato-2000-amato-ii-government-formed",
+    "countryId": "ita",
+    "termId": "it-amato-2000",
+    "date": "2000-04-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Amato II government formed",
+    "displayDescription": "Giuliano Amato returns to lead a caretaker coalition.",
+    "modelTags": [
+      "amato",
+      "caretaker",
+      "coalition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-amato-2000-2001-general-election",
+    "countryId": "ita",
+    "termId": "it-amato-2000",
+    "date": "2001-05-13",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "2001 general election",
+    "displayDescription": "The centre-right wins and prepares a new government after the legislature ends.",
+    "modelTags": [
+      "election",
+      "centre-right",
+      "transition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-berlusconi-2001-berlusconi-ii-government-formed",
+    "countryId": "ita",
+    "termId": "it-berlusconi-2001",
+    "date": "2001-06-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Berlusconi II government formed",
+    "displayDescription": "Silvio Berlusconi begins a long centre-right government.",
+    "modelTags": [
+      "berlusconi",
+      "centre-right",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-berlusconi-2001-genoa-g8",
+    "countryId": "ita",
+    "termId": "it-berlusconi-2001",
+    "date": "2001-07-20",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Genoa G8",
+    "displayDescription": "Italy hosts the G8 summit in Genoa amid large protests.",
+    "modelTags": [
+      "g8",
+      "genoa",
+      "protest"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-berlusconi-2001-iraq-war-participation",
+    "countryId": "ita",
+    "termId": "it-berlusconi-2001",
+    "date": "2003-03-20",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Iraq war participation",
+    "displayDescription": "Italy supports the US-led intervention in Iraq despite significant domestic opposition.",
+    "modelTags": [
+      "iraq",
+      "war",
+      "united-states"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-berlusconi-2001-cabinet-reshuffle",
+    "countryId": "ita",
+    "termId": "it-berlusconi-2001",
+    "date": "2005-04-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Cabinet reshuffle",
+    "displayDescription": "Berlusconi forms a new cabinet after coalition losses in regional elections.",
+    "modelTags": [
+      "cabinet",
+      "coalition",
+      "reshuffle"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-berlusconi-2001-2006-general-election",
+    "countryId": "ita",
+    "termId": "it-berlusconi-2001",
+    "date": "2006-04-09",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "2006 general election",
+    "displayDescription": "The centre-left wins narrowly and ends the Berlusconi government.",
+    "modelTags": [
+      "election",
+      "centre-left",
+      "transition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-prodi-2006-prodi-ii-government-formed",
+    "countryId": "ita",
+    "termId": "it-prodi-2006",
+    "date": "2006-05-17",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Prodi II government formed",
+    "displayDescription": "Romano Prodi returns with a broad centre-left coalition.",
+    "modelTags": [
+      "prodi",
+      "centre-left",
+      "coalition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-prodi-2006-eu-reform-treaty",
+    "countryId": "ita",
+    "termId": "it-prodi-2006",
+    "date": "2007-12-13",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "EU Reform Treaty",
+    "displayDescription": "Italy signs the Lisbon Treaty in Rome and supports European institutional reform.",
+    "modelTags": [
+      "lisbon-treaty",
+      "europe",
+      "reform"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-prodi-2006-2008-general-election",
+    "countryId": "ita",
+    "termId": "it-prodi-2006",
+    "date": "2008-04-13",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "2008 general election",
+    "displayDescription": "The centre-right wins and prepares a new government.",
+    "modelTags": [
+      "election",
+      "centre-right",
+      "transition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-berlusconi-2008-berlusconi-iv-government-formed",
+    "countryId": "ita",
+    "termId": "it-berlusconi-2008",
+    "date": "2008-05-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Berlusconi IV government formed",
+    "displayDescription": "Silvio Berlusconi returns to power with a centre-right majority.",
+    "modelTags": [
+      "berlusconi",
+      "centre-right",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-berlusconi-2008-laquila-earthquake",
+    "countryId": "ita",
+    "termId": "it-berlusconi-2008",
+    "date": "2009-04-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "L'Aquila earthquake",
+    "displayDescription": "A major earthquake devastates L'Aquila and surrounding communities.",
+    "modelTags": [
+      "laquila",
+      "earthquake",
+      "emergency"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-berlusconi-2008-debt-crisis-resignation",
+    "countryId": "ita",
+    "termId": "it-berlusconi-2008",
+    "date": "2011-11-12",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Debt-crisis resignation",
+    "displayDescription": "Berlusconi resigns as sovereign-debt pressure overwhelms the government.",
+    "modelTags": [
+      "sovereign-debt",
+      "resignation",
+      "euro-crisis"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-monti-2011-monti-government-formed",
+    "countryId": "ita",
+    "termId": "it-monti-2011",
+    "date": "2011-11-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Monti government formed",
+    "displayDescription": "Mario Monti leads a technocratic cabinet during the euro crisis.",
+    "modelTags": [
+      "monti",
+      "technocracy",
+      "euro-crisis"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-monti-2011-pension-reform",
+    "countryId": "ita",
+    "termId": "it-monti-2011",
+    "date": "2012-06-28",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Pension reform",
+    "displayDescription": "The government approves a major pension reform intended to stabilize public finances during the euro crisis.",
+    "modelTags": [
+      "pension",
+      "austerity",
+      "reform"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-monti-2011-2013-general-election",
+    "countryId": "ita",
+    "termId": "it-monti-2011",
+    "date": "2013-02-24",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "2013 general election",
+    "displayDescription": "The election produces an anti-establishment surge and a fragmented parliament.",
+    "modelTags": [
+      "election",
+      "parliament",
+      "protest"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-letta-2013-letta-government-formed",
+    "countryId": "ita",
+    "termId": "it-letta-2013",
+    "date": "2013-04-28",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Letta government formed",
+    "displayDescription": "Enrico Letta forms a grand coalition after the 2013 election.",
+    "modelTags": [
+      "letta",
+      "grand-coalition",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-letta-2013-lampedusa-shipwreck",
+    "countryId": "ita",
+    "termId": "it-letta-2013",
+    "date": "2013-10-03",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Lampedusa shipwreck",
+    "displayDescription": "A migrant shipwreck near Lampedusa prompts a national debate over migration and rescue policy.",
+    "modelTags": [
+      "lampedusa",
+      "migration",
+      "emergency"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-letta-2013-renzi-challenge",
+    "countryId": "ita",
+    "termId": "it-letta-2013",
+    "date": "2014-02-14",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Renzi challenge",
+    "displayDescription": "Matteo Renzi wins the Democratic Party leadership and forces a government change.",
+    "modelTags": [
+      "renzi",
+      "leadership",
+      "transition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-renzi-2014-renzi-government-formed",
+    "countryId": "ita",
+    "termId": "it-renzi-2014",
+    "date": "2014-02-22",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Renzi government formed",
+    "displayDescription": "Matteo Renzi becomes prime minister and launches a reform agenda.",
+    "modelTags": [
+      "renzi",
+      "reform",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-renzi-2014-jobs-act",
+    "countryId": "ita",
+    "termId": "it-renzi-2014",
+    "date": "2014-12-03",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Jobs Act",
+    "displayDescription": "The government enacts a labour-market reform intended to increase employment flexibility.",
+    "modelTags": [
+      "jobs-act",
+      "labour",
+      "reform"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-renzi-2014-expo-milan",
+    "countryId": "ita",
+    "termId": "it-renzi-2014",
+    "date": "2015-05-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Expo Milan",
+    "displayDescription": "Milan hosts the world's fair, drawing international attention and visitors.",
+    "modelTags": [
+      "expo",
+      "milan",
+      "international"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-renzi-2014-constitutional-referendum",
+    "countryId": "ita",
+    "termId": "it-renzi-2014",
+    "date": "2016-12-04",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Constitutional referendum",
+    "displayDescription": "Voters reject the government's constitutional reform and Renzi resigns.",
+    "modelTags": [
+      "referendum",
+      "constitution",
+      "resignation"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-gentiloni-2016-gentiloni-government-formed",
+    "countryId": "ita",
+    "termId": "it-gentiloni-2016",
+    "date": "2016-12-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Gentiloni government formed",
+    "displayDescription": "Paolo Gentiloni forms a caretaker centre-left government after Renzi resigns.",
+    "modelTags": [
+      "gentiloni",
+      "caretaker",
+      "centre-left"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-gentiloni-2016-taormina-g7",
+    "countryId": "ita",
+    "termId": "it-gentiloni-2016",
+    "date": "2017-05-26",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Taormina G7",
+    "displayDescription": "Italy hosts the G7 summit in Taormina.",
+    "modelTags": [
+      "g7",
+      "taormina",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-gentiloni-2016-2018-general-election",
+    "countryId": "ita",
+    "termId": "it-gentiloni-2016",
+    "date": "2018-03-04",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "2018 general election",
+    "displayDescription": "The election produces a parliament divided between populist and centre-right forces.",
+    "modelTags": [
+      "election",
+      "parliament",
+      "populism"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-conte-2018-conte-government-formed",
+    "countryId": "ita",
+    "termId": "it-conte-2018",
+    "date": "2018-06-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Conte government formed",
+    "displayDescription": "Giuseppe Conte forms a coalition between the Five Star Movement and the League.",
+    "modelTags": [
+      "conte",
+      "coalition",
+      "populism"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-conte-2018-government-crisis",
+    "countryId": "ita",
+    "termId": "it-conte-2018",
+    "date": "2019-08-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Government crisis",
+    "displayDescription": "The League withdraws support and the first Conte government collapses.",
+    "modelTags": [
+      "crisis",
+      "league",
+      "coalition"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-conte-2018-covid-19-lockdown",
+    "countryId": "ita",
+    "termId": "it-conte-2018",
+    "date": "2020-03-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "COVID-19 lockdown",
+    "displayDescription": "Italy imposes a national lockdown during the first wave of the COVID-19 pandemic.",
+    "modelTags": [
+      "covid-19",
+      "lockdown",
+      "public-health"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-conte-2018-eu-recovery-fund",
+    "countryId": "ita",
+    "termId": "it-conte-2018",
+    "date": "2020-07-21",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "EU recovery fund",
+    "displayDescription": "European leaders agree on a recovery fund that provides major support for Italy.",
+    "modelTags": [
+      "recovery-fund",
+      "europe",
+      "economy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-draghi-2021-draghi-government-formed",
+    "countryId": "ita",
+    "termId": "it-draghi-2021",
+    "date": "2021-02-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Draghi government formed",
+    "displayDescription": "Mario Draghi forms a broad national-unity government.",
+    "modelTags": [
+      "draghi",
+      "national-unity",
+      "government"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-draghi-2021-rome-g20",
+    "countryId": "ita",
+    "termId": "it-draghi-2021",
+    "date": "2021-10-30",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Rome G20",
+    "displayDescription": "Italy hosts the G20 summit in Rome.",
+    "modelTags": [
+      "g20",
+      "rome",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-draghi-2021-ukraine-war",
+    "countryId": "ita",
+    "termId": "it-draghi-2021",
+    "date": "2022-02-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Ukraine war",
+    "displayDescription": "Russia invades Ukraine and Italy joins the European and transatlantic response.",
+    "modelTags": [
+      "ukraine",
+      "war",
+      "sanctions"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-draghi-2021-government-crisis",
+    "countryId": "ita",
+    "termId": "it-draghi-2021",
+    "date": "2022-07-21",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Government crisis",
+    "displayDescription": "The national-unity coalition collapses and Draghi resigns.",
+    "modelTags": [
+      "crisis",
+      "coalition",
+      "resignation"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "it-meloni-2022-meloni-government-formed",
+    "countryId": "ita",
+    "termId": "it-meloni-2022",
+    "date": "2022-10-22",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Meloni government formed",
+    "displayDescription": "Giorgia Meloni becomes Italy's first woman prime minister.",
+    "modelTags": [
+      "meloni",
+      "centre-right",
+      "representation"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-meloni-2022-albania-migration-agreement",
+    "countryId": "ita",
+    "termId": "it-meloni-2022",
+    "date": "2023-11-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Albania migration agreement",
+    "displayDescription": "Italy announces a migration-processing arrangement with Albania.",
+    "modelTags": [
+      "migration",
+      "albania",
+      "policy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "it-meloni-2022-puglia-g7",
+    "countryId": "ita",
+    "termId": "it-meloni-2022",
+    "date": "2024-06-13",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Puglia G7",
+    "displayDescription": "Italy hosts the G7 summit in Puglia.",
+    "modelTags": [
+      "g7",
+      "puglia",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "it-meloni-2022-budget-approval",
+    "countryId": "ita",
+    "termId": "it-meloni-2022",
+    "date": "2024-12-28",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Budget approval",
+    "displayDescription": "Parliament approves the government budget after a prolonged negotiation.",
+    "modelTags": [
+      "budget",
+      "parliament",
+      "economy"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  }
+]

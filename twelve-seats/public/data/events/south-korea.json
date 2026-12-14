@@ -1,0 +1,1520 @@
+[
+  {
+    "id": "kr-rhee-1948-republic-of-korea-founded",
+    "countryId": "kor",
+    "termId": "kr-rhee-1948",
+    "date": "1948-08-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Republic of Korea founded",
+    "displayDescription": "The Republic of Korea is formally established with Syngman Rhee as president.",
+    "modelTags": [
+      "republic",
+      "founding",
+      "statehood"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-rhee-1948-korean-war-begins",
+    "countryId": "kor",
+    "termId": "kr-rhee-1948",
+    "date": "1950-06-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Korean War begins",
+    "displayDescription": "North Korean forces cross the 38th parallel and the Korean War begins.",
+    "modelTags": [
+      "korean-war",
+      "security",
+      "invasion"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-rhee-1948-korean-armistice",
+    "countryId": "kor",
+    "termId": "kr-rhee-1948",
+    "date": "1953-07-27",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Korean Armistice",
+    "displayDescription": "The Korean Armistice Agreement ends active combat and establishes a military demarcation line.",
+    "modelTags": [
+      "armistice",
+      "war",
+      "security"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-rhee-1948-april-revolution",
+    "countryId": "kor",
+    "termId": "kr-rhee-1948",
+    "date": "1960-04-19",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "April Revolution",
+    "displayDescription": "Student-led protests against electoral fraud force the government into crisis.",
+    "modelTags": [
+      "april-revolution",
+      "democracy",
+      "protest"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-rhee-1948-rhee-resigns",
+    "countryId": "kor",
+    "termId": "kr-rhee-1948",
+    "date": "1960-04-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Rhee resigns",
+    "displayDescription": "Syngman Rhee resigns after nationwide protests against his government.",
+    "modelTags": [
+      "resignation",
+      "protest",
+      "crisis"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-heo-1960a-heo-jeong-acting-presidency",
+    "countryId": "kor",
+    "termId": "kr-heo-1960a",
+    "date": "1960-04-27",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Heo Jeong acting presidency",
+    "displayDescription": "Heo Jeong assumes acting presidential duties after Rhee resigns.",
+    "modelTags": [
+      "acting-president",
+      "transition",
+      "democracy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-heo-1960a-second-republic-transition",
+    "countryId": "kor",
+    "termId": "kr-heo-1960a",
+    "date": "1960-06-15",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Second Republic transition",
+    "displayDescription": "The National Assembly prepares the parliamentary Second Republic.",
+    "modelTags": [
+      "second-republic",
+      "constitution",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-kwak-1960-kwak-acting-presidency",
+    "countryId": "kor",
+    "termId": "kr-kwak-1960",
+    "date": "1960-06-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Kwak acting presidency",
+    "displayDescription": "Kwak Sang-hoon takes over the acting presidency during the constitutional transition.",
+    "modelTags": [
+      "acting-president",
+      "transition",
+      "assembly"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-kwak-1960-heo-returns",
+    "countryId": "kor",
+    "termId": "kr-kwak-1960",
+    "date": "1960-06-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Heo returns",
+    "displayDescription": "Heo Jeong resumes the acting presidency after the brief Kwak interlude.",
+    "modelTags": [
+      "acting-president",
+      "transition",
+      "government"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-heo-1960b-heo-resumes-acting-role",
+    "countryId": "kor",
+    "termId": "kr-heo-1960b",
+    "date": "1960-06-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Heo resumes acting role",
+    "displayDescription": "Heo Jeong returns to manage the transition to the Second Republic.",
+    "modelTags": [
+      "acting-president",
+      "transition",
+      "government"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-heo-1960b-baek-takes-over",
+    "countryId": "kor",
+    "termId": "kr-heo-1960b",
+    "date": "1960-08-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Baek takes over",
+    "displayDescription": "Baek Nak-jun assumes the acting presidency before the presidential election.",
+    "modelTags": [
+      "acting-president",
+      "transition",
+      "assembly"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-baek-1960-baek-acting-presidency",
+    "countryId": "kor",
+    "termId": "kr-baek-1960",
+    "date": "1960-08-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Baek acting presidency",
+    "displayDescription": "Baek Nak-jun takes over the final days of the transition.",
+    "modelTags": [
+      "acting-president",
+      "transition",
+      "assembly"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-baek-1960-yun-po-sun-elected",
+    "countryId": "kor",
+    "termId": "kr-baek-1960",
+    "date": "1960-08-13",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Yun Po-sun elected",
+    "displayDescription": "Yun Po-sun becomes president under the Second Republic.",
+    "modelTags": [
+      "election",
+      "second-republic",
+      "democracy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-yun-1960-second-republic-begins",
+    "countryId": "kor",
+    "termId": "kr-yun-1960",
+    "date": "1960-08-13",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Second Republic begins",
+    "displayDescription": "The parliamentary Second Republic opens a period of democratic debate.",
+    "modelTags": [
+      "second-republic",
+      "democracy",
+      "parliament"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-yun-1960-military-coup",
+    "countryId": "kor",
+    "termId": "kr-yun-1960",
+    "date": "1961-05-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Military coup",
+    "displayDescription": "Park Chung Hee leads a military coup that ends the Second Republic.",
+    "modelTags": [
+      "coup",
+      "military",
+      "democracy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-yun-1960-yun-resigns",
+    "countryId": "kor",
+    "termId": "kr-yun-1960",
+    "date": "1962-03-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Yun resigns",
+    "displayDescription": "Yun Po-sun resigns as the military consolidation continues.",
+    "modelTags": [
+      "resignation",
+      "military",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-park-1962-park-acting-presidency",
+    "countryId": "kor",
+    "termId": "kr-park-1962",
+    "date": "1962-03-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Park acting presidency",
+    "displayDescription": "Park Chung Hee becomes acting president as chairman of the Supreme Council for National Reconstruction.",
+    "modelTags": [
+      "park",
+      "military",
+      "acting-president"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-park-1962-1963-presidential-election",
+    "countryId": "kor",
+    "termId": "kr-park-1962",
+    "date": "1963-10-15",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1963 presidential election",
+    "displayDescription": "Park wins the presidential election and prepares the Third Republic.",
+    "modelTags": [
+      "election",
+      "park",
+      "third-republic"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-park-1963-third-republic-begins",
+    "countryId": "kor",
+    "termId": "kr-park-1963",
+    "date": "1963-12-17",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Third Republic begins",
+    "displayDescription": "Park Chung Hee is inaugurated as president under the Third Republic.",
+    "modelTags": [
+      "park",
+      "third-republic",
+      "inauguration"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-park-1963-japan-normalization",
+    "countryId": "kor",
+    "termId": "kr-park-1963",
+    "date": "1965-06-22",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Japan normalization",
+    "displayDescription": "South Korea and Japan establish diplomatic relations and normalize ties.",
+    "modelTags": [
+      "japan",
+      "normalization",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-park-1963-yushin-constitution",
+    "countryId": "kor",
+    "termId": "kr-park-1963",
+    "date": "1972-10-17",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Yushin Constitution",
+    "displayDescription": "Park dissolves the National Assembly and imposes the authoritarian Yushin system.",
+    "modelTags": [
+      "yushin",
+      "authoritarianism",
+      "constitution"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-park-1963-park-assassinated",
+    "countryId": "kor",
+    "termId": "kr-park-1963",
+    "date": "1979-10-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Park assassinated",
+    "displayDescription": "President Park Chung Hee is assassinated by the director of the Korean Central Intelligence Agency.",
+    "modelTags": [
+      "assassination",
+      "park",
+      "crisis"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-choi-1979-choi-kyu-hah-takes-over",
+    "countryId": "kor",
+    "termId": "kr-choi-1979",
+    "date": "1979-10-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Choi Kyu-hah takes over",
+    "displayDescription": "Choi Kyu-hah assumes presidential duties after Park assassination.",
+    "modelTags": [
+      "choi",
+      "acting-president",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-choi-1979-gwangju-uprising",
+    "countryId": "kor",
+    "termId": "kr-choi-1979",
+    "date": "1980-05-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Gwangju Uprising",
+    "displayDescription": "Citizens in Gwangju rise against martial law and military rule.",
+    "modelTags": [
+      "gwangju",
+      "uprising",
+      "martial-law"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-choi-1979-choi-resigns",
+    "countryId": "kor",
+    "termId": "kr-choi-1979",
+    "date": "1980-08-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Choi resigns",
+    "displayDescription": "Choi Kyu-hah resigns as military power consolidates around Chun Doo-hwan.",
+    "modelTags": [
+      "resignation",
+      "military",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-park-choong-1980-park-choong-hoon-acting-presidency",
+    "countryId": "kor",
+    "termId": "kr-park-choong-1980",
+    "date": "1980-08-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Park Choong-hoon acting presidency",
+    "displayDescription": "Park Choong-hoon takes over the acting presidency during the military transition.",
+    "modelTags": [
+      "acting-president",
+      "military",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-park-choong-1980-chun-takes-office",
+    "countryId": "kor",
+    "termId": "kr-park-choong-1980",
+    "date": "1980-09-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Chun takes office",
+    "displayDescription": "Chun Doo-hwan becomes president and consolidates the Fifth Republic.",
+    "modelTags": [
+      "chun",
+      "military",
+      "fifth-republic"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-chun-1980-chun-takes-office",
+    "countryId": "kor",
+    "termId": "kr-chun-1980",
+    "date": "1980-09-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Chun takes office",
+    "displayDescription": "Chun Doo-hwan begins an authoritarian presidency after a military takeover.",
+    "modelTags": [
+      "chun",
+      "authoritarianism",
+      "fifth-republic"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-chun-1980-june-democratic-struggle",
+    "countryId": "kor",
+    "termId": "kr-chun-1980",
+    "date": "1987-06-10",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "June Democratic Struggle",
+    "displayDescription": "Mass protests force the regime to accept direct presidential elections.",
+    "modelTags": [
+      "june-struggle",
+      "democracy",
+      "protest"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-chun-1980-1987-presidential-election",
+    "countryId": "kor",
+    "termId": "kr-chun-1980",
+    "date": "1987-12-16",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1987 presidential election",
+    "displayDescription": "The first direct presidential election in decades prepares a democratic transition.",
+    "modelTags": [
+      "election",
+      "democracy",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-roh-tae-woo-1988-roh-tae-woo-takes-office",
+    "countryId": "kor",
+    "termId": "kr-roh-tae-woo-1988",
+    "date": "1988-02-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Roh Tae-woo takes office",
+    "displayDescription": "Roh Tae-woo begins a presidency during the transition from military rule.",
+    "modelTags": [
+      "roh",
+      "inauguration",
+      "democracy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-roh-tae-woo-1988-seoul-olympics",
+    "countryId": "kor",
+    "termId": "kr-roh-tae-woo-1988",
+    "date": "1988-09-17",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Seoul Olympics",
+    "displayDescription": "Seoul hosts the Summer Olympics and projects a new international image.",
+    "modelTags": [
+      "olympics",
+      "seoul",
+      "international"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-roh-tae-woo-1988-un-membership",
+    "countryId": "kor",
+    "termId": "kr-roh-tae-woo-1988",
+    "date": "1991-09-17",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "UN membership",
+    "displayDescription": "Both Koreas are admitted to the United Nations.",
+    "modelTags": [
+      "united-nations",
+      "diplomacy",
+      "korea"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-kim-young-sam-1993-kim-young-sam-takes-office",
+    "countryId": "kor",
+    "termId": "kr-kim-young-sam-1993",
+    "date": "1993-02-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Kim Young-sam takes office",
+    "displayDescription": "Kim Young-sam begins the first fully civilian presidency since 1961.",
+    "modelTags": [
+      "civilian-rule",
+      "democracy",
+      "inauguration"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-kim-young-sam-1993-imf-financial-rescue",
+    "countryId": "kor",
+    "termId": "kr-kim-young-sam-1993",
+    "date": "1997-11-21",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "IMF financial rescue",
+    "displayDescription": "South Korea requests an IMF rescue during the Asian financial crisis.",
+    "modelTags": [
+      "imf",
+      "financial-crisis",
+      "economy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-kim-dae-jung-1998-kim-dae-jung-takes-office",
+    "countryId": "kor",
+    "termId": "kr-kim-dae-jung-1998",
+    "date": "1998-02-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Kim Dae-jung takes office",
+    "displayDescription": "Kim Dae-jung begins a presidency focused on democratic consolidation and reconciliation.",
+    "modelTags": [
+      "kim-dae-jung",
+      "inauguration",
+      "democracy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-kim-dae-jung-1998-inter-korean-summit",
+    "countryId": "kor",
+    "termId": "kr-kim-dae-jung-1998",
+    "date": "2000-06-13",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Inter-Korean summit",
+    "displayDescription": "The leaders of North and South Korea hold their first summit in Pyongyang.",
+    "modelTags": [
+      "summit",
+      "reconciliation",
+      "korea"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-kim-dae-jung-1998-world-cup-in-korea",
+    "countryId": "kor",
+    "termId": "kr-kim-dae-jung-1998",
+    "date": "2002-05-31",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "World Cup in Korea",
+    "displayDescription": "South Korea co-hosts the FIFA World Cup and reaches the semifinals.",
+    "modelTags": [
+      "world-cup",
+      "sport",
+      "national-mood"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-roh-moo-hyun-2003-roh-moo-hyun-takes-office",
+    "countryId": "kor",
+    "termId": "kr-roh-moo-hyun-2003",
+    "date": "2003-02-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Roh Moo-hyun takes office",
+    "displayDescription": "Roh Moo-hyun begins a reformist presidency.",
+    "modelTags": [
+      "roh",
+      "inauguration",
+      "reform"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-roh-moo-hyun-2003-impeachment",
+    "countryId": "kor",
+    "termId": "kr-roh-moo-hyun-2003",
+    "date": "2004-03-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Impeachment",
+    "displayDescription": "The National Assembly impeaches Roh Moo-hyun, suspending his powers.",
+    "modelTags": [
+      "impeachment",
+      "assembly",
+      "crisis"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-goh-2004-goh-kun-acting-presidency",
+    "countryId": "kor",
+    "termId": "kr-goh-2004",
+    "date": "2004-03-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Goh Kun acting presidency",
+    "displayDescription": "Goh Kun assumes acting presidential duties during Roh impeachment.",
+    "modelTags": [
+      "goh",
+      "acting-president",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-goh-2004-roh-reinstated",
+    "countryId": "kor",
+    "termId": "kr-goh-2004",
+    "date": "2004-05-14",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Roh reinstated",
+    "displayDescription": "The Constitutional Court reinstates Roh Moo-hyun.",
+    "modelTags": [
+      "court",
+      "reinstatement",
+      "democracy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-roh-moo-hyun-2004-roh-returns",
+    "countryId": "kor",
+    "termId": "kr-roh-moo-hyun-2004",
+    "date": "2004-05-14",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Roh returns",
+    "displayDescription": "Roh Moo-hyun resumes the presidency after reinstatement.",
+    "modelTags": [
+      "roh",
+      "reinstatement",
+      "government"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-roh-moo-hyun-2004-second-inter-korean-summit",
+    "countryId": "kor",
+    "termId": "kr-roh-moo-hyun-2004",
+    "date": "2007-10-04",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Second inter-Korean summit",
+    "displayDescription": "Roh and Kim Jong Il hold a second inter-Korean summit in Pyongyang.",
+    "modelTags": [
+      "summit",
+      "reconciliation",
+      "korea"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-lee-myung-bak-2008-lee-myung-bak-takes-office",
+    "countryId": "kor",
+    "termId": "kr-lee-myung-bak-2008",
+    "date": "2008-02-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Lee Myung-bak takes office",
+    "displayDescription": "Lee Myung-bak begins a conservative presidency focused on economic growth.",
+    "modelTags": [
+      "lee",
+      "inauguration",
+      "economy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-lee-myung-bak-2008-us-beef-protests",
+    "countryId": "kor",
+    "termId": "kr-lee-myung-bak-2008",
+    "date": "2008-05-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "US beef protests",
+    "displayDescription": "Large candlelight protests challenge the government over imported US beef.",
+    "modelTags": [
+      "protest",
+      "beef",
+      "trade"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-lee-myung-bak-2008-seoul-g20",
+    "countryId": "kor",
+    "termId": "kr-lee-myung-bak-2008",
+    "date": "2010-11-11",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Seoul G20",
+    "displayDescription": "South Korea hosts the G20 summit in Seoul.",
+    "modelTags": [
+      "g20",
+      "seoul",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-park-geun-hye-2013-park-geun-hye-takes-office",
+    "countryId": "kor",
+    "termId": "kr-park-geun-hye-2013",
+    "date": "2013-02-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Park Geun-hye takes office",
+    "displayDescription": "Park Geun-hye becomes the first woman president of South Korea.",
+    "modelTags": [
+      "park",
+      "representation",
+      "inauguration"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-park-geun-hye-2013-sewol-ferry-disaster",
+    "countryId": "kor",
+    "termId": "kr-park-geun-hye-2013",
+    "date": "2014-04-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Sewol ferry disaster",
+    "displayDescription": "The Sewol ferry sinks, causing a national tragedy and a political crisis.",
+    "modelTags": [
+      "sewol",
+      "disaster",
+      "public-safety"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-park-geun-hye-2013-park-impeached",
+    "countryId": "kor",
+    "termId": "kr-park-geun-hye-2013",
+    "date": "2016-12-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Park impeached",
+    "displayDescription": "The National Assembly impeaches Park Geun-hye.",
+    "modelTags": [
+      "impeachment",
+      "assembly",
+      "crisis"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-hwang-2017-hwang-acting-presidency",
+    "countryId": "kor",
+    "termId": "kr-hwang-2017",
+    "date": "2016-12-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Hwang acting presidency",
+    "displayDescription": "Hwang Kyo-ahn assumes acting presidential duties during Park suspension.",
+    "modelTags": [
+      "hwang",
+      "acting-president",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-hwang-2017-moon-jae-in-inaugurated",
+    "countryId": "kor",
+    "termId": "kr-hwang-2017",
+    "date": "2017-05-10",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Moon Jae-in inaugurated",
+    "displayDescription": "Moon Jae-in takes office after the 2017 presidential election.",
+    "modelTags": [
+      "moon",
+      "inauguration",
+      "democracy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-moon-2017-moon-jae-in-takes-office",
+    "countryId": "kor",
+    "termId": "kr-moon-2017",
+    "date": "2017-05-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Moon Jae-in takes office",
+    "displayDescription": "Moon Jae-in begins a presidency focused on reconciliation and social reform.",
+    "modelTags": [
+      "moon",
+      "inauguration",
+      "reform"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-moon-2017-pyeongchang-olympics",
+    "countryId": "kor",
+    "termId": "kr-moon-2017",
+    "date": "2018-02-09",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Pyeongchang Olympics",
+    "displayDescription": "South Korea hosts the Winter Olympics and uses the event for diplomatic engagement.",
+    "modelTags": [
+      "olympics",
+      "pyeongchang",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-moon-2017-panmunjom-summit",
+    "countryId": "kor",
+    "termId": "kr-moon-2017",
+    "date": "2018-04-27",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Panmunjom summit",
+    "displayDescription": "Moon Jae-in and Kim Jong Un meet at Panmunjom and pledge denuclearization.",
+    "modelTags": [
+      "summit",
+      "panmunjom",
+      "reconciliation"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-yoon-2022-yoon-suk-yeol-takes-office",
+    "countryId": "kor",
+    "termId": "kr-yoon-2022",
+    "date": "2022-05-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Yoon Suk Yeol takes office",
+    "displayDescription": "Yoon Suk Yeol begins a presidency focused on alliance and market policy.",
+    "modelTags": [
+      "yoon",
+      "inauguration",
+      "government"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-yoon-2022-itaewon-crowd-crush",
+    "countryId": "kor",
+    "termId": "kr-yoon-2022",
+    "date": "2022-10-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Itaewon crowd crush",
+    "displayDescription": "A crowd crush in Seoul kills more than 150 people and triggers public anger.",
+    "modelTags": [
+      "itaewon",
+      "disaster",
+      "public-safety"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-yoon-2022-martial-law-declared",
+    "countryId": "kor",
+    "termId": "kr-yoon-2022",
+    "date": "2024-12-03",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Martial law declared",
+    "displayDescription": "Yoon Suk Yeol declares martial law, prompting a rapid constitutional crisis.",
+    "modelTags": [
+      "martial-law",
+      "crisis",
+      "democracy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-yoon-2022-yoon-impeached",
+    "countryId": "kor",
+    "termId": "kr-yoon-2022",
+    "date": "2024-12-14",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Yoon impeached",
+    "displayDescription": "The National Assembly impeaches Yoon Suk Yeol after the martial-law crisis.",
+    "modelTags": [
+      "impeachment",
+      "assembly",
+      "crisis"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-han-2024a-han-duck-soo-acting-presidency",
+    "countryId": "kor",
+    "termId": "kr-han-2024a",
+    "date": "2024-12-14",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Han Duck-soo acting presidency",
+    "displayDescription": "Han Duck-soo assumes acting presidential duties after Yoon impeachment.",
+    "modelTags": [
+      "han",
+      "acting-president",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-han-2024a-han-impeached",
+    "countryId": "kor",
+    "termId": "kr-han-2024a",
+    "date": "2024-12-27",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Han impeached",
+    "displayDescription": "The National Assembly impeaches acting president Han Duck-soo.",
+    "modelTags": [
+      "impeachment",
+      "acting-president",
+      "crisis"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-choi-2024-choi-sang-mok-acting-presidency",
+    "countryId": "kor",
+    "termId": "kr-choi-2024",
+    "date": "2024-12-27",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Choi Sang-mok acting presidency",
+    "displayDescription": "Choi Sang-mok assumes acting presidential duties.",
+    "modelTags": [
+      "choi",
+      "acting-president",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-choi-2024-han-reinstated",
+    "countryId": "kor",
+    "termId": "kr-choi-2024",
+    "date": "2025-03-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Han reinstated",
+    "displayDescription": "The Constitutional Court overturns Han impeachment and he returns as acting president.",
+    "modelTags": [
+      "court",
+      "reinstatement",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-han-2025b-han-returns",
+    "countryId": "kor",
+    "termId": "kr-han-2025b",
+    "date": "2025-03-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Han returns",
+    "displayDescription": "Han Duck-soo resumes the acting presidency.",
+    "modelTags": [
+      "han",
+      "acting-president",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-han-2025b-han-resigns",
+    "countryId": "kor",
+    "termId": "kr-han-2025b",
+    "date": "2025-05-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Han resigns",
+    "displayDescription": "Han Duck-soo resigns to run in the 2025 presidential election.",
+    "modelTags": [
+      "han",
+      "resignation",
+      "election"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-lee-ju-ho-2025-lee-ju-ho-acting-presidency",
+    "countryId": "kor",
+    "termId": "kr-lee-ju-ho-2025",
+    "date": "2025-05-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Lee Ju-ho acting presidency",
+    "displayDescription": "Lee Ju-ho takes over the final acting period before the election.",
+    "modelTags": [
+      "lee-ju-ho",
+      "acting-president",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-lee-ju-ho-2025-lee-jae-myung-inaugurated",
+    "countryId": "kor",
+    "termId": "kr-lee-ju-ho-2025",
+    "date": "2025-06-04",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Lee Jae-myung inaugurated",
+    "displayDescription": "Lee Jae-myung wins the 2025 election and takes office.",
+    "modelTags": [
+      "election",
+      "inauguration",
+      "democracy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-lee-jae-myung-2025-lee-jae-myung-takes-office",
+    "countryId": "kor",
+    "termId": "kr-lee-jae-myung-2025",
+    "date": "2025-06-04",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Lee Jae-myung takes office",
+    "displayDescription": "Lee Jae-myung begins a presidency amid economic and political polarization.",
+    "modelTags": [
+      "lee-jae-myung",
+      "inauguration",
+      "government"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "kr-lee-jae-myung-2025-apec-gyeongju",
+    "countryId": "kor",
+    "termId": "kr-lee-jae-myung-2025",
+    "date": "2025-10-31",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "APEC Gyeongju",
+    "displayDescription": "South Korea hosts the APEC summit in Gyeongju.",
+    "modelTags": [
+      "apec",
+      "gyeongju",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  }
+]

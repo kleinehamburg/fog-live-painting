@@ -1,0 +1,904 @@
+[
+  {
+    "id": "eu-hallstein-1958-hallstein-commission-begins",
+    "countryId": "eu",
+    "termId": "eu-hallstein-1958",
+    "date": "1958-01-07",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Hallstein Commission begins",
+    "displayDescription": "The first European Commission takes office under Walter Hallstein.",
+    "modelTags": [
+      "commission",
+      "eec",
+      "integration"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-hallstein-1958-common-agricultural-policy",
+    "countryId": "eu",
+    "termId": "eu-hallstein-1958",
+    "date": "1962-01-14",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Common agricultural policy",
+    "displayDescription": "The EEC adopts the first common agricultural policy framework.",
+    "modelTags": [
+      "agriculture",
+      "common-market",
+      "policy"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-hallstein-1958-empty-chair-crisis",
+    "countryId": "eu",
+    "termId": "eu-hallstein-1958",
+    "date": "1965-07-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Empty chair crisis",
+    "displayDescription": "France withdraws from Council meetings in a dispute over Community authority.",
+    "modelTags": [
+      "empty-chair",
+      "france",
+      "crisis"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-hallstein-1958-merger-treaty-transition",
+    "countryId": "eu",
+    "termId": "eu-hallstein-1958",
+    "date": "1967-06-30",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Merger treaty transition",
+    "displayDescription": "The separate European executives prepare to merge into a single Commission.",
+    "modelTags": [
+      "merger",
+      "institutions",
+      "transition"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-rey-1967-rey-commission-begins",
+    "countryId": "eu",
+    "termId": "eu-rey-1967",
+    "date": "1967-07-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Rey Commission begins",
+    "displayDescription": "Jean Rey leads the newly merged Commission of the European Communities.",
+    "modelTags": [
+      "rey",
+      "merger",
+      "commission"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-rey-1967-customs-union-completed",
+    "countryId": "eu",
+    "termId": "eu-rey-1967",
+    "date": "1968-07-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Customs union completed",
+    "displayDescription": "The customs union among the original member states is completed.",
+    "modelTags": [
+      "customs-union",
+      "trade",
+      "integration"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-rey-1967-hague-summit",
+    "countryId": "eu",
+    "termId": "eu-rey-1967",
+    "date": "1969-12-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Hague summit",
+    "displayDescription": "European leaders agree to advance monetary and political integration.",
+    "modelTags": [
+      "summit",
+      "integration",
+      "monetary"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-malfatti-1970-malfatti-commission-begins",
+    "countryId": "eu",
+    "termId": "eu-malfatti-1970",
+    "date": "1970-07-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Malfatti Commission begins",
+    "displayDescription": "Franco Maria Malfatti leads the Commission during enlargement preparations.",
+    "modelTags": [
+      "malfatti",
+      "commission",
+      "enlargement"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-malfatti-1970-accession-treaties-signed",
+    "countryId": "eu",
+    "termId": "eu-malfatti-1970",
+    "date": "1972-01-22",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Accession treaties signed",
+    "displayDescription": "Treaties are signed for the first enlargement of the European Communities.",
+    "modelTags": [
+      "enlargement",
+      "accession",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-mansholt-1972-mansholt-commission-begins",
+    "countryId": "eu",
+    "termId": "eu-mansholt-1972",
+    "date": "1972-03-22",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Mansholt Commission begins",
+    "displayDescription": "Sicco Mansholt leads a short Commission during the enlargement transition.",
+    "modelTags": [
+      "mansholt",
+      "commission",
+      "transition"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-mansholt-1972-paris-summit",
+    "countryId": "eu",
+    "termId": "eu-mansholt-1972",
+    "date": "1972-10-19",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Paris summit",
+    "displayDescription": "European leaders commit to economic and monetary union.",
+    "modelTags": [
+      "summit",
+      "monetary",
+      "integration"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-ortoli-1973-ortoli-commission-begins",
+    "countryId": "eu",
+    "termId": "eu-ortoli-1973",
+    "date": "1973-01-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Ortoli Commission begins",
+    "displayDescription": "The first enlarged Commission takes office.",
+    "modelTags": [
+      "ortoli",
+      "enlargement",
+      "commission"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-ortoli-1973-lomé-convention",
+    "countryId": "eu",
+    "termId": "eu-ortoli-1973",
+    "date": "1975-02-28",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Lomé Convention",
+    "displayDescription": "The Community establishes a development framework with African, Caribbean, and Pacific states.",
+    "modelTags": [
+      "lome",
+      "development",
+      "trade"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-jenkins-1977-jenkins-commission-begins",
+    "countryId": "eu",
+    "termId": "eu-jenkins-1977",
+    "date": "1977-01-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Jenkins Commission begins",
+    "displayDescription": "Roy Jenkins leads the Commission toward direct parliamentary elections.",
+    "modelTags": [
+      "jenkins",
+      "commission",
+      "democracy"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-jenkins-1977-first-european-parliament-election",
+    "countryId": "eu",
+    "termId": "eu-jenkins-1977",
+    "date": "1979-06-07",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "First European Parliament election",
+    "displayDescription": "Citizens directly elect the European Parliament for the first time.",
+    "modelTags": [
+      "election",
+      "parliament",
+      "democracy"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-jenkins-1977-greece-joins-the-communities",
+    "countryId": "eu",
+    "termId": "eu-jenkins-1977",
+    "date": "1981-01-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Greece joins the Communities",
+    "displayDescription": "Greece becomes the tenth member of the European Communities.",
+    "modelTags": [
+      "greece",
+      "enlargement",
+      "integration"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-thorn-1981-thorn-commission-begins",
+    "countryId": "eu",
+    "termId": "eu-thorn-1981",
+    "date": "1981-01-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Thorn Commission begins",
+    "displayDescription": "Gaston Thorn leads the Commission during budgetary and institutional tension.",
+    "modelTags": [
+      "thorn",
+      "commission",
+      "budget"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-thorn-1981-fontainebleau-agreement",
+    "countryId": "eu",
+    "termId": "eu-thorn-1981",
+    "date": "1984-06-26",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Fontainebleau agreement",
+    "displayDescription": "European leaders settle budget rebates and launch new policy initiatives.",
+    "modelTags": [
+      "fontainebleau",
+      "budget",
+      "integration"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-delors-1985-delors-commission-begins",
+    "countryId": "eu",
+    "termId": "eu-delors-1985",
+    "date": "1985-01-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Delors Commission begins",
+    "displayDescription": "Jacques Delors begins a decade of deep market integration.",
+    "modelTags": [
+      "delors",
+      "single-market",
+      "integration"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-delors-1985-single-european-act-signed",
+    "countryId": "eu",
+    "termId": "eu-delors-1985",
+    "date": "1986-02-17",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Single European Act signed",
+    "displayDescription": "Member states sign the Single European Act and commit to completing the single market.",
+    "modelTags": [
+      "single-act",
+      "market",
+      "reform"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-delors-1985-maastricht-treaty",
+    "countryId": "eu",
+    "termId": "eu-delors-1985",
+    "date": "1992-02-07",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Maastricht Treaty",
+    "displayDescription": "The Treaty on European Union is signed in Maastricht.",
+    "modelTags": [
+      "maastricht",
+      "european-union",
+      "integration"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-delors-1985-european-union-established",
+    "countryId": "eu",
+    "termId": "eu-delors-1985",
+    "date": "1993-11-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "European Union established",
+    "displayDescription": "The Maastricht Treaty enters into force and the European Union is established.",
+    "modelTags": [
+      "european-union",
+      "treaty",
+      "integration"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-santer-1995-santer-commission-begins",
+    "countryId": "eu",
+    "termId": "eu-santer-1995",
+    "date": "1995-01-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Santer Commission begins",
+    "displayDescription": "Jacques Santer leads the Commission after the 1995 enlargement.",
+    "modelTags": [
+      "santer",
+      "enlargement",
+      "commission"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-santer-1995-commission-resigns",
+    "countryId": "eu",
+    "termId": "eu-santer-1995",
+    "date": "1999-03-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Commission resigns",
+    "displayDescription": "The Santer Commission resigns after allegations of mismanagement.",
+    "modelTags": [
+      "resignation",
+      "accountability",
+      "crisis"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-marin-1999-marín-interim-commission",
+    "countryId": "eu",
+    "termId": "eu-marin-1999",
+    "date": "1999-03-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Marín interim Commission",
+    "displayDescription": "Manuel Marín leads the caretaker Commission after the resignation.",
+    "modelTags": [
+      "marin",
+      "interim",
+      "transition"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-marin-1999-prodi-takes-office",
+    "countryId": "eu",
+    "termId": "eu-marin-1999",
+    "date": "1999-09-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Prodi takes office",
+    "displayDescription": "Romano Prodi forms the next Commission.",
+    "modelTags": [
+      "prodi",
+      "transition",
+      "commission"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-prodi-1999-prodi-commission-begins",
+    "countryId": "eu",
+    "termId": "eu-prodi-1999",
+    "date": "1999-09-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Prodi Commission begins",
+    "displayDescription": "Romano Prodi leads the Commission during the euro launch and eastern enlargement.",
+    "modelTags": [
+      "prodi",
+      "commission",
+      "euro"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-prodi-1999-euro-enters-circulation",
+    "countryId": "eu",
+    "termId": "eu-prodi-1999",
+    "date": "2002-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Euro enters circulation",
+    "displayDescription": "Euro banknotes and coins enter everyday use across the euro area.",
+    "modelTags": [
+      "euro",
+      "currency",
+      "integration"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-prodi-1999-2004-enlargement",
+    "countryId": "eu",
+    "termId": "eu-prodi-1999",
+    "date": "2004-05-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "2004 enlargement",
+    "displayDescription": "Ten new member states join the European Union.",
+    "modelTags": [
+      "enlargement",
+      "europe",
+      "integration"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-barroso-2004-barroso-commission-begins",
+    "countryId": "eu",
+    "termId": "eu-barroso-2004",
+    "date": "2004-11-22",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Barroso Commission begins",
+    "displayDescription": "José Manuel Barroso leads the Commission through treaty and financial crises.",
+    "modelTags": [
+      "barroso",
+      "commission",
+      "reform"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-barroso-2004-bulgaria-and-romania-join",
+    "countryId": "eu",
+    "termId": "eu-barroso-2004",
+    "date": "2007-01-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Bulgaria and Romania join",
+    "displayDescription": "Bulgaria and Romania become EU member states.",
+    "modelTags": [
+      "enlargement",
+      "bulgaria",
+      "romania"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-barroso-2004-lisbon-treaty-enters-into-force",
+    "countryId": "eu",
+    "termId": "eu-barroso-2004",
+    "date": "2009-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Lisbon Treaty enters into force",
+    "displayDescription": "The Lisbon Treaty reforms EU institutions and leadership.",
+    "modelTags": [
+      "lisbon",
+      "treaty",
+      "institutions"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-barroso-2004-croatia-joins-the-eu",
+    "countryId": "eu",
+    "termId": "eu-barroso-2004",
+    "date": "2013-07-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Croatia joins the EU",
+    "displayDescription": "Croatia becomes the twenty-eighth EU member state.",
+    "modelTags": [
+      "croatia",
+      "enlargement",
+      "europe"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-juncker-2014-juncker-commission-begins",
+    "countryId": "eu",
+    "termId": "eu-juncker-2014",
+    "date": "2014-11-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Juncker Commission begins",
+    "displayDescription": "Jean-Claude Juncker begins a term focused on investment and reform.",
+    "modelTags": [
+      "juncker",
+      "commission",
+      "investment"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-juncker-2014-migration-crisis",
+    "countryId": "eu",
+    "termId": "eu-juncker-2014",
+    "date": "2015-09-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Migration crisis",
+    "displayDescription": "The Commission proposes refugee relocation and emergency support measures.",
+    "modelTags": [
+      "migration",
+      "refugees",
+      "emergency"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-juncker-2014-brexit-referendum",
+    "countryId": "eu",
+    "termId": "eu-juncker-2014",
+    "date": "2016-06-23",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Brexit referendum",
+    "displayDescription": "The United Kingdom votes to leave the European Union.",
+    "modelTags": [
+      "brexit",
+      "referendum",
+      "disintegration"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-juncker-2014-rome-declaration",
+    "countryId": "eu",
+    "termId": "eu-juncker-2014",
+    "date": "2017-03-25",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Rome Declaration",
+    "displayDescription": "EU leaders mark the Treaties of Rome anniversary and recommit to integration.",
+    "modelTags": [
+      "rome",
+      "integration",
+      "anniversary"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-von-der-leyen-2019-von-der-leyen-commission-begins",
+    "countryId": "eu",
+    "termId": "eu-von-der-leyen-2019",
+    "date": "2019-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "von der Leyen Commission begins",
+    "displayDescription": "Ursula von der Leyen leads the Commission into a period of crises and green investment.",
+    "modelTags": [
+      "von-der-leyen",
+      "commission",
+      "green-deal"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-von-der-leyen-2019-recovery-fund",
+    "countryId": "eu",
+    "termId": "eu-von-der-leyen-2019",
+    "date": "2020-07-21",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Recovery fund",
+    "displayDescription": "EU leaders agree on a joint recovery fund after the COVID-19 shock.",
+    "modelTags": [
+      "recovery-fund",
+      "covid-19",
+      "economy"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-von-der-leyen-2019-ukraine-response",
+    "countryId": "eu",
+    "termId": "eu-von-der-leyen-2019",
+    "date": "2022-02-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Ukraine response",
+    "displayDescription": "The EU imposes sanctions and expands support after Russia invades Ukraine.",
+    "modelTags": [
+      "ukraine",
+      "sanctions",
+      "security"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-von-der-leyen-2019-von-der-leyen-re-elected",
+    "countryId": "eu",
+    "termId": "eu-von-der-leyen-2019",
+    "date": "2024-07-18",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "von der Leyen re-elected",
+    "displayDescription": "The European Parliament re-elects Ursula von der Leyen as Commission president.",
+    "modelTags": [
+      "election",
+      "commission",
+      "mandate"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  }
+]

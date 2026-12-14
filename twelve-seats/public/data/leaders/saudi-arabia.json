@@ -1,0 +1,162 @@
+[
+  {
+    "id": "sa-ibn-saud-1945",
+    "countryId": "sau",
+    "name": "Abdulaziz ibn Saud",
+    "office": "King",
+    "startDate": "1945-01-01",
+    "endDate": "1953-11-09",
+    "birthDate": "1875-01-15",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "notes": "Final portion of the reign that began in 1932.",
+    "recordSummary": "The final phase of Ibn Saud reign, the Quincy meeting, the founding of the United Nations, and the expansion of oil production define the archive segment.",
+    "counterReading": "State formation and oil diplomacy coexist.",
+    "zodiacReading": "Dog birth sign meets Rooster term sign: a clash reading. Boundary case: dog under Lunar New Year; pig under Gregorian-year convention."
+  },
+  {
+    "id": "sa-saud-1953",
+    "countryId": "sau",
+    "name": "Saud bin Abdulaziz",
+    "office": "King",
+    "startDate": "1953-11-09",
+    "endDate": "1964-11-02",
+    "birthDate": "1902-01-15",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "notes": "",
+    "recordSummary": "A period of fiscal strain, palace conflict, and early administrative modernization ends with Saud deposition.",
+    "counterReading": "Modernization and internal royal rivalry coexist.",
+    "zodiacReading": "Ox birth sign meets Snake term sign: a harmony reading. Boundary case: ox under Lunar New Year; tiger under Gregorian-year convention."
+  },
+  {
+    "id": "sa-faisal-1964",
+    "countryId": "sau",
+    "name": "Faisal bin Abdulaziz",
+    "office": "King",
+    "startDate": "1964-11-02",
+    "endDate": "1975-03-25",
+    "birthDate": "1906-04-14",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "notes": "",
+    "recordSummary": "Fiscal reform, the 1967 war, the 1973 oil embargo, and modernization define the term.",
+    "counterReading": "Regional conflict and oil diplomacy coexist.",
+    "zodiacReading": "Horse birth sign meets Dragon term sign: a neutral reading."
+  },
+  {
+    "id": "sa-khalid-1975",
+    "countryId": "sau",
+    "name": "Khalid bin Abdulaziz",
+    "office": "King",
+    "startDate": "1975-03-25",
+    "endDate": "1982-06-13",
+    "birthDate": "1913-02-13",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "notes": "",
+    "recordSummary": "The oil boom, the Grand Mosque seizure, and rapid state expansion define the term.",
+    "counterReading": "Prosperity and religious-political crisis coexist.",
+    "zodiacReading": "Ox birth sign meets Rabbit term sign: a neutral reading."
+  },
+  {
+    "id": "sa-fahd-1982",
+    "countryId": "sau",
+    "name": "Fahd bin Abdulaziz",
+    "office": "King",
+    "startDate": "1982-06-13",
+    "endDate": "2005-08-01",
+    "birthDate": "1921-03-16",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "notes": "",
+    "recordSummary": "The Gulf War, the 1990s fiscal squeeze, and the 2003 Riyadh bombings define the term.",
+    "counterReading": "Regional security and domestic pressure coexist.",
+    "zodiacReading": "Rooster birth sign meets Dog term sign: a clash reading."
+  },
+  {
+    "id": "sa-abdullah-2005",
+    "countryId": "sau",
+    "name": "Abdullah bin Abdulaziz",
+    "office": "King",
+    "startDate": "2005-08-01",
+    "endDate": "2015-01-23",
+    "birthDate": "1924-08-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "notes": "",
+    "recordSummary": "The Arab Spring, the Bahrain intervention, and incremental social reform define the term.",
+    "counterReading": "Reform and regional intervention coexist.",
+    "zodiacReading": "Rat birth sign meets Rooster term sign: a neutral reading."
+  },
+  {
+    "id": "sa-salman-2015",
+    "countryId": "sau",
+    "name": "Salman bin Abdulaziz",
+    "office": "King",
+    "startDate": "2015-01-23",
+    "endDate": "2022-09-27",
+    "birthDate": "1935-12-31",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "notes": "King Salman remains head of state after 2022; the following term tracks the effective executive office of the prime minister.",
+    "recordSummary": "The Yemen war, Vision 2030, the anti-corruption campaign, and Mohammed bin Salman rise define the term.",
+    "counterReading": "Economic transformation and authoritarian consolidation coexist.",
+    "zodiacReading": "Pig birth sign meets Goat term sign: a harmony reading."
+  },
+  {
+    "id": "sa-mbs-2022",
+    "countryId": "sau",
+    "name": "Mohammed bin Salman",
+    "office": "Prime Minister / effective executive",
+    "startDate": "2022-09-27",
+    "endDate": null,
+    "birthDate": "1985-08-31",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "notes": "Prime minister and effective executive; King Salman remains head of state.",
+    "recordSummary": "The formal premiership, Saudi-Iran normalization, Vision 2030 investment, and the 2034 World Cup award define the current term.",
+    "counterReading": "The current term is in progress; its record is too recent for a stable retrospective reading.",
+    "zodiacReading": "Ox birth sign meets Tiger term sign: a neutral reading."
+  }
+]

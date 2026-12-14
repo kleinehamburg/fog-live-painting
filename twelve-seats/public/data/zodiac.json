@@ -1,0 +1,7 @@
+{
+  "signs": ["rat", "ox", "tiger", "rabbit", "dragon", "snake", "horse", "goat", "monkey", "rooster", "dog", "pig"],
+  "harmonyPairs": [["rat", "ox"], ["tiger", "pig"], ["rabbit", "dog"], ["dragon", "rooster"], ["snake", "monkey"], ["horse", "goat"]],
+  "harmonyGroups": [["rat", "dragon", "monkey"], ["ox", "snake", "rooster"], ["tiger", "horse", "dog"], ["rabbit", "goat", "pig"]],
+  "clashPairs": [["rat", "horse"], ["ox", "goat"], ["tiger", "monkey"], ["rabbit", "rooster"], ["dragon", "dog"], ["snake", "pig"]],
+  "harmPairs": [["rat", "goat"], ["ox", "horse"], ["tiger", "snake"], ["rabbit", "dragon"], ["monkey", "pig"], ["rooster", "dog"]]
+}

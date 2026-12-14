@@ -1,0 +1,362 @@
+[
+  {
+    "id": "in-nehru-1947",
+    "countryId": "ind",
+    "name": "Jawaharlal Nehru",
+    "office": "Prime Minister",
+    "startDate": "1947-08-15",
+    "endDate": "1964-05-27",
+    "birthDate": "1889-11-14",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Independence, partition, the Constitution, the Non-Aligned Movement, and the 1962 Sino-Indian War define the term.",
+    "counterReading": "State-building and regional conflict coexist.",
+    "zodiacReading": "Ox birth sign meets Pig term sign: a neutral reading."
+  },
+  {
+    "id": "in-nanda-1964",
+    "countryId": "ind",
+    "name": "Gulzarilal Nanda",
+    "office": "Acting Prime Minister",
+    "startDate": "1964-05-27",
+    "endDate": "1964-06-09",
+    "birthDate": "1898-07-04",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A short acting term manages the transition after Nehru death.",
+    "counterReading": "The interim period is too brief for a stable retrospective reading.",
+    "zodiacReading": "Dog birth sign meets Dragon term sign: a clash reading."
+  },
+  {
+    "id": "in-shastri-1964",
+    "countryId": "ind",
+    "name": "Lal Bahadur Shastri",
+    "office": "Prime Minister",
+    "startDate": "1964-06-09",
+    "endDate": "1966-01-11",
+    "birthDate": "1904-10-02",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Green Revolution, the 1965 war with Pakistan, and the Tashkent Declaration define the term.",
+    "counterReading": "Agricultural modernization and war coexist.",
+    "zodiacReading": "Dragon birth sign meets Dragon term sign: a mixed reading."
+  },
+  {
+    "id": "in-nanda-1966",
+    "countryId": "ind",
+    "name": "Gulzarilal Nanda",
+    "office": "Acting Prime Minister",
+    "startDate": "1966-01-11",
+    "endDate": "1966-01-24",
+    "birthDate": "1898-07-04",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A short acting term manages the transition after Shastri death.",
+    "counterReading": "The interim period is too brief for a stable retrospective reading.",
+    "zodiacReading": "Dog birth sign meets Horse term sign: a harmony reading."
+  },
+  {
+    "id": "in-indira-1966",
+    "countryId": "ind",
+    "name": "Indira Gandhi",
+    "office": "Prime Minister",
+    "startDate": "1966-01-24",
+    "endDate": "1977-03-24",
+    "birthDate": "1917-11-19",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Green Revolution, bank nationalization, the 1971 war, and the Emergency define the term.",
+    "counterReading": "Social reform and authoritarian rupture coexist.",
+    "zodiacReading": "Snake birth sign meets Horse term sign: a neutral reading."
+  },
+  {
+    "id": "in-desai-1977",
+    "countryId": "ind",
+    "name": "Morarji Desai",
+    "office": "Prime Minister",
+    "startDate": "1977-03-24",
+    "endDate": "1979-07-28",
+    "birthDate": "1896-02-29",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Janata government ends the Emergency and restores competitive politics.",
+    "counterReading": "Democratic restoration and coalition instability coexist.",
+    "zodiacReading": "Monkey birth sign meets Snake term sign: a harmony reading."
+  },
+  {
+    "id": "in-charan-1979",
+    "countryId": "ind",
+    "name": "Charan Singh",
+    "office": "Prime Minister",
+    "startDate": "1979-07-28",
+    "endDate": "1980-01-14",
+    "birthDate": "1902-12-23",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A short coalition government struggles with defections and economic pressure.",
+    "counterReading": "The term is too brief for a stable retrospective reading.",
+    "zodiacReading": "Tiger birth sign meets Goat term sign: a neutral reading."
+  },
+  {
+    "id": "in-indira-1980",
+    "countryId": "ind",
+    "name": "Indira Gandhi",
+    "office": "Prime Minister",
+    "startDate": "1980-01-14",
+    "endDate": "1984-10-31",
+    "birthDate": "1917-11-19",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Economic liberalization, Operation Blue Star, and the assassination define the term.",
+    "counterReading": "State consolidation and political violence coexist.",
+    "zodiacReading": "Snake birth sign meets Monkey term sign: a harmony reading."
+  },
+  {
+    "id": "in-rajiv-1984",
+    "countryId": "ind",
+    "name": "Rajiv Gandhi",
+    "office": "Prime Minister",
+    "startDate": "1984-10-31",
+    "endDate": "1989-12-02",
+    "birthDate": "1944-08-20",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The computer and telecom revolution, the Punjab Accord, and the Bofors scandal define the term.",
+    "counterReading": "Modernization and corruption allegations coexist.",
+    "zodiacReading": "Monkey birth sign meets Rat term sign: a harmony reading."
+  },
+  {
+    "id": "in-vp-singh-1989",
+    "countryId": "ind",
+    "name": "V. P. Singh",
+    "office": "Prime Minister",
+    "startDate": "1989-12-02",
+    "endDate": "1990-11-10",
+    "birthDate": "1931-06-25",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The National Front government, the Mandal Commission, and the Gulf crisis define the term.",
+    "counterReading": "Social justice and coalition crisis coexist.",
+    "zodiacReading": "Goat birth sign meets Snake term sign: a neutral reading."
+  },
+  {
+    "id": "in-chandra-1990",
+    "countryId": "ind",
+    "name": "Chandra Shekhar",
+    "office": "Prime Minister",
+    "startDate": "1990-11-10",
+    "endDate": "1991-06-21",
+    "birthDate": "1927-07-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A minority government confronts the Gulf War and a balance-of-payments crisis.",
+    "counterReading": "Political weakness and external crisis coexist.",
+    "zodiacReading": "Rabbit birth sign meets Horse term sign: a neutral reading."
+  },
+  {
+    "id": "in-rao-1991",
+    "countryId": "ind",
+    "name": "P. V. Narasimha Rao",
+    "office": "Prime Minister",
+    "startDate": "1991-06-21",
+    "endDate": "1996-05-16",
+    "birthDate": "1921-06-28",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Economic liberalization, the Babri Masjid demolition, and the Look East policy define the term.",
+    "counterReading": "Market reform and communal rupture coexist.",
+    "zodiacReading": "Rooster birth sign meets Goat term sign: a neutral reading."
+  },
+  {
+    "id": "in-vajpayee-1996",
+    "countryId": "ind",
+    "name": "Atal Bihari Vajpayee",
+    "office": "Prime Minister",
+    "startDate": "1996-05-16",
+    "endDate": "1996-06-01",
+    "birthDate": "1924-12-25",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A short BJP-led government tests the limits of coalition politics.",
+    "counterReading": "The term is too brief for a stable retrospective reading.",
+    "zodiacReading": "Rat birth sign meets Rat term sign: a mixed reading."
+  },
+  {
+    "id": "in-gowda-1996",
+    "countryId": "ind",
+    "name": "H. D. Deve Gowda",
+    "office": "Prime Minister",
+    "startDate": "1996-06-01",
+    "endDate": "1997-04-21",
+    "birthDate": "1933-05-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The United Front government advances economic reform and coalition management.",
+    "counterReading": "Reform and coalition dependence coexist.",
+    "zodiacReading": "Rooster birth sign meets Rat term sign: a neutral reading."
+  },
+  {
+    "id": "in-gujral-1997",
+    "countryId": "ind",
+    "name": "I. K. Gujral",
+    "office": "Prime Minister",
+    "startDate": "1997-04-21",
+    "endDate": "1998-03-19",
+    "birthDate": "1919-12-04",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Gujral Doctrine and coalition politics define the term.",
+    "counterReading": "Regional diplomacy and domestic fragility coexist.",
+    "zodiacReading": "Goat birth sign meets Ox term sign: a clash reading."
+  },
+  {
+    "id": "in-vajpayee-1998",
+    "countryId": "ind",
+    "name": "Atal Bihari Vajpayee",
+    "office": "Prime Minister",
+    "startDate": "1998-03-19",
+    "endDate": "2004-05-22",
+    "birthDate": "1924-12-25",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Nuclear tests, the Kargil War, economic reform, and the Gujarat riots define the term.",
+    "counterReading": "Strategic assertiveness and domestic conflict coexist.",
+    "zodiacReading": "Rat birth sign meets Tiger term sign: a neutral reading."
+  },
+  {
+    "id": "in-manmohan-2004",
+    "countryId": "ind",
+    "name": "Manmohan Singh",
+    "office": "Prime Minister",
+    "startDate": "2004-05-22",
+    "endDate": "2014-05-26",
+    "birthDate": "1932-09-26",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The UPA government, the nuclear deal, high growth, and the 2008 Mumbai attacks define the term.",
+    "counterReading": "Growth and security crisis coexist.",
+    "zodiacReading": "Monkey birth sign meets Monkey term sign: a mixed reading."
+  },
+  {
+    "id": "in-modi-2014",
+    "countryId": "ind",
+    "name": "Narendra Modi",
+    "office": "Prime Minister",
+    "startDate": "2014-05-26",
+    "endDate": null,
+    "birthDate": "1950-09-17",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "notes": "",
+    "recordSummary": "GST, demonetization, Article 370, COVID-19, and digital public infrastructure define the term.",
+    "counterReading": "Centralization and economic transformation coexist.",
+    "zodiacReading": "Tiger birth sign meets Horse term sign: a harmony reading."
+  }
+]

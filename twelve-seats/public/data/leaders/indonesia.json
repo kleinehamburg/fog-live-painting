@@ -1,0 +1,182 @@
+[
+  {
+    "id": "id-sukarno-1945",
+    "countryId": "idn",
+    "name": "Sukarno",
+    "office": "President",
+    "startDate": "1945-08-17",
+    "endDate": "1967-03-12",
+    "birthDate": "1901-06-06",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "notes": "Under the parliamentary system of 1945-1959, prime ministers exercised day-to-day executive power while Sukarno served as head of state.",
+    "recordSummary": "Independence, the national revolution, the Bandung Conference, Guided Democracy, and the 1965 political rupture define the term.",
+    "counterReading": "State-building and authoritarian consolidation coexist.",
+    "zodiacReading": "Ox birth sign meets Rooster term sign: a harmony reading."
+  },
+  {
+    "id": "id-suharto-1967",
+    "countryId": "idn",
+    "name": "Suharto",
+    "office": "Acting President",
+    "startDate": "1967-03-12",
+    "endDate": "1968-03-27",
+    "birthDate": "1921-06-08",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "notes": "Acting president before formal election.",
+    "recordSummary": "The acting presidency consolidates power after Sukarno transfers authority and the MPRS removes him from office.",
+    "counterReading": "Military consolidation and political transition coexist.",
+    "zodiacReading": "Rooster birth sign meets Goat term sign: a neutral reading."
+  },
+  {
+    "id": "id-suharto-1968",
+    "countryId": "idn",
+    "name": "Suharto",
+    "office": "President",
+    "startDate": "1968-03-27",
+    "endDate": "1998-05-21",
+    "birthDate": "1921-06-08",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The New Order, rapid economic development, East Timor, and the 1997-98 financial crisis define the term.",
+    "counterReading": "Development and authoritarian rule coexist.",
+    "zodiacReading": "Rooster birth sign meets Monkey term sign: a neutral reading."
+  },
+  {
+    "id": "id-habibie-1998",
+    "countryId": "idn",
+    "name": "B. J. Habibie",
+    "office": "President",
+    "startDate": "1998-05-21",
+    "endDate": "1999-10-20",
+    "birthDate": "1936-06-25",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Democratic opening, East Timor self-determination, and the 1999 transition define the term.",
+    "counterReading": "Reform and territorial loss coexist.",
+    "zodiacReading": "Rat birth sign meets Tiger term sign: a neutral reading."
+  },
+  {
+    "id": "id-wahid-1999",
+    "countryId": "idn",
+    "name": "Abdurrahman Wahid",
+    "office": "President",
+    "startDate": "1999-10-20",
+    "endDate": "2001-07-23",
+    "birthDate": "1940-09-07",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Democratic consolidation, regional conflict, and impeachment define the term.",
+    "counterReading": "Pluralist reform and institutional crisis coexist.",
+    "zodiacReading": "Dragon birth sign meets Rabbit term sign: a clash reading."
+  },
+  {
+    "id": "id-megawati-2001",
+    "countryId": "idn",
+    "name": "Megawati Sukarnoputri",
+    "office": "President",
+    "startDate": "2001-07-23",
+    "endDate": "2004-10-20",
+    "birthDate": "1947-01-23",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The first woman president, the Bali bombing, and the 2004 democratic transition define the term.",
+    "counterReading": "Representation and security crisis coexist.",
+    "zodiacReading": "Pig birth sign meets Snake term sign: a clash reading."
+  },
+  {
+    "id": "id-sby-2004",
+    "countryId": "idn",
+    "name": "Susilo Bambang Yudhoyono",
+    "office": "President",
+    "startDate": "2004-10-20",
+    "endDate": "2014-10-20",
+    "birthDate": "1949-09-09",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Direct presidential elections, the 2004 tsunami, the Aceh peace agreement, and sustained growth define the term.",
+    "counterReading": "Disaster recovery and democratic stabilization coexist.",
+    "zodiacReading": "Ox birth sign meets Monkey term sign: a neutral reading."
+  },
+  {
+    "id": "id-jokowi-2014",
+    "countryId": "idn",
+    "name": "Joko Widodo",
+    "office": "President",
+    "startDate": "2014-10-20",
+    "endDate": "2024-10-20",
+    "birthDate": "1961-06-21",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Infrastructure development, the 2022 G20 presidency, the COVID-19 pandemic, and the capital relocation plan define the term.",
+    "counterReading": "Development and public-health crisis coexist.",
+    "zodiacReading": "Ox birth sign meets Horse term sign: a clash reading."
+  },
+  {
+    "id": "id-prabowo-2024",
+    "countryId": "idn",
+    "name": "Prabowo Subianto",
+    "office": "President",
+    "startDate": "2024-10-20",
+    "endDate": null,
+    "birthDate": "1951-10-17",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The current presidency begins with social programs, food policy, sovereign-fund strategy, and a contested institutional landscape.",
+    "counterReading": "The current term is in progress; its record is too recent for a stable retrospective reading.",
+    "zodiacReading": "Rabbit birth sign meets Dragon term sign: a clash reading."
+  }
+]

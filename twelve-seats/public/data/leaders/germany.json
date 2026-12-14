@@ -1,0 +1,202 @@
+[
+  {
+    "id": "de-adenauer-1949",
+    "countryId": "deu",
+    "name": "Konrad Adenauer",
+    "office": "Chancellor",
+    "startDate": "1949-09-15",
+    "endDate": "1963-10-16",
+    "birthDate": "1876-01-05",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "notes": "",
+    "recordSummary": "Western integration, NATO accession, the Treaty of Rome, and the Berlin Wall define the term.",
+    "counterReading": "Integration and national division coexist.",
+    "zodiacReading": "Pig birth sign meets Ox term sign: a neutral reading. Boundary case: pig under Lunar New Year; rat under Gregorian-year convention."
+  },
+  {
+    "id": "de-erhard-1963",
+    "countryId": "deu",
+    "name": "Ludwig Erhard",
+    "office": "Chancellor",
+    "startDate": "1963-10-16",
+    "endDate": "1966-12-01",
+    "birthDate": "1897-02-04",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "notes": "",
+    "recordSummary": "The economic miracle and its slowdown, coalition tensions, and the 1965 election define the term.",
+    "counterReading": "Economic reputation and political fragility coexist.",
+    "zodiacReading": "Rooster birth sign meets Rabbit term sign: a clash reading."
+  },
+  {
+    "id": "de-kiesinger-1966",
+    "countryId": "deu",
+    "name": "Kurt Georg Kiesinger",
+    "office": "Chancellor",
+    "startDate": "1966-12-01",
+    "endDate": "1969-10-21",
+    "birthDate": "1904-04-06",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "notes": "",
+    "recordSummary": "Grand coalition, student protests, and the Prague Spring define the term.",
+    "counterReading": "Stability and social rupture coexist.",
+    "zodiacReading": "Dragon birth sign meets Horse term sign: a neutral reading."
+  },
+  {
+    "id": "de-brandt-1969",
+    "countryId": "deu",
+    "name": "Willy Brandt",
+    "office": "Chancellor",
+    "startDate": "1969-10-21",
+    "endDate": "1974-05-07",
+    "birthDate": "1913-12-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "notes": "",
+    "recordSummary": "Ostpolitik, the Moscow and Basic Treaties, the Munich Olympics, and the oil shock define the term.",
+    "counterReading": "Opening and crisis coexist.",
+    "zodiacReading": "Ox birth sign meets Rooster term sign: a harmony reading."
+  },
+  {
+    "id": "de-schmidt-1974",
+    "countryId": "deu",
+    "name": "Helmut Schmidt",
+    "office": "Chancellor",
+    "startDate": "1974-05-16",
+    "endDate": "1982-10-01",
+    "birthDate": "1918-12-23",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "notes": "",
+    "recordSummary": "The German Autumn, NATO double-track decision, and economic stagnation define the term.",
+    "counterReading": "Security and economic pressure coexist.",
+    "zodiacReading": "Horse birth sign meets Tiger term sign: a harmony reading."
+  },
+  {
+    "id": "de-kohl-1982",
+    "countryId": "deu",
+    "name": "Helmut Kohl",
+    "office": "Chancellor",
+    "startDate": "1982-10-01",
+    "endDate": "1998-10-27",
+    "birthDate": "1930-04-03",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "notes": "",
+    "recordSummary": "The Berlin Wall, reunification, Maastricht, and coalition change define the term.",
+    "counterReading": "Integration and domestic adaptation coexist.",
+    "zodiacReading": "Horse birth sign meets Dog term sign: a harmony reading."
+  },
+  {
+    "id": "de-schroeder-1998",
+    "countryId": "deu",
+    "name": "Gerhard Schröder",
+    "office": "Chancellor",
+    "startDate": "1998-10-27",
+    "endDate": "2005-11-22",
+    "birthDate": "1944-04-07",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "notes": "",
+    "recordSummary": "The red-green coalition, Kosovo, the euro, Iraq opposition, and labour reform define the term.",
+    "counterReading": "International engagement and domestic reform coexist.",
+    "zodiacReading": "Monkey birth sign meets Tiger term sign: a clash reading."
+  },
+  {
+    "id": "de-merkel-2005",
+    "countryId": "deu",
+    "name": "Angela Merkel",
+    "office": "Chancellor",
+    "startDate": "2005-11-22",
+    "endDate": "2021-12-08",
+    "birthDate": "1954-07-17",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "notes": "",
+    "recordSummary": "The financial crisis, refugee policy, grand coalitions, and COVID-19 define the term.",
+    "counterReading": "Stability and crisis management coexist.",
+    "zodiacReading": "Horse birth sign meets Rooster term sign: a neutral reading."
+  },
+  {
+    "id": "de-scholz-2021",
+    "countryId": "deu",
+    "name": "Olaf Scholz",
+    "office": "Chancellor",
+    "startDate": "2021-12-08",
+    "endDate": "2025-05-06",
+    "birthDate": "1958-06-14",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "notes": "",
+    "recordSummary": "The traffic-light coalition, Ukraine support, the energy crisis, and the China strategy define the term.",
+    "counterReading": "Coalition and external crisis coexist.",
+    "zodiacReading": "Dog birth sign meets Ox term sign: a neutral reading."
+  },
+  {
+    "id": "de-merz-2025",
+    "countryId": "deu",
+    "name": "Friedrich Merz",
+    "office": "Chancellor",
+    "startDate": "2025-05-06",
+    "endDate": null,
+    "birthDate": "1955-11-11",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "notes": "",
+    "recordSummary": "The 2025 chancellorship, defence spending, an economic package, and European cooperation define the opening of the current term.",
+    "counterReading": "The current term is in progress; its record is too recent for a stable retrospective reading.",
+    "zodiacReading": "Goat birth sign meets Snake term sign: a neutral reading."
+  }
+]

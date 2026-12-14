@@ -1,0 +1,233 @@
+[
+  {
+    "id": "ru-stalin-1945",
+    "countryId": "rus",
+    "name": "Joseph Stalin",
+    "office": "General Secretary / Chairman of the Council of Ministers",
+    "startDate": "1945-01-01",
+    "endDate": "1953-03-05",
+    "birthDate": "1878-12-18",
+    "isActing": false,
+    "isCurrent": false,
+    "layer": "ghost",
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "notes": "USSR ghost layer.",
+    "recordSummary": "Victory in Europe, the Berlin Blockade, and the early nuclear programme define the final Stalin years.",
+    "counterReading": "The postwar victory cult and the intensification of repression pull the record in opposite directions.",
+    "zodiacReading": "Tiger birth sign meets Rooster term sign: a neutral reading."
+  },
+  {
+    "id": "ru-malenkov-1953",
+    "countryId": "rus",
+    "name": "Georgy Malenkov",
+    "office": "Premier / collective leadership",
+    "startDate": "1953-03-05",
+    "endDate": "1953-09-13",
+    "birthDate": "1902-01-08",
+    "isActing": false,
+    "isCurrent": false,
+    "layer": "ghost",
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "notes": "USSR ghost layer.",
+    "recordSummary": "A short collective leadership follows Stalin's death and struggles over reform and succession.",
+    "counterReading": "The brief term is difficult to separate from the wider post-Stalin transition.",
+    "zodiacReading": "Ox birth sign meets Snake term sign: a harmony reading. Boundary case: ox under Lunar New Year; tiger under Gregorian-year convention."
+  },
+  {
+    "id": "ru-khrushchev-1953",
+    "countryId": "rus",
+    "name": "Nikita Khrushchev",
+    "office": "First Secretary",
+    "startDate": "1953-09-13",
+    "endDate": "1964-10-14",
+    "birthDate": "1894-04-15",
+    "isActing": false,
+    "isCurrent": false,
+    "layer": "ghost",
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "notes": "USSR ghost layer.",
+    "recordSummary": "De-Stalinization, Sputnik, the Berlin Wall, and the Cuban Missile Crisis define the term.",
+    "counterReading": "Technological ambition and nuclear risk coexist with erratic political reform.",
+    "zodiacReading": "Horse birth sign meets Snake term sign: a neutral reading."
+  },
+  {
+    "id": "ru-brezhnev-1964",
+    "countryId": "rus",
+    "name": "Leonid Brezhnev",
+    "office": "General Secretary",
+    "startDate": "1964-10-14",
+    "endDate": "1982-11-10",
+    "birthDate": "1906-12-19",
+    "isActing": false,
+    "isCurrent": false,
+    "layer": "ghost",
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "notes": "USSR ghost layer.",
+    "recordSummary": "Détente, the Prague Spring, the Helsinki Accords, and the Afghan War define the term.",
+    "counterReading": "Stability and stagnation coexist across a long and increasingly rigid leadership.",
+    "zodiacReading": "Horse birth sign meets Dragon term sign: a neutral reading."
+  },
+  {
+    "id": "ru-andropov-1982",
+    "countryId": "rus",
+    "name": "Yuri Andropov",
+    "office": "General Secretary",
+    "startDate": "1982-11-12",
+    "endDate": "1984-02-09",
+    "birthDate": "1914-06-15",
+    "isActing": false,
+    "isCurrent": false,
+    "layer": "ghost",
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "notes": "USSR ghost layer.",
+    "recordSummary": "A short reformist opening follows Brezhnev and confronts renewed Cold War tension.",
+    "counterReading": "The term is too brief to establish a durable reform record.",
+    "zodiacReading": "Tiger birth sign meets Dog term sign: a harmony reading."
+  },
+  {
+    "id": "ru-chernenko-1984",
+    "countryId": "rus",
+    "name": "Konstantin Chernenko",
+    "office": "General Secretary",
+    "startDate": "1984-02-13",
+    "endDate": "1985-03-10",
+    "birthDate": "1911-09-24",
+    "isActing": false,
+    "isCurrent": false,
+    "layer": "ghost",
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "notes": "USSR ghost layer.",
+    "recordSummary": "A brief caretaker leadership manages the final transition before Gorbachev.",
+    "counterReading": "The term is too short for a stable retrospective reading.",
+    "zodiacReading": "Pig birth sign meets Rat term sign: a neutral reading."
+  },
+  {
+    "id": "ru-gorbachev-1985",
+    "countryId": "rus",
+    "name": "Mikhail Gorbachev",
+    "office": "General Secretary / President",
+    "startDate": "1985-03-11",
+    "endDate": "1991-12-25",
+    "birthDate": "1931-03-02",
+    "isActing": false,
+    "isCurrent": false,
+    "layer": "ghost",
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "notes": "USSR ghost layer.",
+    "recordSummary": "Perestroika, glasnost, Chernobyl, the INF Treaty, and the Soviet collapse define the term.",
+    "counterReading": "Opening and disintegration are inseparable in the final Soviet record.",
+    "zodiacReading": "Goat birth sign meets Ox term sign: a clash reading."
+  },
+  {
+    "id": "ru-yeltsin-1991",
+    "countryId": "rus",
+    "name": "Boris Yeltsin",
+    "office": "President",
+    "startDate": "1991-12-25",
+    "endDate": "1999-12-31",
+    "birthDate": "1931-02-01",
+    "isActing": false,
+    "isCurrent": false,
+    "layer": "main",
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "notes": "Formal office and effective power are shown separately where they diverge.",
+    "recordSummary": "Market shock therapy, the 1993 constitutional crisis, the First Chechen War, and resignation define the term.",
+    "counterReading": "Democratic rupture and state weakness coexist with the creation of a new Russian order.",
+    "zodiacReading": "Horse birth sign meets Goat term sign: a harmony reading. Boundary case: horse under Lunar New Year; goat under Gregorian-year convention."
+  },
+  {
+    "id": "ru-putin-1999",
+    "countryId": "rus",
+    "name": "Vladimir Putin",
+    "office": "President",
+    "startDate": "1999-12-31",
+    "endDate": "2008-05-07",
+    "birthDate": "1952-10-07",
+    "isActing": false,
+    "isCurrent": false,
+    "layer": "main",
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "notes": "Formal office and effective power are shown separately where they diverge.",
+    "recordSummary": "Centralization, the Second Chechen War, the Yukos affair, and an oil-fueled recovery define the term.",
+    "counterReading": "State consolidation and economic recovery coexist with growing media and political control.",
+    "zodiacReading": "Dragon birth sign meets Rabbit term sign: a clash reading."
+  },
+  {
+    "id": "ru-medvedev-2008",
+    "countryId": "rus",
+    "name": "Dmitry Medvedev",
+    "office": "President",
+    "startDate": "2008-05-07",
+    "endDate": "2012-05-07",
+    "birthDate": "1965-09-14",
+    "isActing": false,
+    "isCurrent": false,
+    "layer": "main",
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "notes": "Formal office and effective power are shown separately where they diverge.",
+    "recordSummary": "The Georgia war, the financial crisis, the US reset, and the 2011 protest movement define the term.",
+    "counterReading": "Formal presidential authority coexisted with Putin's dominant influence as Prime Minister.",
+    "zodiacReading": "Snake birth sign meets Rat term sign: a neutral reading."
+  },
+  {
+    "id": "ru-putin-2012",
+    "countryId": "rus",
+    "name": "Vladimir Putin",
+    "office": "President",
+    "startDate": "2012-05-07",
+    "endDate": null,
+    "birthDate": "1952-10-07",
+    "isActing": false,
+    "isCurrent": true,
+    "layer": "main",
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "notes": "Formal office and effective power are shown separately where they diverge.",
+    "recordSummary": "Crimean annexation, constitutional changes, the Ukraine invasion, and domestic repression define the term.",
+    "counterReading": "The current term remains in progress; its record is too recent for a stable retrospective reading.",
+    "zodiacReading": "Dragon birth sign meets Dragon term sign: a mixed reading."
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "kr-rhee-1948",
+    "countryId": "kor",
+    "name": "Syngman Rhee",
+    "office": "President",
+    "startDate": "1948-07-24",
+    "endDate": "1960-04-26",
+    "birthDate": "1875-03-26",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The founding of the Republic of Korea, the Korean War, the armistice, and the 1960 April Revolution define the term.",
+    "counterReading": "State-building and authoritarian rule coexist.",
+    "zodiacReading": "Pig birth sign meets Rat term sign: a neutral reading."
+  },
+  {
+    "id": "kr-heo-1960a",
+    "countryId": "kor",
+    "name": "Heo Jeong",
+    "office": "Acting President",
+    "startDate": "1960-04-27",
+    "endDate": "1960-06-15",
+    "birthDate": "1896-04-08",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "Prime minister serving as acting president.",
+    "recordSummary": "An acting presidency manages the transition after Syngman Rhee resigns and the Second Republic takes shape.",
+    "counterReading": "The term is brief but opens a democratic opening.",
+    "zodiacReading": "Monkey birth sign meets Rat term sign: a harmony reading."
+  },
+  {
+    "id": "kr-kwak-1960",
+    "countryId": "kor",
+    "name": "Kwak Sang-hoon",
+    "office": "Acting President",
+    "startDate": "1960-06-16",
+    "endDate": "1960-06-23",
+    "birthDate": "1896-10-21",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "Speaker of the National Assembly serving as acting president.",
+    "recordSummary": "A seven-day acting presidency bridges the constitutional transition of June 1960.",
+    "counterReading": "The term is too brief for a stable retrospective reading.",
+    "zodiacReading": "Monkey birth sign meets Rat term sign: a harmony reading."
+  },
+  {
+    "id": "kr-heo-1960b",
+    "countryId": "kor",
+    "name": "Heo Jeong",
+    "office": "Acting President",
+    "startDate": "1960-06-23",
+    "endDate": "1960-08-08",
+    "birthDate": "1896-04-08",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "Prime minister serving as acting president.",
+    "recordSummary": "Heo Jeong returns as acting president while the Second Republic prepares new elections.",
+    "counterReading": "The term is dominated by institutional transition.",
+    "zodiacReading": "Monkey birth sign meets Rat term sign: a harmony reading."
+  },
+  {
+    "id": "kr-baek-1960",
+    "countryId": "kor",
+    "name": "Baek Nak-jun",
+    "office": "Acting President",
+    "startDate": "1960-08-08",
+    "endDate": "1960-08-13",
+    "birthDate": "1895-03-09",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "President of the House of Councillors serving as acting president.",
+    "recordSummary": "A brief acting presidency covers the final days before Yun Po-sun takes office.",
+    "counterReading": "The term is too brief for a stable retrospective reading.",
+    "zodiacReading": "Goat birth sign meets Rat term sign: a clash reading."
+  },
+  {
+    "id": "kr-yun-1960",
+    "countryId": "kor",
+    "name": "Yun Po-sun",
+    "office": "President",
+    "startDate": "1960-08-13",
+    "endDate": "1962-03-24",
+    "birthDate": "1897-08-26",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "Under the parliamentary Second Republic, Prime Minister Chang Myon exercised effective executive power during part of this presidency.",
+    "recordSummary": "The Second Republic, the parliamentary cabinet of Chang Myon, and the 1961 military coup define the term.",
+    "counterReading": "Democratic opening and military intervention coexist.",
+    "zodiacReading": "Rooster birth sign meets Rat term sign: a neutral reading."
+  },
+  {
+    "id": "kr-park-1962",
+    "countryId": "kor",
+    "name": "Park Chung Hee",
+    "office": "Acting President",
+    "startDate": "1962-03-24",
+    "endDate": "1963-12-17",
+    "birthDate": "1917-11-14",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "Chairman of the Supreme Council for National Reconstruction serving as acting president.",
+    "recordSummary": "Military rule under the Supreme Council for National Reconstruction and the 1963 transition to the Third Republic define the term.",
+    "counterReading": "Authoritarian control and state-led development coexist.",
+    "zodiacReading": "Snake birth sign meets Tiger term sign: a clash reading."
+  },
+  {
+    "id": "kr-park-1963",
+    "countryId": "kor",
+    "name": "Park Chung Hee",
+    "office": "President",
+    "startDate": "1963-12-17",
+    "endDate": "1979-10-26",
+    "birthDate": "1917-11-14",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Export-led industrialization, the Vietnam War, the Yushin Constitution, and the 1979 assassination define the term.",
+    "counterReading": "Economic growth and authoritarian repression coexist.",
+    "zodiacReading": "Snake birth sign meets Rabbit term sign: a neutral reading."
+  },
+  {
+    "id": "kr-choi-1979",
+    "countryId": "kor",
+    "name": "Choi Kyu-hah",
+    "office": "President",
+    "startDate": "1979-10-26",
+    "endDate": "1980-08-16",
+    "birthDate": "1919-07-16",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The transition after Park Chung Hee, the Gwangju Uprising, and the consolidation of military power define the term.",
+    "counterReading": "Constitutional transition and state violence coexist.",
+    "zodiacReading": "Goat birth sign meets Goat term sign: a mixed reading."
+  },
+  {
+    "id": "kr-park-choong-1980",
+    "countryId": "kor",
+    "name": "Park Choong-hoon",
+    "office": "Acting President",
+    "startDate": "1980-08-16",
+    "endDate": "1980-09-01",
+    "birthDate": "1919-01-19",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "Acting prime minister and acting president.",
+    "recordSummary": "An acting presidency manages the military transition before Chun Doo-hwan takes office.",
+    "counterReading": "The term is too brief for a stable retrospective reading.",
+    "zodiacReading": "Horse birth sign meets Monkey term sign: a neutral reading. Boundary case: horse under Lunar New Year; goat under Gregorian-year convention."
+  },
+  {
+    "id": "kr-chun-1980",
+    "countryId": "kor",
+    "name": "Chun Doo-hwan",
+    "office": "President",
+    "startDate": "1980-09-01",
+    "endDate": "1988-02-25",
+    "birthDate": "1931-01-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The Fifth Republic, the 1987 democratic uprising, and the transition to direct presidential elections define the term.",
+    "counterReading": "Economic growth and authoritarian rule coexist.",
+    "zodiacReading": "Horse birth sign meets Monkey term sign: a neutral reading. Boundary case: horse under Lunar New Year; goat under Gregorian-year convention."
+  },
+  {
+    "id": "kr-roh-tae-woo-1988",
+    "countryId": "kor",
+    "name": "Roh Tae-woo",
+    "office": "President",
+    "startDate": "1988-02-25",
+    "endDate": "1993-02-25",
+    "birthDate": "1932-12-04",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The Seoul Olympics, democratic consolidation, and the 1991 UN membership define the term.",
+    "counterReading": "International visibility and domestic political transition coexist.",
+    "zodiacReading": "Monkey birth sign meets Dragon term sign: a harmony reading."
+  },
+  {
+    "id": "kr-kim-young-sam-1993",
+    "countryId": "kor",
+    "name": "Kim Young-sam",
+    "office": "President",
+    "startDate": "1993-02-25",
+    "endDate": "1998-02-25",
+    "birthDate": "1927-12-20",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Civilian government, anti-corruption reform, and the 1997 Asian financial crisis define the term.",
+    "counterReading": "Democratic reform and economic emergency coexist.",
+    "zodiacReading": "Rabbit birth sign meets Rooster term sign: a clash reading."
+  },
+  {
+    "id": "kr-kim-dae-jung-1998",
+    "countryId": "kor",
+    "name": "Kim Dae-jung",
+    "office": "President",
+    "startDate": "1998-02-25",
+    "endDate": "2003-02-25",
+    "birthDate": "1924-01-06",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The Sunshine Policy, the 2000 inter-Korean summit, and the 2002 World Cup define the term.",
+    "counterReading": "Reconciliation efforts and security tensions coexist.",
+    "zodiacReading": "Pig birth sign meets Tiger term sign: a harmony reading. Boundary case: pig under Lunar New Year; rat under Gregorian-year convention."
+  },
+  {
+    "id": "kr-roh-moo-hyun-2003",
+    "countryId": "kor",
+    "name": "Roh Moo-hyun",
+    "office": "President",
+    "startDate": "2003-02-25",
+    "endDate": "2004-03-12",
+    "birthDate": "1946-09-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "A reformist presidency is interrupted by impeachment proceedings in 2004.",
+    "counterReading": "Democratic participation and institutional conflict coexist.",
+    "zodiacReading": "Dog birth sign meets Goat term sign: a neutral reading."
+  },
+  {
+    "id": "kr-goh-2004",
+    "countryId": "kor",
+    "name": "Goh Kun",
+    "office": "Acting President",
+    "startDate": "2004-03-12",
+    "endDate": "2004-05-14",
+    "birthDate": "1938-01-02",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "Prime minister serving as acting president.",
+    "recordSummary": "An acting presidency covers the suspension of Roh Moo-hyun during his impeachment trial.",
+    "counterReading": "The term is brief but tests democratic continuity.",
+    "zodiacReading": "Ox birth sign meets Monkey term sign: a neutral reading. Boundary case: ox under Lunar New Year; tiger under Gregorian-year convention."
+  },
+  {
+    "id": "kr-roh-moo-hyun-2004",
+    "countryId": "kor",
+    "name": "Roh Moo-hyun",
+    "office": "President",
+    "startDate": "2004-05-14",
+    "endDate": "2008-02-25",
+    "birthDate": "1946-09-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Roh returns after the Constitutional Court reinstates him, continuing reform and inter-Korean engagement.",
+    "counterReading": "Restored legitimacy and political polarization coexist.",
+    "zodiacReading": "Dog birth sign meets Monkey term sign: a neutral reading."
+  },
+  {
+    "id": "kr-lee-myung-bak-2008",
+    "countryId": "kor",
+    "name": "Lee Myung-bak",
+    "office": "President",
+    "startDate": "2008-02-25",
+    "endDate": "2013-02-25",
+    "birthDate": "1941-12-19",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The global financial crisis, the 2010 Seoul G20, and conservative foreign policy define the term.",
+    "counterReading": "Economic management and political polarization coexist.",
+    "zodiacReading": "Snake birth sign meets Rat term sign: a neutral reading."
+  },
+  {
+    "id": "kr-park-geun-hye-2013",
+    "countryId": "kor",
+    "name": "Park Geun-hye",
+    "office": "President",
+    "startDate": "2013-02-25",
+    "endDate": "2016-12-09",
+    "birthDate": "1952-02-02",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The first woman president, the Sewol ferry disaster, and impeachment define the term.",
+    "counterReading": "Representation and institutional crisis coexist.",
+    "zodiacReading": "Dragon birth sign meets Snake term sign: a neutral reading."
+  },
+  {
+    "id": "kr-hwang-2017",
+    "countryId": "kor",
+    "name": "Hwang Kyo-ahn",
+    "office": "Acting President",
+    "startDate": "2016-12-09",
+    "endDate": "2017-05-10",
+    "birthDate": "1957-04-15",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "Prime minister serving as acting president.",
+    "recordSummary": "An acting presidency manages the constitutional process after Park Geun-hye is impeached.",
+    "counterReading": "The term is dominated by transition and public protest.",
+    "zodiacReading": "Rooster birth sign meets Monkey term sign: a neutral reading."
+  },
+  {
+    "id": "kr-moon-2017",
+    "countryId": "kor",
+    "name": "Moon Jae-in",
+    "office": "President",
+    "startDate": "2017-05-10",
+    "endDate": "2022-05-10",
+    "birthDate": "1953-01-24",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The Pyeongchang Olympics, the 2018 Panmunjom summit, and the COVID-19 response define the term.",
+    "counterReading": "Diplomatic opening and public-health crisis coexist.",
+    "zodiacReading": "Dragon birth sign meets Rooster term sign: a harmony reading. Boundary case: dragon under Lunar New Year; snake under Gregorian-year convention."
+  },
+  {
+    "id": "kr-yoon-2022",
+    "countryId": "kor",
+    "name": "Yoon Suk Yeol",
+    "office": "President",
+    "startDate": "2022-05-10",
+    "endDate": "2024-12-14",
+    "birthDate": "1960-12-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The Itaewon crowd crush, the 2024 martial-law declaration, and impeachment define the term.",
+    "counterReading": "Institutional crisis and public accountability coexist.",
+    "zodiacReading": "Rat birth sign meets Tiger term sign: a neutral reading."
+  },
+  {
+    "id": "kr-han-2024a",
+    "countryId": "kor",
+    "name": "Han Duck-soo",
+    "office": "Acting President",
+    "startDate": "2024-12-14",
+    "endDate": "2024-12-27",
+    "birthDate": "1949-06-18",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "Prime minister serving as acting president.",
+    "recordSummary": "An acting presidency begins after Yoon Suk Yeol is impeached.",
+    "counterReading": "The term is brief and dominated by constitutional process.",
+    "zodiacReading": "Ox birth sign meets Dragon term sign: a neutral reading."
+  },
+  {
+    "id": "kr-choi-2024",
+    "countryId": "kor",
+    "name": "Choi Sang-mok",
+    "office": "Acting President",
+    "startDate": "2024-12-27",
+    "endDate": "2025-03-24",
+    "birthDate": "1963-05-07",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "Deputy prime minister serving as acting president.",
+    "recordSummary": "An acting presidency manages the next phase of the impeachment crisis.",
+    "counterReading": "The term is brief and dominated by institutional uncertainty.",
+    "zodiacReading": "Rabbit birth sign meets Dragon term sign: a clash reading."
+  },
+  {
+    "id": "kr-han-2025b",
+    "countryId": "kor",
+    "name": "Han Duck-soo",
+    "office": "Acting President",
+    "startDate": "2025-03-24",
+    "endDate": "2025-05-01",
+    "birthDate": "1949-06-18",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "Prime minister serving as acting president.",
+    "recordSummary": "Han returns as acting president after the Constitutional Court reinstates him.",
+    "counterReading": "The term is brief and dominated by the presidential transition.",
+    "zodiacReading": "Ox birth sign meets Snake term sign: a harmony reading."
+  },
+  {
+    "id": "kr-lee-ju-ho-2025",
+    "countryId": "kor",
+    "name": "Lee Ju-ho",
+    "office": "Acting President",
+    "startDate": "2025-05-02",
+    "endDate": "2025-06-04",
+    "birthDate": "1961-02-17",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "Deputy prime minister and education minister serving as acting president.",
+    "recordSummary": "An acting presidency covers the final transition before the 2025 presidential election.",
+    "counterReading": "The term is too brief for a stable retrospective reading.",
+    "zodiacReading": "Ox birth sign meets Snake term sign: a harmony reading."
+  },
+  {
+    "id": "kr-lee-jae-myung-2025",
+    "countryId": "kor",
+    "name": "Lee Jae-myung",
+    "office": "President",
+    "startDate": "2025-06-04",
+    "endDate": null,
+    "birthDate": "1964-12-08",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "south-korea-president-office",
+      "south-korea-nec",
+      "britannica-south-korea-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The current presidency begins with economic policy, social reform, and a polarized political landscape.",
+    "counterReading": "The current term is in progress; its record is too recent for a stable retrospective reading.",
+    "zodiacReading": "Dragon birth sign meets Snake term sign: a neutral reading."
+  }
+]

@@ -1,0 +1,702 @@
+[
+  {
+    "id": "tr-saracoglu-1945",
+    "countryId": "tur",
+    "name": "Şükrü Saracoğlu",
+    "office": "Prime Minister",
+    "startDate": "1945-01-01",
+    "endDate": "1946-08-07",
+    "birthDate": "1887-10-09",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "Final portion of the 1942-1946 premiership.",
+    "recordSummary": "The final phase of the Saracoğlu government, the end of the Second World War, and Turkey transition to multiparty politics define the archive segment.",
+    "counterReading": "Wartime neutrality gives way to a new international and domestic order.",
+    "zodiacReading": "Pig birth sign meets Rooster term sign: a neutral reading."
+  },
+  {
+    "id": "tr-peker-1946",
+    "countryId": "tur",
+    "name": "Recep Peker",
+    "office": "Prime Minister",
+    "startDate": "1946-08-07",
+    "endDate": "1947-09-09",
+    "birthDate": "1889-02-05",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The 1946 multiparty election, Cold War alignment, and the first Truman Doctrine aid define the term.",
+    "counterReading": "Democratic opening and state-led modernization coexist.",
+    "zodiacReading": "Ox birth sign meets Dog term sign: a neutral reading."
+  },
+  {
+    "id": "tr-saka-1947",
+    "countryId": "tur",
+    "name": "Hasan Saka",
+    "office": "Prime Minister",
+    "startDate": "1947-09-09",
+    "endDate": "1949-01-16",
+    "birthDate": "1885-02-04",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Postwar reconstruction, Marshall Plan participation, and the consolidation of the multi-party order define the term.",
+    "counterReading": "Economic recovery and political transition coexist.",
+    "zodiacReading": "Monkey birth sign meets Pig term sign: a clash reading. Boundary case: monkey under Lunar New Year; rooster under Gregorian-year convention."
+  },
+  {
+    "id": "tr-gunaltay-1949",
+    "countryId": "tur",
+    "name": "Şemsettin Günaltay",
+    "office": "Prime Minister",
+    "startDate": "1949-01-16",
+    "endDate": "1950-05-22",
+    "birthDate": "1883-07-17",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Turkey joins the Council of Europe and holds the 1950 election that ends one-party rule.",
+    "counterReading": "Institutional opening and political change coexist.",
+    "zodiacReading": "Goat birth sign meets Ox term sign: a clash reading."
+  },
+  {
+    "id": "tr-menderes-1950",
+    "countryId": "tur",
+    "name": "Adnan Menderes",
+    "office": "Prime Minister",
+    "startDate": "1950-05-22",
+    "endDate": "1960-05-27",
+    "birthDate": "1899-07-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "Exact birth day is not documented; the zodiac uses a mid-year year-level convention.",
+    "recordSummary": "The Democrat Party era, NATO membership, rapid rural development, and the 1960 coup define the term.",
+    "counterReading": "Economic expansion and political polarization culminate in military intervention.",
+    "zodiacReading": "Pig birth sign under year-level convention meets Goat term sign: a neutral reading. Exact birth day is not documented."
+  },
+  {
+    "id": "tr-gursel-1960",
+    "countryId": "tur",
+    "name": "Cemal Gürsel",
+    "office": "Prime Minister / Head of State",
+    "startDate": "1960-05-27",
+    "endDate": "1961-10-27",
+    "birthDate": "1895-10-13",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "Head of state and prime minister after the 1960 coup.",
+    "recordSummary": "The National Unity Committee, the 1961 Constitution, and the transition to civilian politics define the term.",
+    "counterReading": "Military rule and constitutional reconstruction coexist.",
+    "zodiacReading": "Goat birth sign meets Rat term sign: a clash reading."
+  },
+  {
+    "id": "tr-inonu-1961",
+    "countryId": "tur",
+    "name": "İsmet İnönü",
+    "office": "Prime Minister",
+    "startDate": "1961-10-27",
+    "endDate": "1965-02-20",
+    "birthDate": "1884-09-24",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Coalition government, the 1961 Constitution, and the Cyprus crisis define the term.",
+    "counterReading": "Constitutional stability and coalition fragility coexist.",
+    "zodiacReading": "Monkey birth sign meets Ox term sign: a neutral reading."
+  },
+  {
+    "id": "tr-urguplu-1965",
+    "countryId": "tur",
+    "name": "Suat Hayri Ürgüplü",
+    "office": "Prime Minister",
+    "startDate": "1965-02-20",
+    "endDate": "1965-10-27",
+    "birthDate": "1903-08-13",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A caretaker coalition manages the transition to the 1965 election.",
+    "counterReading": "The term is brief but opens a new party era.",
+    "zodiacReading": "Rabbit birth sign meets Snake term sign: a neutral reading."
+  },
+  {
+    "id": "tr-demirel-1965",
+    "countryId": "tur",
+    "name": "Süleyman Demirel",
+    "office": "Prime Minister",
+    "startDate": "1965-10-27",
+    "endDate": "1971-03-26",
+    "birthDate": "1924-11-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Rapid industrialization, the 1965 and 1969 elections, and the 1971 military memorandum define the term.",
+    "counterReading": "Economic growth and political polarization coexist.",
+    "zodiacReading": "Rat birth sign meets Snake term sign: a neutral reading."
+  },
+  {
+    "id": "tr-erim-1971",
+    "countryId": "tur",
+    "name": "Nihat Erim",
+    "office": "Prime Minister",
+    "startDate": "1971-03-26",
+    "endDate": "1972-04-17",
+    "birthDate": "1912-11-30",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A technocratic government manages the 1971 military intervention and political violence.",
+    "counterReading": "Reform and authoritarian pressure coexist.",
+    "zodiacReading": "Rat birth sign meets Pig term sign: a neutral reading."
+  },
+  {
+    "id": "tr-melen-1972",
+    "countryId": "tur",
+    "name": "Ferit Melen",
+    "office": "Prime Minister",
+    "startDate": "1972-04-17",
+    "endDate": "1973-04-15",
+    "birthDate": "1906-11-02",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Coalition management and the transition toward the 1973 election define the term.",
+    "counterReading": "The term is dominated by institutional fragility.",
+    "zodiacReading": "Horse birth sign meets Rat term sign: a clash reading."
+  },
+  {
+    "id": "tr-talu-1973",
+    "countryId": "tur",
+    "name": "Naim Talu",
+    "office": "Prime Minister",
+    "startDate": "1973-04-15",
+    "endDate": "1974-01-25",
+    "birthDate": "1919-07-22",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The 1973 election and the opening of the Bosphorus Bridge define the term.",
+    "counterReading": "Infrastructure and coalition uncertainty coexist.",
+    "zodiacReading": "Goat birth sign meets Ox term sign: a clash reading."
+  },
+  {
+    "id": "tr-ecevit-1974",
+    "countryId": "tur",
+    "name": "Bülent Ecevit",
+    "office": "Prime Minister",
+    "startDate": "1974-01-25",
+    "endDate": "1974-11-17",
+    "birthDate": "1925-05-28",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The 1974 Cyprus intervention, the oil shock, and coalition conflict define the term.",
+    "counterReading": "National mobilization and economic pressure coexist.",
+    "zodiacReading": "Ox birth sign meets Tiger term sign: a neutral reading."
+  },
+  {
+    "id": "tr-irmak-1974",
+    "countryId": "tur",
+    "name": "Sadi Irmak",
+    "office": "Prime Minister",
+    "startDate": "1974-11-17",
+    "endDate": "1975-03-31",
+    "birthDate": "1904-05-15",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A caretaker government manages the coalition crisis after Ecevit.",
+    "counterReading": "The term is brief and dominated by political transition.",
+    "zodiacReading": "Dragon birth sign meets Tiger term sign: a neutral reading."
+  },
+  {
+    "id": "tr-demirel-1975",
+    "countryId": "tur",
+    "name": "Süleyman Demirel",
+    "office": "Prime Minister",
+    "startDate": "1975-03-31",
+    "endDate": "1977-06-21",
+    "birthDate": "1924-11-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Nationalist Front governments, political violence, and the 1977 election define the term.",
+    "counterReading": "Coalition politics and social unrest coexist.",
+    "zodiacReading": "Rat birth sign meets Rabbit term sign: a neutral reading."
+  },
+  {
+    "id": "tr-ecevit-1977a",
+    "countryId": "tur",
+    "name": "Bülent Ecevit",
+    "office": "Prime Minister",
+    "startDate": "1977-06-21",
+    "endDate": "1977-07-21",
+    "birthDate": "1925-05-28",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A brief minority government ends after failing to secure a vote of confidence.",
+    "counterReading": "The term is too short for a stable retrospective reading.",
+    "zodiacReading": "Ox birth sign meets Snake term sign: a harmony reading."
+  },
+  {
+    "id": "tr-demirel-1977",
+    "countryId": "tur",
+    "name": "Süleyman Demirel",
+    "office": "Prime Minister",
+    "startDate": "1977-07-21",
+    "endDate": "1978-01-05",
+    "birthDate": "1924-11-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A fragile coalition governs amid rising political violence and economic strain.",
+    "counterReading": "Coalition fragility and social conflict coexist.",
+    "zodiacReading": "Rat birth sign meets Snake term sign: a neutral reading."
+  },
+  {
+    "id": "tr-ecevit-1978",
+    "countryId": "tur",
+    "name": "Bülent Ecevit",
+    "office": "Prime Minister",
+    "startDate": "1978-01-05",
+    "endDate": "1979-11-12",
+    "birthDate": "1925-05-28",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Economic crisis and the Kahramanmaraş violence define the term.",
+    "counterReading": "Reform efforts and social breakdown coexist.",
+    "zodiacReading": "Ox birth sign meets Horse term sign: a clash reading."
+  },
+  {
+    "id": "tr-demirel-1979",
+    "countryId": "tur",
+    "name": "Süleyman Demirel",
+    "office": "Prime Minister",
+    "startDate": "1979-11-12",
+    "endDate": "1980-09-12",
+    "birthDate": "1924-11-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The 1980 coup ends the Demirel government amid economic and political collapse.",
+    "counterReading": "Economic stabilization and democratic breakdown coexist.",
+    "zodiacReading": "Rat birth sign meets Goat term sign: a clash reading."
+  },
+  {
+    "id": "tr-ulusu-1980",
+    "countryId": "tur",
+    "name": "Bülend Ulusu",
+    "office": "Prime Minister",
+    "startDate": "1980-09-21",
+    "endDate": "1983-12-13",
+    "birthDate": "1923-07-01",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "Prime minister under the National Security Council after the 1980 coup.",
+    "recordSummary": "The 1982 Constitution, military rule, and the 1983 election define the term.",
+    "counterReading": "Authoritarian reconstruction and transition coexist.",
+    "zodiacReading": "Pig birth sign meets Monkey term sign: a clash reading."
+  },
+  {
+    "id": "tr-ozal-1983",
+    "countryId": "tur",
+    "name": "Turgut Özal",
+    "office": "Prime Minister",
+    "startDate": "1983-12-13",
+    "endDate": "1989-11-09",
+    "birthDate": "1927-10-13",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Market liberalization, the 1987 election, and Turkey's application to the European Community define the term.",
+    "counterReading": "Economic liberalization and social inequality coexist.",
+    "zodiacReading": "Rabbit birth sign meets Pig term sign: a harmony reading."
+  },
+  {
+    "id": "tr-akbulut-1989",
+    "countryId": "tur",
+    "name": "Yıldırım Akbulut",
+    "office": "Prime Minister",
+    "startDate": "1989-11-09",
+    "endDate": "1991-06-23",
+    "birthDate": "1935-06-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A short Motherland Party government manages the transition after Özal becomes president.",
+    "counterReading": "The term is dominated by coalition and economic pressure.",
+    "zodiacReading": "Pig birth sign meets Snake term sign: a clash reading."
+  },
+  {
+    "id": "tr-yilmaz-1991",
+    "countryId": "tur",
+    "name": "Mesut Yılmaz",
+    "office": "Prime Minister",
+    "startDate": "1991-06-23",
+    "endDate": "1991-11-20",
+    "birthDate": "1947-11-06",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A brief Motherland Party government follows the 1991 election.",
+    "counterReading": "The term is too short for a stable retrospective reading.",
+    "zodiacReading": "Pig birth sign meets Goat term sign: a harmony reading."
+  },
+  {
+    "id": "tr-demirel-1991",
+    "countryId": "tur",
+    "name": "Süleyman Demirel",
+    "office": "Prime Minister",
+    "startDate": "1991-11-20",
+    "endDate": "1993-05-16",
+    "birthDate": "1924-11-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Coalition government and the transition to Demirel presidency define the term.",
+    "counterReading": "Institutional continuity and coalition tension coexist.",
+    "zodiacReading": "Rat birth sign meets Goat term sign: a clash reading."
+  },
+  {
+    "id": "tr-erdal-inonu-1993",
+    "countryId": "tur",
+    "name": "Erdal İnönü",
+    "office": "Acting Prime Minister",
+    "startDate": "1993-05-16",
+    "endDate": "1993-06-25",
+    "birthDate": "1926-06-06",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "Acting prime minister.",
+    "recordSummary": "An acting premiership bridges the Demirel presidency and the Çiller government.",
+    "counterReading": "The term is brief and dominated by transition.",
+    "zodiacReading": "Tiger birth sign meets Rooster term sign: a neutral reading."
+  },
+  {
+    "id": "tr-ciller-1993",
+    "countryId": "tur",
+    "name": "Tansu Çiller",
+    "office": "Prime Minister",
+    "startDate": "1993-06-25",
+    "endDate": "1996-03-06",
+    "birthDate": "1946-05-24",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Turkey's first woman prime minister, economic crisis, and the 1995 election define the term.",
+    "counterReading": "Representation and coalition instability coexist.",
+    "zodiacReading": "Dog birth sign meets Rooster term sign: a clash reading."
+  },
+  {
+    "id": "tr-yilmaz-1996",
+    "countryId": "tur",
+    "name": "Mesut Yılmaz",
+    "office": "Prime Minister",
+    "startDate": "1996-03-06",
+    "endDate": "1996-06-28",
+    "birthDate": "1947-11-06",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A short coalition government manages the transition to the Erbakan government.",
+    "counterReading": "The term is too short for a stable retrospective reading.",
+    "zodiacReading": "Pig birth sign meets Rat term sign: a neutral reading."
+  },
+  {
+    "id": "tr-erbakan-1996",
+    "countryId": "tur",
+    "name": "Necmettin Erbakan",
+    "office": "Prime Minister",
+    "startDate": "1996-06-28",
+    "endDate": "1997-06-30",
+    "birthDate": "1926-10-29",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Welfare Party government and the 1997 post-modern coup define the term.",
+    "counterReading": "Political participation and military pressure coexist.",
+    "zodiacReading": "Tiger birth sign meets Rat term sign: a neutral reading."
+  },
+  {
+    "id": "tr-yilmaz-1997",
+    "countryId": "tur",
+    "name": "Mesut Yılmaz",
+    "office": "Prime Minister",
+    "startDate": "1997-06-30",
+    "endDate": "1999-01-11",
+    "birthDate": "1947-11-06",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A coalition government manages the aftermath of the 1997 military intervention.",
+    "counterReading": "Fragile coalition politics and institutional pressure coexist.",
+    "zodiacReading": "Pig birth sign meets Ox term sign: a neutral reading."
+  },
+  {
+    "id": "tr-ecevit-1999",
+    "countryId": "tur",
+    "name": "Bülent Ecevit",
+    "office": "Prime Minister",
+    "startDate": "1999-01-11",
+    "endDate": "2002-11-18",
+    "birthDate": "1925-05-28",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The 1999 earthquake, EU candidacy, and the 2001 economic crisis define the term.",
+    "counterReading": "Disaster recovery and economic instability coexist.",
+    "zodiacReading": "Ox birth sign meets Rabbit term sign: a neutral reading."
+  },
+  {
+    "id": "tr-gul-2002",
+    "countryId": "tur",
+    "name": "Abdullah Gül",
+    "office": "Prime Minister",
+    "startDate": "2002-11-18",
+    "endDate": "2003-03-14",
+    "birthDate": "1950-10-29",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The first AK Party government begins after the 2002 election.",
+    "counterReading": "Political change and institutional transition coexist.",
+    "zodiacReading": "Tiger birth sign meets Horse term sign: a harmony reading."
+  },
+  {
+    "id": "tr-erdogan-2003",
+    "countryId": "tur",
+    "name": "Recep Tayyip Erdoğan",
+    "office": "Prime Minister",
+    "startDate": "2003-03-14",
+    "endDate": "2014-08-29",
+    "birthDate": "1954-02-26",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "EU accession talks, rapid growth, the Gezi protests, and the 2014 presidential transition define the term.",
+    "counterReading": "Economic transformation and political polarization coexist.",
+    "zodiacReading": "Horse birth sign meets Goat term sign: a harmony reading."
+  },
+  {
+    "id": "tr-davutoglu-2014",
+    "countryId": "tur",
+    "name": "Ahmet Davutoğlu",
+    "office": "Prime Minister",
+    "startDate": "2014-08-29",
+    "endDate": "2016-05-24",
+    "birthDate": "1959-02-26",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Kurdish peace process, the 2015 elections, and the Russian jet crisis define the term.",
+    "counterReading": "Diplomatic crisis and coalition uncertainty coexist.",
+    "zodiacReading": "Pig birth sign meets Horse term sign: a neutral reading."
+  },
+  {
+    "id": "tr-yildirim-2016",
+    "countryId": "tur",
+    "name": "Binali Yıldırım",
+    "office": "Prime Minister",
+    "startDate": "2016-05-24",
+    "endDate": "2018-07-09",
+    "birthDate": "1955-12-20",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The 2016 coup attempt, the 2017 constitutional referendum, and the transition to the executive presidency define the term.",
+    "counterReading": "Emergency rule and institutional transformation coexist.",
+    "zodiacReading": "Goat birth sign meets Monkey term sign: a neutral reading."
+  },
+  {
+    "id": "tr-erdogan-2018",
+    "countryId": "tur",
+    "name": "Recep Tayyip Erdoğan",
+    "office": "President",
+    "startDate": "2018-07-09",
+    "endDate": null,
+    "birthDate": "1954-02-26",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "turkey-presidency",
+      "turkey-parliament",
+      "britannica-turkey-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The executive presidency, the COVID-19 pandemic, the 2023 earthquakes, and re-election define the current term.",
+    "counterReading": "The current term is in progress; its record is too recent for a stable retrospective reading.",
+    "zodiacReading": "Horse birth sign meets Dog term sign: a harmony reading."
+  }
+]

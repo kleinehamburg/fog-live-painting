@@ -1,0 +1,1586 @@
+[
+  {
+    "id": "fr-ghost-degaulle-1945",
+    "countryId": "fra",
+    "termId": "fr-degaulle-1945",
+    "date": "1945-10-21",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Constitutional referendum",
+    "displayDescription": "A postwar referendum approves a new constitutional framework.",
+    "modelTags": [
+      "referendum",
+      "constitution",
+      "postwar"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-gouin-1946",
+    "countryId": "fra",
+    "termId": "fr-gouin-1946",
+    "date": "1946-05-05",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Draft constitution rejected",
+    "displayDescription": "Voters reject a proposed constitution, deepening provisional uncertainty.",
+    "modelTags": [
+      "constitution",
+      "referendum",
+      "uncertainty"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-bidault-1946",
+    "countryId": "fra",
+    "termId": "fr-bidault-1946",
+    "date": "1946-10-13",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Fourth Republic constitution",
+    "displayDescription": "A new constitution is approved and the Fourth Republic begins.",
+    "modelTags": [
+      "constitution",
+      "fourth-republic",
+      "institution"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-blum-1946",
+    "countryId": "fra",
+    "termId": "fr-blum-1946",
+    "date": "1946-12-16",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic stabilization",
+    "displayDescription": "The provisional government confronts inflation and reconstruction.",
+    "modelTags": [
+      "inflation",
+      "reconstruction",
+      "economy"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-ramadier-1947",
+    "countryId": "fra",
+    "termId": "fr-ramadier-1947",
+    "date": "1947-05-04",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Communist ministers dismissed",
+    "displayDescription": "The governing coalition expels communist ministers as the Cold War hardens.",
+    "modelTags": [
+      "coalition",
+      "cold-war",
+      "government"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-schuman-1947",
+    "countryId": "fra",
+    "termId": "fr-schuman-1947",
+    "date": "1947-06-05",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Marshall Plan",
+    "displayDescription": "France participates in the US-led European reconstruction programme.",
+    "modelTags": [
+      "marshall-plan",
+      "reconstruction",
+      "alliance"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-marie-1948",
+    "countryId": "fra",
+    "termId": "fr-marie-1948",
+    "date": "1948-01-26",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Franc devaluation",
+    "displayDescription": "A currency devaluation responds to inflation and fiscal pressure.",
+    "modelTags": [
+      "franc",
+      "devaluation",
+      "inflation"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-schuman-1948",
+    "countryId": "fra",
+    "termId": "fr-schuman-1948",
+    "date": "1948-05-07",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Hague Congress",
+    "displayDescription": "European federalists gather as postwar integration gains momentum.",
+    "modelTags": [
+      "europe",
+      "integration",
+      "congress"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-queuille-1948",
+    "countryId": "fra",
+    "termId": "fr-queuille-1948",
+    "date": "1949-04-04",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "NATO founding",
+    "displayDescription": "France becomes a founding member of the Atlantic alliance.",
+    "modelTags": [
+      "nato",
+      "alliance",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-bidault-1949",
+    "countryId": "fra",
+    "termId": "fr-bidault-1949",
+    "date": "1950-05-09",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Schuman Declaration",
+    "displayDescription": "A French proposal launches the European Coal and Steel Community.",
+    "modelTags": [
+      "schuman-plan",
+      "europe",
+      "integration"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-queuille-1950",
+    "countryId": "fra",
+    "termId": "fr-queuille-1950",
+    "date": "1950-06-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Korean War",
+    "displayDescription": "The Korean conflict intensifies Cold War pressure on French rearmament.",
+    "modelTags": [
+      "korea",
+      "cold-war",
+      "rearmament"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-pleven-1950",
+    "countryId": "fra",
+    "termId": "fr-pleven-1950",
+    "date": "1950-10-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Pleven Plan",
+    "displayDescription": "A proposal for a European Defense Community divides French politics.",
+    "modelTags": [
+      "defence",
+      "europe",
+      "military"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-queuille-1951",
+    "countryId": "fra",
+    "termId": "fr-queuille-1951",
+    "date": "1951-06-17",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Legislative elections",
+    "displayDescription": "A new parliament reshapes the unstable governing coalition.",
+    "modelTags": [
+      "election",
+      "parliament",
+      "coalition"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-pleven-1951",
+    "countryId": "fra",
+    "termId": "fr-pleven-1951",
+    "date": "1951-08-11",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Budget crisis",
+    "displayDescription": "Budget and inflation pressures constrain the government.",
+    "modelTags": [
+      "budget",
+      "inflation",
+      "economy"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-faure-1952",
+    "countryId": "fra",
+    "termId": "fr-faure-1952",
+    "date": "1952-07-23",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "ECSC begins",
+    "displayDescription": "The European Coal and Steel Community enters into force.",
+    "modelTags": [
+      "ecsc",
+      "europe",
+      "integration"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-pinay-1952",
+    "countryId": "fra",
+    "termId": "fr-pinay-1952",
+    "date": "1952-03-08",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Stabilization plan",
+    "displayDescription": "A deflationary programme attempts to restore confidence in the franc.",
+    "modelTags": [
+      "franc",
+      "stabilization",
+      "economy"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-mayer-1953",
+    "countryId": "fra",
+    "termId": "fr-mayer-1953",
+    "date": "1953-01-08",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Austerity",
+    "displayDescription": "The government imposes austerity amid inflation and fiscal strain.",
+    "modelTags": [
+      "austerity",
+      "inflation",
+      "budget"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-laniel-1953",
+    "countryId": "fra",
+    "termId": "fr-laniel-1953",
+    "date": "1954-05-07",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Dien Bien Phu",
+    "displayDescription": "The fall of Dien Bien Phu ends French hopes of holding Indochina.",
+    "modelTags": [
+      "indochina",
+      "war",
+      "decolonization"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-mendes-1954",
+    "countryId": "fra",
+    "termId": "fr-mendes-1954",
+    "date": "1954-07-21",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Geneva Accords",
+    "displayDescription": "The Geneva settlement ends the First Indochina War.",
+    "modelTags": [
+      "geneva",
+      "indochina",
+      "peace"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-faure-1955",
+    "countryId": "fra",
+    "termId": "fr-faure-1955",
+    "date": "1955-06-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "European defence talks",
+    "displayDescription": "European defense and integration negotiations continue amid division.",
+    "modelTags": [
+      "europe",
+      "defence",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-mollet-1956",
+    "countryId": "fra",
+    "termId": "fr-mollet-1956",
+    "date": "1956-10-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Suez Crisis",
+    "displayDescription": "The Suez intervention deepens foreign-policy and domestic crisis.",
+    "modelTags": [
+      "suez",
+      "war",
+      "crisis"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-bourges-1957",
+    "countryId": "fra",
+    "termId": "fr-bourges-1957",
+    "date": "1957-06-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Algerian War",
+    "displayDescription": "The Algerian conflict dominates the short government.",
+    "modelTags": [
+      "algeria",
+      "war",
+      "decolonization"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-gaillard-1957",
+    "countryId": "fra",
+    "termId": "fr-gaillard-1957",
+    "date": "1958-05-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Algiers crisis",
+    "displayDescription": "A military-political crisis in Algeria destabilizes the Fourth Republic.",
+    "modelTags": [
+      "algeria",
+      "crisis",
+      "military"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-pflimlin-1958",
+    "countryId": "fra",
+    "termId": "fr-pflimlin-1958",
+    "date": "1958-05-14",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Algiers uprising",
+    "displayDescription": "The uprising precipitates the final crisis of the Fourth Republic.",
+    "modelTags": [
+      "algeria",
+      "uprising",
+      "crisis"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-ghost-degaulle-1958",
+    "countryId": "fra",
+    "termId": "fr-degaulle-1958",
+    "date": "1958-09-28",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Fifth Republic referendum",
+    "displayDescription": "A referendum approves the constitution of the Fifth Republic.",
+    "modelTags": [
+      "referendum",
+      "fifth-republic",
+      "constitution"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-degaulle-algeria",
+    "countryId": "fra",
+    "termId": "fr-degaulle-1959",
+    "date": "1962-07-03",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Algerian independence",
+    "displayDescription": "Algeria becomes independent after a long and divisive war.",
+    "modelTags": [
+      "algeria",
+      "independence",
+      "decolonization"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-degaulle-nuclear",
+    "countryId": "fra",
+    "termId": "fr-degaulle-1959",
+    "date": "1960-02-13",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Nuclear test",
+    "displayDescription": "France conducts its first nuclear test and builds an independent deterrent.",
+    "modelTags": [
+      "nuclear",
+      "defence",
+      "deterrence"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-degaulle-1968",
+    "countryId": "fra",
+    "termId": "fr-degaulle-1959",
+    "date": "1968-05-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "May 1968 crisis",
+    "displayDescription": "Student and worker protests challenge the government.",
+    "modelTags": [
+      "may-1968",
+      "protest",
+      "crisis"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-degaulle-election",
+    "countryId": "fra",
+    "termId": "fr-degaulle-1959",
+    "date": "1965-12-19",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Direct presidential election",
+    "displayDescription": "The first direct presidential election strengthens the Fifth Republic.",
+    "modelTags": [
+      "election",
+      "president",
+      "institution"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-pohr-1969-interim",
+    "countryId": "fra",
+    "termId": "fr-pohr-1969",
+    "date": "1969-04-28",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Interim transition",
+    "displayDescription": "The Senate president assumes interim duties after de Gaulle resigns.",
+    "modelTags": [
+      "interim",
+      "resignation",
+      "transition"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-pohr-1969-referendum",
+    "countryId": "fra",
+    "termId": "fr-pohr-1969",
+    "date": "1969-04-27",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Referendum defeat",
+    "displayDescription": "A failed referendum precipitates de Gaulle's resignation.",
+    "modelTags": [
+      "referendum",
+      "resignation",
+      "politics"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-pohr-1969-transfer",
+    "countryId": "fra",
+    "termId": "fr-pohr-1969",
+    "date": "1969-06-20",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Transfer of power",
+    "displayDescription": "Pompidou takes office after the interim period.",
+    "modelTags": [
+      "election",
+      "transition",
+      "president"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-pompidou-europe",
+    "countryId": "fra",
+    "termId": "fr-pompidou-1969",
+    "date": "1969-12-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "European summit",
+    "displayDescription": "France participates in a summit that advances European enlargement.",
+    "modelTags": [
+      "europe",
+      "summit",
+      "enlargement"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-pompidou-modernization",
+    "countryId": "fra",
+    "termId": "fr-pompidou-1969",
+    "date": "1971-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Industrial modernization",
+    "displayDescription": "The government promotes industrial modernization and growth.",
+    "modelTags": [
+      "industry",
+      "modernization",
+      "growth"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-pompidou-oil",
+    "countryId": "fra",
+    "termId": "fr-pompidou-1969",
+    "date": "1973-10-17",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Oil shock",
+    "displayDescription": "The oil crisis ends the postwar growth boom.",
+    "modelTags": [
+      "oil-shock",
+      "inflation",
+      "economy"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-pompidou-crisis",
+    "countryId": "fra",
+    "termId": "fr-pompidou-1969",
+    "date": "1974-03-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Political crisis",
+    "displayDescription": "The government is weakened by scandal and illness before Pompidou's death.",
+    "modelTags": [
+      "crisis",
+      "scandal",
+      "leadership"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-pohr-1974-interim",
+    "countryId": "fra",
+    "termId": "fr-pohr-1974",
+    "date": "1974-04-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Interim transition",
+    "displayDescription": "The Senate president assumes interim duties after Pompidou's death.",
+    "modelTags": [
+      "interim",
+      "death",
+      "transition"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-pohr-1974-election",
+    "countryId": "fra",
+    "termId": "fr-pohr-1974",
+    "date": "1974-05-19",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Presidential election",
+    "displayDescription": "Giscard d'Estaing wins a closely contested presidential election.",
+    "modelTags": [
+      "election",
+      "president",
+      "politics"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-pohr-1974-transfer",
+    "countryId": "fra",
+    "termId": "fr-pohr-1974",
+    "date": "1974-05-27",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Transfer of power",
+    "displayDescription": "The interim period ends with the inauguration of the new president.",
+    "modelTags": [
+      "transition",
+      "president",
+      "institution"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-giscard-abortion",
+    "countryId": "fra",
+    "termId": "fr-giscard-1974",
+    "date": "1975-01-17",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Abortion legalized",
+    "displayDescription": "The Veil law legalizes abortion after intense public debate.",
+    "modelTags": [
+      "abortion",
+      "social-reform",
+      "rights"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-giscard-ems",
+    "countryId": "fra",
+    "termId": "fr-giscard-1974",
+    "date": "1979-03-13",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "European Monetary System",
+    "displayDescription": "France joins a new European exchange-rate and monetary framework.",
+    "modelTags": [
+      "europe",
+      "monetary-system",
+      "integration"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-giscard-unemployment",
+    "countryId": "fra",
+    "termId": "fr-giscard-1974",
+    "date": "1980-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Stagflation",
+    "displayDescription": "Unemployment and inflation challenge the government's economic record.",
+    "modelTags": [
+      "unemployment",
+      "inflation",
+      "stagflation"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-giscard-election",
+    "countryId": "fra",
+    "termId": "fr-giscard-1974",
+    "date": "1978-03-19",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Legislative elections",
+    "displayDescription": "The governing coalition retains power amid a divided parliament.",
+    "modelTags": [
+      "election",
+      "parliament",
+      "coalition"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-mitterrand-death-penalty",
+    "countryId": "fra",
+    "termId": "fr-mitterrand-1981",
+    "date": "1981-10-09",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Death penalty abolished",
+    "displayDescription": "France abolishes capital punishment.",
+    "modelTags": [
+      "death-penalty",
+      "rights",
+      "reform"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-mitterrand-nationalizations",
+    "countryId": "fra",
+    "termId": "fr-mitterrand-1981",
+    "date": "1982-02-11",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Nationalizations",
+    "displayDescription": "A wave of nationalizations expands state ownership.",
+    "modelTags": [
+      "nationalization",
+      "economy",
+      "state"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-mitterrand-cohabitation",
+    "countryId": "fra",
+    "termId": "fr-mitterrand-1981",
+    "date": "1986-03-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "First cohabitation",
+    "displayDescription": "An opposition government takes office under a Socialist president.",
+    "modelTags": [
+      "cohabitation",
+      "government",
+      "politics"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-mitterrand-maastricht",
+    "countryId": "fra",
+    "termId": "fr-mitterrand-1981",
+    "date": "1992-02-07",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Maastricht Treaty",
+    "displayDescription": "France signs the treaty that creates the European Union.",
+    "modelTags": [
+      "maastricht",
+      "europe",
+      "integration"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-chirac-strikes",
+    "countryId": "fra",
+    "termId": "fr-chirac-1995",
+    "date": "1995-11-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Public-sector strikes",
+    "displayDescription": "A nationwide strike movement challenges pension and welfare reform.",
+    "modelTags": [
+      "strikes",
+      "reform",
+      "public-sector"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-chirac-euro",
+    "countryId": "fra",
+    "termId": "fr-chirac-1995",
+    "date": "1999-01-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Euro launched",
+    "displayDescription": "The euro enters into force as a common European currency.",
+    "modelTags": [
+      "euro",
+      "europe",
+      "currency"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-chirac-iraq",
+    "countryId": "fra",
+    "termId": "fr-chirac-1995",
+    "date": "2003-03-20",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Iraq War split",
+    "displayDescription": "France opposes the US-led invasion of Iraq, deepening transatlantic disagreement.",
+    "modelTags": [
+      "iraq-war",
+      "transatlantic",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-chirac-protests",
+    "countryId": "fra",
+    "termId": "fr-chirac-1995",
+    "date": "2006-03-28",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Youth employment protests",
+    "displayDescription": "Mass protests force the withdrawal of a contested youth employment law.",
+    "modelTags": [
+      "protest",
+      "labour",
+      "reform"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-sarkozy-crisis",
+    "countryId": "fra",
+    "termId": "fr-sarkozy-2007",
+    "date": "2008-09-15",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Financial crisis",
+    "displayDescription": "The global financial crisis forces bank and eurozone rescue measures.",
+    "modelTags": [
+      "financial-crisis",
+      "banks",
+      "eurozone"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-sarkozy-eu",
+    "countryId": "fra",
+    "termId": "fr-sarkozy-2007",
+    "date": "2008-07-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "EU presidency",
+    "displayDescription": "France holds the rotating EU presidency during the financial crisis.",
+    "modelTags": [
+      "eu",
+      "presidency",
+      "crisis"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-sarkozy-pensions",
+    "countryId": "fra",
+    "termId": "fr-sarkozy-2007",
+    "date": "2010-10-22",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Pension reform protests",
+    "displayDescription": "A pension reform triggers widespread strikes and demonstrations.",
+    "modelTags": [
+      "pension",
+      "protest",
+      "reform"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-sarkozy-libya",
+    "countryId": "fra",
+    "termId": "fr-sarkozy-2007",
+    "date": "2011-03-19",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Libya intervention",
+    "displayDescription": "France participates in the NATO intervention in Libya.",
+    "modelTags": [
+      "libya",
+      "nato",
+      "intervention"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-hollande-marriage",
+    "countryId": "fra",
+    "termId": "fr-hollande-2012",
+    "date": "2013-05-18",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Same-sex marriage",
+    "displayDescription": "France legalizes same-sex marriage and adoption.",
+    "modelTags": [
+      "marriage",
+      "rights",
+      "social-reform"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-hollande-attacks",
+    "countryId": "fra",
+    "termId": "fr-hollande-2012",
+    "date": "2015-11-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Paris attacks",
+    "displayDescription": "Coordinated terrorist attacks lead to a national state of emergency.",
+    "modelTags": [
+      "terrorism",
+      "security",
+      "crisis"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-hollande-paris",
+    "countryId": "fra",
+    "termId": "fr-hollande-2012",
+    "date": "2015-12-12",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Paris Agreement",
+    "displayDescription": "A global climate agreement is adopted in Paris.",
+    "modelTags": [
+      "climate",
+      "paris-agreement",
+      "multilateralism"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-hollande-reform",
+    "countryId": "fra",
+    "termId": "fr-hollande-2012",
+    "date": "2014-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Competitiveness reforms",
+    "displayDescription": "Tax and labour reforms attempt to improve competitiveness.",
+    "modelTags": [
+      "reform",
+      "competitiveness",
+      "economy"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-macron-yellow-vests",
+    "countryId": "fra",
+    "termId": "fr-macron-2017",
+    "date": "2018-11-17",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Yellow Vest protests",
+    "displayDescription": "Fuel-tax protests expand into a broad challenge to the government.",
+    "modelTags": [
+      "yellow-vests",
+      "protest",
+      "crisis"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-macron-covid",
+    "countryId": "fra",
+    "termId": "fr-macron-2017",
+    "date": "2020-03-17",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "COVID-19 lockdown",
+    "displayDescription": "A national lockdown responds to the coronavirus pandemic.",
+    "modelTags": [
+      "covid",
+      "lockdown",
+      "public-health"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-macron-pensions",
+    "countryId": "fra",
+    "termId": "fr-macron-2017",
+    "date": "2023-04-14",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Pension reform",
+    "displayDescription": "A contested pension reform raises the retirement age.",
+    "modelTags": [
+      "pension",
+      "reform",
+      "protest"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-macron-ukraine",
+    "countryId": "fra",
+    "termId": "fr-macron-2017",
+    "date": "2022-02-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Ukraine support",
+    "displayDescription": "France provides military and diplomatic support to Ukraine.",
+    "modelTags": [
+      "ukraine",
+      "russia",
+      "security"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-degaulle-economy",
+    "countryId": "fra",
+    "termId": "fr-degaulle-1959",
+    "date": "1962-05-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic modernization",
+    "displayDescription": "State-led modernization and growth accompany the construction of the Fifth Republic.",
+    "modelTags": [
+      "modernization",
+      "growth",
+      "economy"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-pohr-1969-budget",
+    "countryId": "fra",
+    "termId": "fr-pohr-1969",
+    "date": "1969-05-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Interim budget continuity",
+    "displayDescription": "The interim presidency maintains fiscal continuity during the transition.",
+    "modelTags": [
+      "budget",
+      "interim",
+      "continuity"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-pompidou-influence",
+    "countryId": "fra",
+    "termId": "fr-pompidou-1969",
+    "date": "1973-10-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "European summit",
+    "displayDescription": "France supports European enlargement and institutional coordination.",
+    "modelTags": [
+      "europe",
+      "summit",
+      "enlargement"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-pohr-1974-openness",
+    "countryId": "fra",
+    "termId": "fr-pohr-1974",
+    "date": "1974-05-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "European transition",
+    "displayDescription": "The interim period preserves Frances European commitments.",
+    "modelTags": [
+      "europe",
+      "interim",
+      "continuity"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-giscard-rambouillet",
+    "countryId": "fra",
+    "termId": "fr-giscard-1974",
+    "date": "1975-11-15",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Rambouillet summit",
+    "displayDescription": "France hosts an early G6 summit on monetary and energy coordination.",
+    "modelTags": [
+      "g6",
+      "summit",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-mitterrand-gulf",
+    "countryId": "fra",
+    "termId": "fr-mitterrand-1981",
+    "date": "1991-01-17",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Gulf War",
+    "displayDescription": "France joins the multinational coalition against Iraq.",
+    "modelTags": [
+      "gulf-war",
+      "iraq",
+      "coalition"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-chirac-economy",
+    "countryId": "fra",
+    "termId": "fr-chirac-1995",
+    "date": "1997-06-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic reform",
+    "displayDescription": "The government pursues fiscal consolidation and labour-market reform.",
+    "modelTags": [
+      "reform",
+      "fiscal",
+      "economy"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-sarkozy-climate",
+    "countryId": "fra",
+    "termId": "fr-sarkozy-2007",
+    "date": "2008-12-12",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "EU climate package",
+    "displayDescription": "France helps negotiate a European climate and energy package.",
+    "modelTags": [
+      "climate",
+      "eu",
+      "energy"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "fr-macron-europe",
+    "countryId": "fra",
+    "termId": "fr-macron-2017",
+    "date": "2024-04-25",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "European sovereignty speech",
+    "displayDescription": "Macron calls for a more sovereign and integrated Europe.",
+    "modelTags": [
+      "europe",
+      "sovereignty",
+      "integration"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "gouvernement-france-premiers-ministres",
+      "britannica-france-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "mx-avila-camacho-1945",
+    "countryId": "mex",
+    "name": "Manuel Ávila Camacho",
+    "office": "President",
+    "startDate": "1945-01-01",
+    "endDate": "1946-11-30",
+    "birthDate": "1897-04-24",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "notes": "Final portion of the 1940-1946 presidency.",
+    "recordSummary": "The final phase of the Mexican Revolution's institutional order, wartime cooperation, and the transition toward a new party system define the archive segment.",
+    "counterReading": "The term begins in a wartime presidency and ends with the consolidation of a new political era.",
+    "zodiacReading": "Rooster birth sign meets Rooster term sign: a mixed reading."
+  },
+  {
+    "id": "mx-aleman-1946",
+    "countryId": "mex",
+    "name": "Miguel Alemán Valdés",
+    "office": "President",
+    "startDate": "1946-12-01",
+    "endDate": "1952-11-30",
+    "birthDate": "1900-09-29",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The founding of the PRI, industrialization, agricultural expansion, and closer United States relations define the term.",
+    "counterReading": "Modernization and political control under a dominant party coexist.",
+    "zodiacReading": "Rat birth sign meets Dog term sign: a neutral reading."
+  },
+  {
+    "id": "mx-ruiz-cortines-1952",
+    "countryId": "mex",
+    "name": "Adolfo Ruiz Cortines",
+    "office": "President",
+    "startDate": "1952-12-01",
+    "endDate": "1958-11-30",
+    "birthDate": "1889-12-30",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Women gain the federal vote, stabilization policy expands, and the governing party consolidates its electoral dominance.",
+    "counterReading": "Social inclusion and political closure coexist.",
+    "zodiacReading": "Ox birth sign meets Dragon term sign: a neutral reading."
+  },
+  {
+    "id": "mx-lopez-mateos-1958",
+    "countryId": "mex",
+    "name": "Adolfo López Mateos",
+    "office": "President",
+    "startDate": "1958-12-01",
+    "endDate": "1964-11-30",
+    "birthDate": "1909-05-26",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Public education, social security, the Cuban Revolution, and the 1962 missile crisis define the term.",
+    "counterReading": "Social reform and Cold War diplomacy coexist.",
+    "zodiacReading": "Rooster birth sign meets Dog term sign: a clash reading."
+  },
+  {
+    "id": "mx-diaz-ordaz-1964",
+    "countryId": "mex",
+    "name": "Gustavo Díaz Ordaz",
+    "office": "President",
+    "startDate": "1964-12-01",
+    "endDate": "1970-11-30",
+    "birthDate": "1911-03-12",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The 1968 student movement, the Tlatelolco massacre, and the Mexico City Olympics define the term.",
+    "counterReading": "Global visibility and state violence coexist.",
+    "zodiacReading": "Pig birth sign meets Dragon term sign: a neutral reading."
+  },
+  {
+    "id": "mx-echeverria-1970",
+    "countryId": "mex",
+    "name": "Luis Echeverría",
+    "office": "President",
+    "startDate": "1970-12-01",
+    "endDate": "1976-11-30",
+    "birthDate": "1922-01-17",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Third World diplomacy, populist spending, oil discoveries, and the 1976 peso crisis define the term.",
+    "counterReading": "International outreach and macroeconomic deterioration coexist.",
+    "zodiacReading": "Rooster birth sign meets Dog term sign: a clash reading. Boundary case: rooster under Lunar New Year; dog under Gregorian-year convention."
+  },
+  {
+    "id": "mx-lopez-portillo-1976",
+    "countryId": "mex",
+    "name": "José López Portillo",
+    "office": "President",
+    "startDate": "1976-12-01",
+    "endDate": "1982-11-30",
+    "birthDate": "1920-06-16",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The oil boom, state-led expansion, and the 1982 debt crisis and bank nationalization define the term.",
+    "counterReading": "Resource wealth and fiscal collapse coexist.",
+    "zodiacReading": "Monkey birth sign meets Dragon term sign: a harmony reading."
+  },
+  {
+    "id": "mx-de-la-madrid-1982",
+    "countryId": "mex",
+    "name": "Miguel de la Madrid",
+    "office": "President",
+    "startDate": "1982-12-01",
+    "endDate": "1988-11-30",
+    "birthDate": "1934-12-12",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The 1985 Mexico City earthquake, economic liberalization, and the 1988 election define the term.",
+    "counterReading": "Emergency reconstruction and structural adjustment coexist.",
+    "zodiacReading": "Dog birth sign meets Dog term sign: a mixed reading."
+  },
+  {
+    "id": "mx-salinas-1988",
+    "countryId": "mex",
+    "name": "Carlos Salinas de Gortari",
+    "office": "President",
+    "startDate": "1988-12-01",
+    "endDate": "1994-11-30",
+    "birthDate": "1948-04-03",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "NAFTA, privatization, the 1994 Zapatista uprising, and the assassination of Luis Donaldo Colosio define the term.",
+    "counterReading": "Economic opening and political violence coexist.",
+    "zodiacReading": "Rat birth sign meets Dragon term sign: a harmony reading."
+  },
+  {
+    "id": "mx-zedillo-1994",
+    "countryId": "mex",
+    "name": "Ernesto Zedillo",
+    "office": "President",
+    "startDate": "1994-12-01",
+    "endDate": "2000-11-30",
+    "birthDate": "1951-12-27",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The peso crisis, bank rescue, democratic reform, and the 2000 election define the term.",
+    "counterReading": "Economic emergency and democratic transition coexist.",
+    "zodiacReading": "Rabbit birth sign meets Dog term sign: a harmony reading."
+  },
+  {
+    "id": "mx-fox-2000",
+    "countryId": "mex",
+    "name": "Vicente Fox",
+    "office": "President",
+    "startDate": "2000-12-01",
+    "endDate": "2006-11-30",
+    "birthDate": "1942-07-02",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The first opposition presidency, democratic opening, and the contested 2006 election define the term.",
+    "counterReading": "Political pluralism and institutional friction coexist.",
+    "zodiacReading": "Horse birth sign meets Dragon term sign: a neutral reading."
+  },
+  {
+    "id": "mx-calderon-2006",
+    "countryId": "mex",
+    "name": "Felipe Calderón",
+    "office": "President",
+    "startDate": "2006-12-01",
+    "endDate": "2012-11-30",
+    "birthDate": "1962-08-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The drug war, the 2009 H1N1 pandemic, and the bicentennial define the term.",
+    "counterReading": "Security escalation and public-health emergency coexist.",
+    "zodiacReading": "Tiger birth sign meets Dog term sign: a harmony reading."
+  },
+  {
+    "id": "mx-pena-nieto-2012",
+    "countryId": "mex",
+    "name": "Enrique Peña Nieto",
+    "office": "President",
+    "startDate": "2012-12-01",
+    "endDate": "2018-11-30",
+    "birthDate": "1966-07-20",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The Pact for Mexico, energy reform, the Ayotzinapa disappearance, and the 2017 earthquake define the term.",
+    "counterReading": "Reform and human-rights crisis coexist.",
+    "zodiacReading": "Horse birth sign meets Dragon term sign: a neutral reading."
+  },
+  {
+    "id": "mx-amlo-2018",
+    "countryId": "mex",
+    "name": "Andrés Manuel López Obrador",
+    "office": "President",
+    "startDate": "2018-12-01",
+    "endDate": "2024-09-30",
+    "birthDate": "1953-11-13",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Austerity, social transfers, infrastructure projects, the COVID-19 pandemic, and the 2024 election define the term.",
+    "counterReading": "Social policy and institutional concentration coexist.",
+    "zodiacReading": "Snake birth sign meets Dog term sign: a neutral reading."
+  },
+  {
+    "id": "mx-sheinbaum-2024",
+    "countryId": "mex",
+    "name": "Claudia Sheinbaum",
+    "office": "President",
+    "startDate": "2024-10-01",
+    "endDate": null,
+    "birthDate": "1962-06-24",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The first woman president, continuity in social policy, energy transition, and United States trade and migration talks define the opening of the current term.",
+    "counterReading": "The current term is in progress; its record is too recent for a stable retrospective reading.",
+    "zodiacReading": "Tiger birth sign meets Dragon term sign: a neutral reading."
+  }
+]

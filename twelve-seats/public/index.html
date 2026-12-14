@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Twelve Seats</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main id="app" aria-live="polite">
+      <div id="stage" class="stage">
+        <canvas id="atmosphere" class="atmosphere" aria-hidden="true"></canvas>
+        <svg id="world-map" class="world-map" aria-label="World map of G20 countries"></svg>
+        <div id="map-caption" class="map-caption">WORLD MAP · 1945–PRESENT · DRAG TO PAN · SCROLL TO ZOOM</div>
+        <div class="map-controls" aria-label="Map view controls">
+          <button id="map-zoom-in" type="button" aria-label="Zoom in">+</button>
+          <button id="map-zoom-out" type="button" aria-label="Zoom out">-</button>
+          <button id="map-reset" type="button" aria-label="Reset map view">RESET</button>
+        </div>
+        <section id="ui-layer" class="ui-layer"></section>
+      </div>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

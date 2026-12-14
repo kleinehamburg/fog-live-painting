@@ -1,0 +1,442 @@
+[
+  {
+    "id": "au-essy-2002-african-union-launched",
+    "countryId": "au",
+    "termId": "au-essy-2002",
+    "date": "2002-07-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "African Union launched",
+    "displayDescription": "The African Union replaces the Organisation of African Unity.",
+    "modelTags": [
+      "african-union",
+      "transition",
+      "institution"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-essy-2002-first-au-summit",
+    "countryId": "au",
+    "termId": "au-essy-2002",
+    "date": "2003-02-03",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "First AU summit",
+    "displayDescription": "The African Union holds its first ordinary summit and begins operational integration.",
+    "modelTags": [
+      "summit",
+      "integration",
+      "africa"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-essy-2002-konaré-takes-office",
+    "countryId": "au",
+    "termId": "au-essy-2002",
+    "date": "2003-09-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Konaré takes office",
+    "displayDescription": "Alpha Oumar Konaré becomes the first elected AU Commission chairperson.",
+    "modelTags": [
+      "konare",
+      "transition",
+      "commission"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-konare-2003-konaré-commission-begins",
+    "countryId": "au",
+    "termId": "au-konare-2003",
+    "date": "2003-09-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Konaré Commission begins",
+    "displayDescription": "Alpha Oumar Konaré leads the new Commission into institutional consolidation.",
+    "modelTags": [
+      "konare",
+      "commission",
+      "institution"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-konare-2003-peace-and-security-council",
+    "countryId": "au",
+    "termId": "au-konare-2003",
+    "date": "2004-05-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Peace and Security Council",
+    "displayDescription": "The AU launches its Peace and Security Council.",
+    "modelTags": [
+      "peace-security",
+      "security",
+      "institution"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-konare-2003-african-charter-on-democracy",
+    "countryId": "au",
+    "termId": "au-konare-2003",
+    "date": "2007-01-30",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "African Charter on Democracy",
+    "displayDescription": "The AU adopts a charter on democracy, elections, and governance.",
+    "modelTags": [
+      "democracy",
+      "charter",
+      "governance"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-konare-2003-ping-takes-office",
+    "countryId": "au",
+    "termId": "au-konare-2003",
+    "date": "2008-04-28",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Ping takes office",
+    "displayDescription": "Jean Ping succeeds Konaré as AU Commission chairperson.",
+    "modelTags": [
+      "ping",
+      "transition",
+      "commission"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-ping-2008-ping-commission-begins",
+    "countryId": "au",
+    "termId": "au-ping-2008",
+    "date": "2008-04-28",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Ping Commission begins",
+    "displayDescription": "Jean Ping leads the Commission during regional crises and institutional growth.",
+    "modelTags": [
+      "ping",
+      "commission",
+      "crisis"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-ping-2008-south-sudan-independence",
+    "countryId": "au",
+    "termId": "au-ping-2008",
+    "date": "2011-07-09",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "South Sudan independence",
+    "displayDescription": "South Sudan becomes independent and joins the African Union.",
+    "modelTags": [
+      "south-sudan",
+      "independence",
+      "membership"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-ping-2008-dlamini-zuma-takes-office",
+    "countryId": "au",
+    "termId": "au-ping-2008",
+    "date": "2012-10-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Dlamini-Zuma takes office",
+    "displayDescription": "Nkosazana Dlamini-Zuma becomes the first woman chairperson of the AU Commission.",
+    "modelTags": [
+      "dlamini-zuma",
+      "representation",
+      "transition"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-dlamini-zuma-2012-dlamini-zuma-commission-begins",
+    "countryId": "au",
+    "termId": "au-dlamini-zuma-2012",
+    "date": "2012-10-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Dlamini-Zuma Commission begins",
+    "displayDescription": "The new chairperson launches a reform and industrialisation agenda.",
+    "modelTags": [
+      "dlamini-zuma",
+      "reform",
+      "commission"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-dlamini-zuma-2012-agenda-2063-adopted",
+    "countryId": "au",
+    "termId": "au-dlamini-zuma-2012",
+    "date": "2015-01-31",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Agenda 2063 adopted",
+    "displayDescription": "The AU adopts a long-term continental development agenda.",
+    "modelTags": [
+      "agenda-2063",
+      "development",
+      "africa"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-dlamini-zuma-2012-faki-takes-office",
+    "countryId": "au",
+    "termId": "au-dlamini-zuma-2012",
+    "date": "2017-03-14",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Faki takes office",
+    "displayDescription": "Moussa Faki becomes chairperson of the AU Commission.",
+    "modelTags": [
+      "faki",
+      "transition",
+      "commission"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-faki-2017-faki-commission-begins",
+    "countryId": "au",
+    "termId": "au-faki-2017",
+    "date": "2017-03-14",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Faki Commission begins",
+    "displayDescription": "Moussa Faki leads the Commission through trade integration and security crises.",
+    "modelTags": [
+      "faki",
+      "commission",
+      "trade"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-faki-2017-afcfta-signed",
+    "countryId": "au",
+    "termId": "au-faki-2017",
+    "date": "2018-03-21",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "AfCFTA signed",
+    "displayDescription": "African leaders sign the African Continental Free Trade Area agreement.",
+    "modelTags": [
+      "afcfta",
+      "trade",
+      "integration"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-faki-2017-covid-19-response",
+    "countryId": "au",
+    "termId": "au-faki-2017",
+    "date": "2020-02-28",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "COVID-19 response",
+    "displayDescription": "The AU coordinates continental public-health and economic responses to the pandemic.",
+    "modelTags": [
+      "covid-19",
+      "public-health",
+      "coordination"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "au-faki-2017-niger-coup-suspension",
+    "countryId": "au",
+    "termId": "au-faki-2017",
+    "date": "2023-08-22",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Niger coup suspension",
+    "displayDescription": "The AU suspends Niger after a military coup.",
+    "modelTags": [
+      "niger",
+      "coup",
+      "suspension"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "au-faki-2017-youssouf-takes-office",
+    "countryId": "au",
+    "termId": "au-faki-2017",
+    "date": "2025-03-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Youssouf takes office",
+    "displayDescription": "Mahamoud Ali Youssouf becomes chairperson of the AU Commission.",
+    "modelTags": [
+      "youssouf",
+      "transition",
+      "commission"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-youssouf-2025-youssouf-commission-begins",
+    "countryId": "au",
+    "termId": "au-youssouf-2025",
+    "date": "2025-03-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Youssouf Commission begins",
+    "displayDescription": "The new AU Commission leadership takes office with a reform mandate.",
+    "modelTags": [
+      "youssouf",
+      "commission",
+      "reform"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-youssouf-2025-au-reform-agenda",
+    "countryId": "au",
+    "termId": "au-youssouf-2025",
+    "date": "2025-06-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "AU reform agenda",
+    "displayDescription": "The Commission advances institutional reform and peace-operation financing.",
+    "modelTags": [
+      "reform",
+      "peacekeeping",
+      "institution"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  }
+]

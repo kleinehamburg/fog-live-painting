@@ -1,0 +1,402 @@
+[
+  {
+    "id": "au-curtin-1945",
+    "countryId": "aus",
+    "name": "John Curtin",
+    "office": "Prime Minister",
+    "startDate": "1945-01-01",
+    "endDate": "1945-07-05",
+    "birthDate": "1885-01-08",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "The archive begins with the final months of the Curtin wartime government.",
+    "recordSummary": "The end of the war in Europe, national reconstruction planning, and the shock of Curtin's death define the term.",
+    "counterReading": "Victory and national grief coexist, showing how a short archival segment can contain sharply different moods.",
+    "zodiacReading": "Monkey birth sign meets Rooster term sign: a neutral reading. Boundary case: monkey under Lunar New Year; rooster under Gregorian-year convention."
+  },
+  {
+    "id": "au-forde-1945",
+    "countryId": "aus",
+    "name": "Frank Forde",
+    "office": "Caretaker Prime Minister",
+    "startDate": "1945-07-06",
+    "endDate": "1945-07-13",
+    "birthDate": "1890-07-18",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "Caretaker prime minister during the Labor leadership transition.",
+    "recordSummary": "A brief caretaker ministry carries Australia from Curtin to Chifley during the final weeks of the Pacific War.",
+    "counterReading": "The term is too brief for a stable retrospective reading, though it marks a clear constitutional handover.",
+    "zodiacReading": "Tiger birth sign meets Rooster term sign: a neutral reading."
+  },
+  {
+    "id": "au-chifley-1945",
+    "countryId": "aus",
+    "name": "Ben Chifley",
+    "office": "Prime Minister",
+    "startDate": "1945-07-13",
+    "endDate": "1949-12-19",
+    "birthDate": "1885-09-22",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Postwar reconstruction, mass immigration, the Snowy Mountains scheme, and the 1949 coal strike define the term.",
+    "counterReading": "Large-scale construction and industrial conflict appear together, complicating a single zodiac interpretation.",
+    "zodiacReading": "Rooster birth sign meets Rooster term sign: a mixed reading."
+  },
+  {
+    "id": "au-menzies-1949",
+    "countryId": "aus",
+    "name": "Robert Menzies",
+    "office": "Prime Minister",
+    "startDate": "1949-12-19",
+    "endDate": "1966-01-26",
+    "birthDate": "1894-12-20",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Long postwar growth, the ANZUS alliance, the Melbourne Olympics, and the beginning of involvement in Vietnam define the term.",
+    "counterReading": "Stability and economic expansion coexist with alliance commitments that increasingly draw Australia into regional conflict.",
+    "zodiacReading": "Horse birth sign meets Ox term sign: a clash reading."
+  },
+  {
+    "id": "au-holt-1966",
+    "countryId": "aus",
+    "name": "Harold Holt",
+    "office": "Prime Minister",
+    "startDate": "1966-01-26",
+    "endDate": "1967-12-19",
+    "birthDate": "1908-08-05",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The 1967 Indigenous rights referendum and the shock of Holt's disappearance define the term.",
+    "counterReading": "A landmark act of national recognition is followed by an unexpected leadership crisis.",
+    "zodiacReading": "Monkey birth sign meets Horse term sign: a neutral reading."
+  },
+  {
+    "id": "au-mcewen-1967",
+    "countryId": "aus",
+    "name": "John McEwen",
+    "office": "Caretaker Prime Minister",
+    "startDate": "1967-12-19",
+    "endDate": "1968-01-10",
+    "birthDate": "1900-03-29",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "Interim prime minister after the disappearance of Harold Holt.",
+    "recordSummary": "The Country Party leader provides a short coalition interlude while the Liberal Party chooses a new leader.",
+    "counterReading": "The term is too brief for a stable retrospective reading, but it preserves governing continuity.",
+    "zodiacReading": "Rat birth sign meets Goat term sign: a clash reading."
+  },
+  {
+    "id": "au-gorton-1968",
+    "countryId": "aus",
+    "name": "John Gorton",
+    "office": "Prime Minister",
+    "startDate": "1968-01-10",
+    "endDate": "1971-03-10",
+    "birthDate": "1911-09-09",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Expanding federal science and education policy, the Apollo 11 tracking role, and debates over Vietnam define the term.",
+    "counterReading": "Technological prestige and social contestation coexist, producing a more layered record than the zodiac reading alone suggests.",
+    "zodiacReading": "Pig birth sign meets Monkey term sign: a clash reading."
+  },
+  {
+    "id": "au-mcmahon-1971",
+    "countryId": "aus",
+    "name": "William McMahon",
+    "office": "Prime Minister",
+    "startDate": "1971-03-10",
+    "endDate": "1972-12-05",
+    "birthDate": "1908-02-23",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The UN vote on China representation, the Aboriginal Tent Embassy, and the end of Australia's combat role in Vietnam define the term.",
+    "counterReading": "Diplomatic adjustment and domestic protest coexist; the record cannot be reduced to a clash reading.",
+    "zodiacReading": "Monkey birth sign meets Pig term sign: a clash reading."
+  },
+  {
+    "id": "au-whitlam-1972",
+    "countryId": "aus",
+    "name": "Gough Whitlam",
+    "office": "Prime Minister",
+    "startDate": "1972-12-05",
+    "endDate": "1975-11-11",
+    "birthDate": "1916-07-11",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Recognition of the People's Republic of China, the end of conscription, racial discrimination legislation, and the 1975 constitutional crisis define the term.",
+    "counterReading": "Rapid reform and institutional rupture are tightly interwoven, making the harmony reading only one part of the story.",
+    "zodiacReading": "Dragon birth sign meets Rat term sign: a harmony reading."
+  },
+  {
+    "id": "au-fraser-1975",
+    "countryId": "aus",
+    "name": "Malcolm Fraser",
+    "office": "Prime Minister",
+    "startDate": "1975-11-11",
+    "endDate": "1983-03-11",
+    "birthDate": "1930-05-21",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Aboriginal land rights, multicultural broadcasting, Olympic diplomacy, and the Ash Wednesday fires define the term.",
+    "counterReading": "Expansion of cultural recognition and environmental emergency coexist, resisting a purely neutral reading.",
+    "zodiacReading": "Horse birth sign meets Rabbit term sign: a neutral reading."
+  },
+  {
+    "id": "au-hawke-1983",
+    "countryId": "aus",
+    "name": "Bob Hawke",
+    "office": "Prime Minister",
+    "startDate": "1983-03-11",
+    "endDate": "1991-12-20",
+    "birthDate": "1929-12-09",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Prices and Incomes Accord, Uluru handback, the Bicentenary, and the founding of APEC define the term.",
+    "counterReading": "Consensus politics and symbolic national reckoning coexist, producing a record more constructive than the clash reading alone.",
+    "zodiacReading": "Snake birth sign meets Pig term sign: a clash reading."
+  },
+  {
+    "id": "au-keating-1991",
+    "countryId": "aus",
+    "name": "Paul Keating",
+    "office": "Prime Minister",
+    "startDate": "1991-12-20",
+    "endDate": "1996-03-11",
+    "birthDate": "1944-01-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Mabo, the Native Title Act, APEC trade diplomacy, and public debate about an Australian republic define the term.",
+    "counterReading": "Constitutional recognition and economic internationalism advance together, giving the mixed reading a productive dimension.",
+    "zodiacReading": "Goat birth sign meets Goat term sign: a mixed reading. Boundary case: goat under Lunar New Year; monkey under Gregorian-year convention."
+  },
+  {
+    "id": "au-howard-1996",
+    "countryId": "aus",
+    "name": "John Howard",
+    "office": "Prime Minister",
+    "startDate": "1996-03-11",
+    "endDate": "2007-12-03",
+    "birthDate": "1939-07-26",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Gun-law reform, the Sydney Olympics, border politics, and the Northern Territory intervention define the term.",
+    "counterReading": "National confidence and sharp social division coexist, making the neutral zodiac reading only a partial description.",
+    "zodiacReading": "Rabbit birth sign meets Rat term sign: a neutral reading."
+  },
+  {
+    "id": "au-rudd-2007",
+    "countryId": "aus",
+    "name": "Kevin Rudd",
+    "office": "Prime Minister",
+    "startDate": "2007-12-03",
+    "endDate": "2010-06-24",
+    "birthDate": "1957-09-21",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "First Rudd ministry.",
+    "recordSummary": "Ratification of the Kyoto Protocol, the National Apology, and the global financial crisis response define the term.",
+    "counterReading": "Symbolic reconciliation and emergency economic management coexist, giving the neutral reading an active civic character.",
+    "zodiacReading": "Rooster birth sign meets Pig term sign: a neutral reading."
+  },
+  {
+    "id": "au-gillard-2010",
+    "countryId": "aus",
+    "name": "Julia Gillard",
+    "office": "Prime Minister",
+    "startDate": "2010-06-24",
+    "endDate": "2013-06-27",
+    "birthDate": "1961-09-29",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Australia's first female prime ministership, carbon pricing, and the creation of the NDIS define the term.",
+    "counterReading": "Historic representation, contested climate policy, and durable disability reform coexist.",
+    "zodiacReading": "Ox birth sign meets Tiger term sign: a neutral reading."
+  },
+  {
+    "id": "au-rudd-2013",
+    "countryId": "aus",
+    "name": "Kevin Rudd",
+    "office": "Prime Minister",
+    "startDate": "2013-06-27",
+    "endDate": "2013-09-18",
+    "birthDate": "1957-09-21",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "Second Rudd ministry.",
+    "recordSummary": "A restored leadership tests regional asylum policy and ends with an electoral transition.",
+    "counterReading": "The brief term is dominated by transition and crisis management, limiting the scope of any zodiac interpretation.",
+    "zodiacReading": "Rooster birth sign meets Snake term sign: a harmony reading."
+  },
+  {
+    "id": "au-abbott-2013",
+    "countryId": "aus",
+    "name": "Tony Abbott",
+    "office": "Prime Minister",
+    "startDate": "2013-09-18",
+    "endDate": "2015-09-15",
+    "birthDate": "1957-11-04",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The repeal of carbon pricing, the MH17 response, and the China-Australia Free Trade Agreement define the term.",
+    "counterReading": "Ideological reversal and international crisis management coexist, while the trade agreement complicates a purely harmonious reading.",
+    "zodiacReading": "Rooster birth sign meets Snake term sign: a harmony reading."
+  },
+  {
+    "id": "au-turnbull-2015",
+    "countryId": "aus",
+    "name": "Malcolm Turnbull",
+    "office": "Prime Minister",
+    "startDate": "2015-09-15",
+    "endDate": "2018-08-24",
+    "birthDate": "1954-10-24",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The innovation agenda, marriage equality, and foreign-interference legislation define the term.",
+    "counterReading": "Social liberalization and security hardening advance together, making the harmony reading incomplete.",
+    "zodiacReading": "Horse birth sign meets Goat term sign: a harmony reading."
+  },
+  {
+    "id": "au-morrison-2018",
+    "countryId": "aus",
+    "name": "Scott Morrison",
+    "office": "Prime Minister",
+    "startDate": "2018-08-24",
+    "endDate": "2022-05-23",
+    "birthDate": "1968-05-13",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Tax reform, the Black Summer bushfires, pandemic income support, and AUKUS define the term.",
+    "counterReading": "Emergency governance and long-term alliance strategy coexist, giving the neutral reading a highly variable character.",
+    "zodiacReading": "Monkey birth sign meets Dog term sign: a neutral reading."
+  },
+  {
+    "id": "au-albanese-2022",
+    "countryId": "aus",
+    "name": "Anthony Albanese",
+    "office": "Prime Minister",
+    "startDate": "2022-05-23",
+    "endDate": null,
+    "birthDate": "1963-03-02",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Climate legislation, the Voice referendum, industrial policy, and the 2025 federal election define the opening of the current term.",
+    "counterReading": "The current term is in progress; its record is too recent for a stable retrospective reading.",
+    "zodiacReading": "Rabbit birth sign meets Tiger term sign: a neutral reading."
+  }
+]

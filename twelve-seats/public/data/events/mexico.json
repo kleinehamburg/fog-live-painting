@@ -1,0 +1,1278 @@
+[
+  {
+    "id": "mx-avila-camacho-1945-allied-victory-in-europe",
+    "countryId": "mex",
+    "termId": "mx-avila-camacho-1945",
+    "date": "1945-05-08",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Allied victory in Europe",
+    "displayDescription": "Mexico marks the Allied victory after the Mexican Expeditionary Air Force serves in the Pacific theater.",
+    "modelTags": [
+      "wwii",
+      "allied-victory",
+      "military"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-avila-camacho-1945-united-nations-founding",
+    "countryId": "mex",
+    "termId": "mx-avila-camacho-1945",
+    "date": "1945-10-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "United Nations founding",
+    "displayDescription": "Mexico joins the founding framework of the United Nations.",
+    "modelTags": [
+      "united-nations",
+      "multilateralism",
+      "postwar"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-avila-camacho-1945-institutional-revolutionary-party-founded",
+    "countryId": "mex",
+    "termId": "mx-avila-camacho-1945",
+    "date": "1946-01-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Institutional Revolutionary Party founded",
+    "displayDescription": "The governing coalition reorganizes as the Institutional Revolutionary Party.",
+    "modelTags": [
+      "pri",
+      "party-system",
+      "transition"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-aleman-1946-alemán-takes-office",
+    "countryId": "mex",
+    "termId": "mx-aleman-1946",
+    "date": "1946-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Alemán takes office",
+    "displayDescription": "Miguel Alemán begins a presidency focused on industrialization and modernization.",
+    "modelTags": [
+      "aleman",
+      "inauguration",
+      "modernization"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-aleman-1946-organization-of-american-states",
+    "countryId": "mex",
+    "termId": "mx-aleman-1946",
+    "date": "1948-04-30",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Organization of American States",
+    "displayDescription": "Mexico joins the new Organization of American States.",
+    "modelTags": [
+      "oas",
+      "hemisphere",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-aleman-1946-industrial-expansion",
+    "countryId": "mex",
+    "termId": "mx-aleman-1946",
+    "date": "1950-07-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Industrial expansion",
+    "displayDescription": "Manufacturing and infrastructure investment expand during the Mexican Miracle.",
+    "modelTags": [
+      "industry",
+      "infrastructure",
+      "economy"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-aleman-1946-presidential-transition",
+    "countryId": "mex",
+    "termId": "mx-aleman-1946",
+    "date": "1952-11-30",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Presidential transition",
+    "displayDescription": "The government prepares the transition to Adolfo Ruiz Cortines.",
+    "modelTags": [
+      "transition",
+      "election",
+      "government"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-ruiz-cortines-1952-ruiz-cortines-takes-office",
+    "countryId": "mex",
+    "termId": "mx-ruiz-cortines-1952",
+    "date": "1952-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Ruiz Cortines takes office",
+    "displayDescription": "Adolfo Ruiz Cortines begins a presidency centered on fiscal stability and social reform.",
+    "modelTags": [
+      "ruiz-cortines",
+      "inauguration",
+      "stability"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-ruiz-cortines-1952-federal-women-suffrage",
+    "countryId": "mex",
+    "termId": "mx-ruiz-cortines-1952",
+    "date": "1953-10-17",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Federal women's suffrage",
+    "displayDescription": "Mexican women gain the right to vote and stand in federal elections.",
+    "modelTags": [
+      "women",
+      "suffrage",
+      "rights"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-ruiz-cortines-1952-guatemalan-asylum-crisis",
+    "countryId": "mex",
+    "termId": "mx-ruiz-cortines-1952",
+    "date": "1954-06-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Guatemalan asylum crisis",
+    "displayDescription": "Mexico manages the regional repercussions of the Guatemalan coup and political asylum.",
+    "modelTags": [
+      "guatemala",
+      "asylum",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-ruiz-cortines-1952-presidential-transition",
+    "countryId": "mex",
+    "termId": "mx-ruiz-cortines-1952",
+    "date": "1958-11-30",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Presidential transition",
+    "displayDescription": "The government hands power to Adolfo López Mateos after the 1958 election.",
+    "modelTags": [
+      "transition",
+      "election",
+      "government"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-lopez-mateos-1958-lópez-mateos-takes-office",
+    "countryId": "mex",
+    "termId": "mx-lopez-mateos-1958",
+    "date": "1958-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "López Mateos takes office",
+    "displayDescription": "Adolfo López Mateos begins a presidency associated with social reform and public education.",
+    "modelTags": [
+      "lopez-mateos",
+      "inauguration",
+      "reform"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-lopez-mateos-1958-cuban-revolution",
+    "countryId": "mex",
+    "termId": "mx-lopez-mateos-1958",
+    "date": "1959-01-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Cuban Revolution",
+    "displayDescription": "Mexico maintains relations with Cuba while navigating Cold War pressure.",
+    "modelTags": [
+      "cuba",
+      "cold-war",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-lopez-mateos-1958-social-security-expansion",
+    "countryId": "mex",
+    "termId": "mx-lopez-mateos-1958",
+    "date": "1960-12-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Social security expansion",
+    "displayDescription": "The government expands social-security coverage and public services.",
+    "modelTags": [
+      "social-security",
+      "public-services",
+      "reform"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-lopez-mateos-1958-cuban-missile-crisis",
+    "countryId": "mex",
+    "termId": "mx-lopez-mateos-1958",
+    "date": "1962-10-22",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Cuban Missile Crisis",
+    "displayDescription": "Mexico supports a peaceful settlement during the missile crisis.",
+    "modelTags": [
+      "cuba",
+      "missile-crisis",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-diaz-ordaz-1964-díaz-ordaz-takes-office",
+    "countryId": "mex",
+    "termId": "mx-diaz-ordaz-1964",
+    "date": "1964-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Díaz Ordaz takes office",
+    "displayDescription": "Gustavo Díaz Ordaz begins a presidency marked by economic growth and political control.",
+    "modelTags": [
+      "diaz-ordaz",
+      "inauguration",
+      "government"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-diaz-ordaz-1964-tlatelolco-massacre",
+    "countryId": "mex",
+    "termId": "mx-diaz-ordaz-1964",
+    "date": "1968-10-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Tlatelolco massacre",
+    "displayDescription": "Security forces kill student protesters at Tlatelolco shortly before the Olympics.",
+    "modelTags": [
+      "tlatelolco",
+      "massacre",
+      "protest"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-diaz-ordaz-1964-mexico-city-olympics",
+    "countryId": "mex",
+    "termId": "mx-diaz-ordaz-1964",
+    "date": "1968-10-12",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Mexico City Olympics",
+    "displayDescription": "Mexico hosts the Olympic Games amid international attention and domestic crisis.",
+    "modelTags": [
+      "olympics",
+      "mexico-city",
+      "international"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-echeverria-1970-echeverría-takes-office",
+    "countryId": "mex",
+    "termId": "mx-echeverria-1970",
+    "date": "1970-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Echeverría takes office",
+    "displayDescription": "Luis Echeverría begins a presidency emphasizing populist spending and Third World diplomacy.",
+    "modelTags": [
+      "echeverria",
+      "inauguration",
+      "populism"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-echeverria-1970-corpus-christi-massacre",
+    "countryId": "mex",
+    "termId": "mx-echeverria-1970",
+    "date": "1971-06-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Corpus Christi massacre",
+    "displayDescription": "Security forces attack student protesters in Mexico City.",
+    "modelTags": [
+      "corpus-christi",
+      "massacre",
+      "protest"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-echeverria-1970-oil-discoveries",
+    "countryId": "mex",
+    "termId": "mx-echeverria-1970",
+    "date": "1974-06-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Oil discoveries",
+    "displayDescription": "New oil discoveries raise expectations of resource-led development.",
+    "modelTags": [
+      "oil",
+      "energy",
+      "development"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-echeverria-1970-peso-devaluation",
+    "countryId": "mex",
+    "termId": "mx-echeverria-1970",
+    "date": "1976-08-31",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Peso devaluation",
+    "displayDescription": "The peso is devalued as fiscal and balance-of-payments pressure mounts.",
+    "modelTags": [
+      "peso",
+      "devaluation",
+      "economy"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-lopez-portillo-1976-lópez-portillo-takes-office",
+    "countryId": "mex",
+    "termId": "mx-lopez-portillo-1976",
+    "date": "1976-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "López Portillo takes office",
+    "displayDescription": "José López Portillo begins a presidency built around oil revenue and state expansion.",
+    "modelTags": [
+      "lopez-portillo",
+      "inauguration",
+      "oil"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-lopez-portillo-1976-oil-boom",
+    "countryId": "mex",
+    "termId": "mx-lopez-portillo-1976",
+    "date": "1978-06-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Oil boom",
+    "displayDescription": "Rising petroleum production fuels rapid public spending and foreign borrowing.",
+    "modelTags": [
+      "oil-boom",
+      "energy",
+      "economy"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-lopez-portillo-1976-bank-nationalization",
+    "countryId": "mex",
+    "termId": "mx-lopez-portillo-1976",
+    "date": "1982-09-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Bank nationalization",
+    "displayDescription": "The government nationalizes private banks during a deepening financial crisis.",
+    "modelTags": [
+      "bank-nationalization",
+      "finance",
+      "crisis"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-lopez-portillo-1976-debt-crisis",
+    "countryId": "mex",
+    "termId": "mx-lopez-portillo-1976",
+    "date": "1982-11-30",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Debt crisis",
+    "displayDescription": "Mexico declares it cannot meet its foreign-debt obligations and the peso collapses.",
+    "modelTags": [
+      "debt-crisis",
+      "peso",
+      "economy"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-de-la-madrid-1982-de-la-madrid-takes-office",
+    "countryId": "mex",
+    "termId": "mx-de-la-madrid-1982",
+    "date": "1982-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "De la Madrid takes office",
+    "displayDescription": "Miguel de la Madrid begins a presidency focused on austerity and economic liberalization.",
+    "modelTags": [
+      "de-la-madrid",
+      "inauguration",
+      "austerity"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-de-la-madrid-1982-mexico-city-earthquake",
+    "countryId": "mex",
+    "termId": "mx-de-la-madrid-1982",
+    "date": "1985-09-19",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Mexico City earthquake",
+    "displayDescription": "A major earthquake causes extensive death and damage in the capital.",
+    "modelTags": [
+      "earthquake",
+      "mexico-city",
+      "emergency"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-de-la-madrid-1982-world-cup-in-mexico",
+    "countryId": "mex",
+    "termId": "mx-de-la-madrid-1982",
+    "date": "1986-05-31",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "World Cup in Mexico",
+    "displayDescription": "Mexico hosts the FIFA World Cup for the second time.",
+    "modelTags": [
+      "world-cup",
+      "football",
+      "international"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-de-la-madrid-1982-1988-election-controversy",
+    "countryId": "mex",
+    "termId": "mx-de-la-madrid-1982",
+    "date": "1988-07-06",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1988 election controversy",
+    "displayDescription": "The presidential election is marked by allegations of fraud and a disputed result.",
+    "modelTags": [
+      "election",
+      "fraud",
+      "crisis"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-salinas-1988-salinas-takes-office",
+    "countryId": "mex",
+    "termId": "mx-salinas-1988",
+    "date": "1988-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Salinas takes office",
+    "displayDescription": "Carlos Salinas de Gortari begins a presidency centered on market reform and privatization.",
+    "modelTags": [
+      "salinas",
+      "inauguration",
+      "market-reform"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-salinas-1988-nafta-signed",
+    "countryId": "mex",
+    "termId": "mx-salinas-1988",
+    "date": "1992-12-17",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "NAFTA signed",
+    "displayDescription": "Mexico, the United States, and Canada sign the North American Free Trade Agreement.",
+    "modelTags": [
+      "nafta",
+      "trade",
+      "north-america"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-salinas-1988-zapatista-uprising",
+    "countryId": "mex",
+    "termId": "mx-salinas-1988",
+    "date": "1994-01-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Zapatista uprising",
+    "displayDescription": "The Zapatista Army of National Liberation launches an armed uprising in Chiapas.",
+    "modelTags": [
+      "zapatistas",
+      "chiapas",
+      "uprising"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-salinas-1988-colosio-assassination",
+    "countryId": "mex",
+    "termId": "mx-salinas-1988",
+    "date": "1994-03-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Colosio assassination",
+    "displayDescription": "Presidential candidate Luis Donaldo Colosio is assassinated in Tijuana.",
+    "modelTags": [
+      "colosio",
+      "assassination",
+      "election"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-zedillo-1994-zedillo-takes-office",
+    "countryId": "mex",
+    "termId": "mx-zedillo-1994",
+    "date": "1994-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Zedillo takes office",
+    "displayDescription": "Ernesto Zedillo begins a presidency confronted by political and financial crisis.",
+    "modelTags": [
+      "zedillo",
+      "inauguration",
+      "crisis"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-zedillo-1994-peso-crisis",
+    "countryId": "mex",
+    "termId": "mx-zedillo-1994",
+    "date": "1994-12-20",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Peso crisis",
+    "displayDescription": "The peso collapses and Mexico enters a severe financial crisis.",
+    "modelTags": [
+      "peso-crisis",
+      "devaluation",
+      "economy"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-zedillo-1994-bank-rescue-program",
+    "countryId": "mex",
+    "termId": "mx-zedillo-1994",
+    "date": "1998-06-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Bank rescue program",
+    "displayDescription": "The government completes a controversial rescue of the banking system.",
+    "modelTags": [
+      "banking",
+      "rescue",
+      "fobaproa"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-zedillo-1994-fox-wins-the-presidency",
+    "countryId": "mex",
+    "termId": "mx-zedillo-1994",
+    "date": "2000-07-02",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Fox wins the presidency",
+    "displayDescription": "Vicente Fox defeats the governing party and ends decades of PRI presidential control.",
+    "modelTags": [
+      "election",
+      "fox",
+      "democracy"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-fox-2000-fox-takes-office",
+    "countryId": "mex",
+    "termId": "mx-fox-2000",
+    "date": "2000-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Fox takes office",
+    "displayDescription": "Vicente Fox becomes the first opposition president of the modern democratic era.",
+    "modelTags": [
+      "fox",
+      "inauguration",
+      "democracy"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-fox-2000-freedom-of-information-law",
+    "countryId": "mex",
+    "termId": "mx-fox-2000",
+    "date": "2002-06-11",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Freedom of information law",
+    "displayDescription": "Mexico adopts a national transparency and access-to-information framework.",
+    "modelTags": [
+      "transparency",
+      "information",
+      "democracy"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-fox-2000-contested-presidential-election",
+    "countryId": "mex",
+    "termId": "mx-fox-2000",
+    "date": "2006-07-02",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Contested presidential election",
+    "displayDescription": "Felipe Calderón wins a narrowly contested election after a prolonged legal challenge.",
+    "modelTags": [
+      "election",
+      "contestation",
+      "democracy"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-calderon-2006-calderón-takes-office",
+    "countryId": "mex",
+    "termId": "mx-calderon-2006",
+    "date": "2006-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Calderón takes office",
+    "displayDescription": "Felipe Calderón begins a presidency with a narrow mandate and a security-focused agenda.",
+    "modelTags": [
+      "calderon",
+      "inauguration",
+      "security"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-calderon-2006-drug-war-deployment",
+    "countryId": "mex",
+    "termId": "mx-calderon-2006",
+    "date": "2006-12-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Drug war deployment",
+    "displayDescription": "The government launches a large military and police offensive against drug cartels.",
+    "modelTags": [
+      "drug-war",
+      "security",
+      "violence"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-calderon-2006-h1n1-outbreak",
+    "countryId": "mex",
+    "termId": "mx-calderon-2006",
+    "date": "2009-04-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "H1N1 outbreak",
+    "displayDescription": "Mexico becomes the center of the global H1N1 influenza outbreak.",
+    "modelTags": [
+      "h1n1",
+      "pandemic",
+      "public-health"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-calderon-2006-bicentennial-celebrations",
+    "countryId": "mex",
+    "termId": "mx-calderon-2006",
+    "date": "2010-09-16",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Bicentennial celebrations",
+    "displayDescription": "Mexico marks the bicentennial of independence and the centennial of the revolution.",
+    "modelTags": [
+      "bicentennial",
+      "history",
+      "national-identity"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-pena-nieto-2012-peña-nieto-takes-office",
+    "countryId": "mex",
+    "termId": "mx-pena-nieto-2012",
+    "date": "2012-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Peña Nieto takes office",
+    "displayDescription": "Enrique Peña Nieto begins a presidency built around a cross-party reform pact.",
+    "modelTags": [
+      "pena-nieto",
+      "inauguration",
+      "reform"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-pena-nieto-2012-energy-reform",
+    "countryId": "mex",
+    "termId": "mx-pena-nieto-2012",
+    "date": "2013-12-20",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Energy reform",
+    "displayDescription": "Mexico opens the energy sector to private investment through constitutional reform.",
+    "modelTags": [
+      "energy-reform",
+      "oil",
+      "investment"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-pena-nieto-2012-ayotzinapa-disappearances",
+    "countryId": "mex",
+    "termId": "mx-pena-nieto-2012",
+    "date": "2014-09-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Ayotzinapa disappearances",
+    "displayDescription": "Forty-three students disappear in Iguala, triggering a national human-rights crisis.",
+    "modelTags": [
+      "ayotzinapa",
+      "human-rights",
+      "crisis"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-pena-nieto-2012-mexico-city-earthquake",
+    "countryId": "mex",
+    "termId": "mx-pena-nieto-2012",
+    "date": "2017-09-19",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Mexico City earthquake",
+    "displayDescription": "A major earthquake strikes central Mexico and prompts a large civic response.",
+    "modelTags": [
+      "earthquake",
+      "mexico-city",
+      "emergency"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-pena-nieto-2012-amlo-wins-the-presidency",
+    "countryId": "mex",
+    "termId": "mx-pena-nieto-2012",
+    "date": "2018-07-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "AMLO wins the presidency",
+    "displayDescription": "Andrés Manuel López Obrador wins a decisive election and promises a political transformation.",
+    "modelTags": [
+      "election",
+      "amlo",
+      "democracy"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-amlo-2018-amlo-takes-office",
+    "countryId": "mex",
+    "termId": "mx-amlo-2018",
+    "date": "2018-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "AMLO takes office",
+    "displayDescription": "Andrés Manuel López Obrador begins a presidency focused on austerity and social transfers.",
+    "modelTags": [
+      "amlo",
+      "inauguration",
+      "social-policy"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-amlo-2018-national-guard-created",
+    "countryId": "mex",
+    "termId": "mx-amlo-2018",
+    "date": "2019-06-30",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "National Guard created",
+    "displayDescription": "The government creates a new National Guard to address public security.",
+    "modelTags": [
+      "national-guard",
+      "security",
+      "militarization"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-amlo-2018-covid-19-pandemic",
+    "countryId": "mex",
+    "termId": "mx-amlo-2018",
+    "date": "2020-03-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "COVID-19 pandemic",
+    "displayDescription": "Mexico confronts the health and economic effects of the COVID-19 pandemic.",
+    "modelTags": [
+      "covid-19",
+      "pandemic",
+      "public-health"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-amlo-2018-sheinbaum-elected",
+    "countryId": "mex",
+    "termId": "mx-amlo-2018",
+    "date": "2024-06-02",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Sheinbaum elected",
+    "displayDescription": "Claudia Sheinbaum wins the presidency and becomes the first woman elected to the office.",
+    "modelTags": [
+      "election",
+      "sheinbaum",
+      "representation"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-amlo-2018-judicial-reform-enacted",
+    "countryId": "mex",
+    "termId": "mx-amlo-2018",
+    "date": "2024-09-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Judicial reform enacted",
+    "displayDescription": "A constitutional reform introduces direct election of federal judges.",
+    "modelTags": [
+      "judicial-reform",
+      "constitution",
+      "institutions"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-sheinbaum-2024-sheinbaum-takes-office",
+    "countryId": "mex",
+    "termId": "mx-sheinbaum-2024",
+    "date": "2024-10-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Sheinbaum takes office",
+    "displayDescription": "Claudia Sheinbaum becomes Mexico's first woman president.",
+    "modelTags": [
+      "sheinbaum",
+      "inauguration",
+      "representation"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-sheinbaum-2024-plan-méxico",
+    "countryId": "mex",
+    "termId": "mx-sheinbaum-2024",
+    "date": "2025-01-13",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Plan México",
+    "displayDescription": "The government launches an industrial and investment strategy aimed at domestic production.",
+    "modelTags": [
+      "plan-mexico",
+      "industry",
+      "investment"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "mx-sheinbaum-2024-us-trade-and-migration-talks",
+    "countryId": "mex",
+    "termId": "mx-sheinbaum-2024",
+    "date": "2025-02-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "US trade and migration talks",
+    "displayDescription": "Mexico negotiates migration and trade tensions with the United States.",
+    "modelTags": [
+      "united-states",
+      "trade",
+      "migration"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "mexico-ine-elections",
+      "britannica-mexico-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  }
+]

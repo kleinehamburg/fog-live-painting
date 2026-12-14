@@ -1,0 +1,882 @@
+[
+  {
+    "id": "de-adenauer-nato",
+    "countryId": "deu",
+    "termId": "de-adenauer-1949",
+    "date": "1955-05-09",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "NATO accession",
+    "displayDescription": "West Germany joins NATO and anchors itself in the Western alliance.",
+    "modelTags": [
+      "nato",
+      "alliance",
+      "west-germany"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "de-adenauer-rome",
+    "countryId": "deu",
+    "termId": "de-adenauer-1949",
+    "date": "1957-03-25",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Treaty of Rome",
+    "displayDescription": "West Germany becomes a founding member of the European Economic Community.",
+    "modelTags": [
+      "eec",
+      "europe",
+      "integration"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "de-adenauer-wall",
+    "countryId": "deu",
+    "termId": "de-adenauer-1949",
+    "date": "1961-08-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Berlin Wall",
+    "displayDescription": "The Berlin Wall hardens the division of Germany and Europe.",
+    "modelTags": [
+      "berlin-wall",
+      "division",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "de-adenauer-miracle",
+    "countryId": "deu",
+    "termId": "de-adenauer-1949",
+    "date": "1950-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic miracle",
+    "displayDescription": "Postwar growth and reconstruction transform West Germany.",
+    "modelTags": [
+      "economic-miracle",
+      "growth",
+      "reconstruction"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "de-erhard-succession",
+    "countryId": "deu",
+    "termId": "de-erhard-1963",
+    "date": "1963-10-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Chancellor transition",
+    "displayDescription": "Erhard succeeds Adenauer after a long leadership transition.",
+    "modelTags": [
+      "succession",
+      "adenauer",
+      "coalition"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "de-erhard-election",
+    "countryId": "deu",
+    "termId": "de-erhard-1963",
+    "date": "1965-09-19",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Federal election",
+    "displayDescription": "The CDU/CSU wins a narrow election amid coalition tensions.",
+    "modelTags": [
+      "election",
+      "cdu",
+      "coalition"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "de-erhard-slowdown",
+    "countryId": "deu",
+    "termId": "de-erhard-1963",
+    "date": "1965-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic slowdown",
+    "displayDescription": "Growth slows and exposes limits to the postwar economic model.",
+    "modelTags": [
+      "slowdown",
+      "inflation",
+      "economy"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "de-erhard-collapse",
+    "countryId": "deu",
+    "termId": "de-erhard-1963",
+    "date": "1966-12-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Coalition collapse",
+    "displayDescription": "The coalition collapses and ends Erhard chancellorship.",
+    "modelTags": [
+      "coalition",
+      "resignation",
+      "crisis"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "de-kiesinger-coalition",
+    "countryId": "deu",
+    "termId": "de-kiesinger-1966",
+    "date": "1966-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Grand coalition",
+    "displayDescription": "The CDU/CSU and SPD form a grand coalition.",
+    "modelTags": [
+      "grand-coalition",
+      "cdu",
+      "spd"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "de-kiesinger-protests",
+    "countryId": "deu",
+    "termId": "de-kiesinger-1966",
+    "date": "1968-05-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Student protests",
+    "displayDescription": "Student and social movements challenge the postwar order.",
+    "modelTags": [
+      "student-protests",
+      "1968",
+      "society"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "de-kiesinger-prague",
+    "countryId": "deu",
+    "termId": "de-kiesinger-1966",
+    "date": "1968-08-21",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Prague Spring",
+    "displayDescription": "Warsaw Pact intervention in Czechoslovakia deepens Cold War tensions.",
+    "modelTags": [
+      "prague-spring",
+      "cold-war",
+      "soviet-union"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "de-kiesinger-eec",
+    "countryId": "deu",
+    "termId": "de-kiesinger-1966",
+    "date": "1967-01-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "European institutions",
+    "displayDescription": "West Germany supports the consolidation of European institutions.",
+    "modelTags": [
+      "eec",
+      "europe",
+      "integration"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "de-brandt-moscow",
+    "countryId": "deu",
+    "termId": "de-brandt-1969",
+    "date": "1970-08-12",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Moscow Treaty",
+    "displayDescription": "The treaty recognizes postwar borders and advances Ostpolitik.",
+    "modelTags": [
+      "ostpolitik",
+      "moscow-treaty",
+      "soviet-union"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "de-brandt-basic",
+    "countryId": "deu",
+    "termId": "de-brandt-1969",
+    "date": "1972-12-21",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Basic Treaty",
+    "displayDescription": "West and East Germany recognize each other and expand relations.",
+    "modelTags": [
+      "basic-treaty",
+      "east-germany",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "de-brandt-munich",
+    "countryId": "deu",
+    "termId": "de-brandt-1969",
+    "date": "1972-09-05",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Munich Olympics",
+    "displayDescription": "The Munich Olympics become a global event and a security disaster.",
+    "modelTags": [
+      "olympics",
+      "munich",
+      "security"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "de-brandt-oil",
+    "countryId": "deu",
+    "termId": "de-brandt-1969",
+    "date": "1973-10-17",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Oil shock",
+    "displayDescription": "The oil crisis ends the postwar growth boom.",
+    "modelTags": [
+      "oil-shock",
+      "inflation",
+      "economy"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "de-schmidt-succession",
+    "countryId": "deu",
+    "termId": "de-schmidt-1974",
+    "date": "1974-05-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Chancellor transition",
+    "displayDescription": "Schmidt succeeds Brandt after a political and personal crisis.",
+    "modelTags": [
+      "succession",
+      "brandt",
+      "coalition"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "de-schmidt-autumn",
+    "countryId": "deu",
+    "termId": "de-schmidt-1974",
+    "date": "1977-10-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "German Autumn",
+    "displayDescription": "RAF terrorism and state response dominate the political year.",
+    "modelTags": [
+      "raf",
+      "terrorism",
+      "security"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "de-schmidt-nato",
+    "countryId": "deu",
+    "termId": "de-schmidt-1974",
+    "date": "1979-12-12",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "NATO double-track",
+    "displayDescription": "NATO agrees to deploy new missiles while pursuing arms control.",
+    "modelTags": [
+      "nato",
+      "missiles",
+      "arms-control"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "de-schmidt-stagnation",
+    "countryId": "deu",
+    "termId": "de-schmidt-1974",
+    "date": "1980-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic stagnation",
+    "displayDescription": "Growth weakens and unemployment rises.",
+    "modelTags": [
+      "stagnation",
+      "unemployment",
+      "economy"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "de-kohl-coalition",
+    "countryId": "deu",
+    "termId": "de-kohl-1982",
+    "date": "1982-10-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Coalition change",
+    "displayDescription": "A constructive vote of no confidence brings Kohl to power.",
+    "modelTags": [
+      "coalition",
+      "no-confidence",
+      "change"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "de-kohl-wall",
+    "countryId": "deu",
+    "termId": "de-kohl-1982",
+    "date": "1989-11-09",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Berlin Wall opens",
+    "displayDescription": "The opening of the Berlin Wall transforms German and European politics.",
+    "modelTags": [
+      "berlin-wall",
+      "cold-war",
+      "europe"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "de-kohl-unity",
+    "countryId": "deu",
+    "termId": "de-kohl-1982",
+    "date": "1990-10-03",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "German reunification",
+    "displayDescription": "East and West Germany reunify under the Federal Republic.",
+    "modelTags": [
+      "reunification",
+      "east-germany",
+      "state"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "de-kohl-maastricht",
+    "countryId": "deu",
+    "termId": "de-kohl-1982",
+    "date": "1992-02-07",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Maastricht Treaty",
+    "displayDescription": "Germany signs the treaty creating the European Union.",
+    "modelTags": [
+      "maastricht",
+      "eu",
+      "integration"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "de-schroeder-coalition",
+    "countryId": "deu",
+    "termId": "de-schroeder-1998",
+    "date": "1998-10-27",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Red-green coalition",
+    "displayDescription": "The SPD and Greens form a new coalition government.",
+    "modelTags": [
+      "coalition",
+      "spd",
+      "greens"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "de-schroeder-kosovo",
+    "countryId": "deu",
+    "termId": "de-schroeder-1998",
+    "date": "1999-03-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Kosovo intervention",
+    "displayDescription": "Germany participates in the NATO air campaign in Kosovo.",
+    "modelTags": [
+      "kosovo",
+      "nato",
+      "intervention"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "de-schroeder-euro",
+    "countryId": "deu",
+    "termId": "de-schroeder-1998",
+    "date": "2000-01-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Euro introduction",
+    "displayDescription": "Germany adopts the euro as its common currency.",
+    "modelTags": [
+      "euro",
+      "currency",
+      "europe"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "de-schroeder-iraq",
+    "countryId": "deu",
+    "termId": "de-schroeder-1998",
+    "date": "2003-03-20",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Iraq War opposition",
+    "displayDescription": "Germany opposes the US-led invasion of Iraq.",
+    "modelTags": [
+      "iraq-war",
+      "transatlantic",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "de-merkel-coalition",
+    "countryId": "deu",
+    "termId": "de-merkel-2005",
+    "date": "2005-11-22",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Grand coalition",
+    "displayDescription": "Merkel forms a grand coalition after a close election.",
+    "modelTags": [
+      "grand-coalition",
+      "merkel",
+      "cdu"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "de-merkel-crisis",
+    "countryId": "deu",
+    "termId": "de-merkel-2005",
+    "date": "2008-09-15",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Financial crisis",
+    "displayDescription": "The global financial crisis forces bank and eurozone rescue measures.",
+    "modelTags": [
+      "financial-crisis",
+      "banks",
+      "eurozone"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "de-merkel-refugees",
+    "countryId": "deu",
+    "termId": "de-merkel-2005",
+    "date": "2015-09-04",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Refugee policy",
+    "displayDescription": "Germany opens its borders to a large number of refugees.",
+    "modelTags": [
+      "refugees",
+      "migration",
+      "humanitarian"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "de-merkel-covid",
+    "countryId": "deu",
+    "termId": "de-merkel-2005",
+    "date": "2020-03-22",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "COVID-19 lockdown",
+    "displayDescription": "A national lockdown responds to the coronavirus pandemic.",
+    "modelTags": [
+      "covid",
+      "lockdown",
+      "public-health"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "de-scholz-coalition",
+    "countryId": "deu",
+    "termId": "de-scholz-2021",
+    "date": "2021-12-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Traffic-light coalition",
+    "displayDescription": "The SPD, Greens, and FDP form a new coalition.",
+    "modelTags": [
+      "coalition",
+      "spd",
+      "greens"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "de-scholz-ukraine",
+    "countryId": "deu",
+    "termId": "de-scholz-2021",
+    "date": "2022-02-27",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Ukraine support",
+    "displayDescription": "Germany reverses parts of its security and energy policy after Russia invades Ukraine.",
+    "modelTags": [
+      "ukraine",
+      "russia",
+      "security"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "de-scholz-energy",
+    "countryId": "deu",
+    "termId": "de-scholz-2021",
+    "date": "2022-09-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Energy crisis",
+    "displayDescription": "The energy crisis and inflation force large-scale support measures.",
+    "modelTags": [
+      "energy",
+      "inflation",
+      "economy"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "de-scholz-china",
+    "countryId": "deu",
+    "termId": "de-scholz-2021",
+    "date": "2023-05-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "China strategy",
+    "displayDescription": "Germany adopts a strategy to reduce strategic dependence on China.",
+    "modelTags": [
+      "china",
+      "trade",
+      "dependence"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "de-merz-coalition",
+    "countryId": "deu",
+    "termId": "de-merz-2025",
+    "date": "2025-05-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Chancellorship",
+    "displayDescription": "Merz becomes chancellor after the 2025 election.",
+    "modelTags": [
+      "merz",
+      "election",
+      "chancellor"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "de-merz-nato",
+    "countryId": "deu",
+    "termId": "de-merz-2025",
+    "date": "2025-06-25",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "NATO spending pledge",
+    "displayDescription": "Germany supports a higher long-term NATO defence-spending target.",
+    "modelTags": [
+      "nato",
+      "defence-spending",
+      "security"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "de-merz-economy",
+    "countryId": "deu",
+    "termId": "de-merz-2025",
+    "date": "2025-07-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic package",
+    "displayDescription": "The government announces investment and competitiveness measures.",
+    "modelTags": [
+      "investment",
+      "economy",
+      "reform"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "de-merz-europe",
+    "countryId": "deu",
+    "termId": "de-merz-2025",
+    "date": "2025-09-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "European cooperation",
+    "displayDescription": "Germany advances European coordination on security and industrial policy.",
+    "modelTags": [
+      "europe",
+      "cooperation",
+      "security"
+    ],
+    "sourceIds": [
+      "bundeskanzler-archive",
+      "bundestag-chancellors",
+      "britannica-germany-chancellors"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  }
+]

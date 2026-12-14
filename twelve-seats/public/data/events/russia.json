@@ -1,0 +1,904 @@
+[
+  {
+    "id": "ru-stalin-victory",
+    "countryId": "rus",
+    "termId": "ru-stalin-1945",
+    "date": "1945-05-09",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Victory in Europe",
+    "displayDescription": "The Soviet Union emerges from the Second World War as a global superpower.",
+    "modelTags": [
+      "wwii",
+      "victory",
+      "superpower"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-stalin-cominform",
+    "countryId": "rus",
+    "termId": "ru-stalin-1945",
+    "date": "1947-09-22",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Cominform and Marshall Plan rejection",
+    "displayDescription": "The Soviet Union rejects the Marshall Plan and consolidates the Eastern bloc.",
+    "modelTags": [
+      "cold-war",
+      "marshall-plan",
+      "eastern-bloc"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-stalin-berlin",
+    "countryId": "rus",
+    "termId": "ru-stalin-1945",
+    "date": "1948-06-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Berlin Blockade",
+    "displayDescription": "The blockade of West Berlin becomes an early Cold War confrontation.",
+    "modelTags": [
+      "berlin",
+      "blockade",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-stalin-nuclear",
+    "countryId": "rus",
+    "termId": "ru-stalin-1945",
+    "date": "1949-08-29",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Soviet atomic test",
+    "displayDescription": "The first Soviet nuclear test ends the American atomic monopoly.",
+    "modelTags": [
+      "nuclear",
+      "arms-race",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-malenkov-succession",
+    "countryId": "rus",
+    "termId": "ru-malenkov-1953",
+    "date": "1953-03-05",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Collective leadership",
+    "displayDescription": "Stalin's death produces a short collective leadership and succession struggle.",
+    "modelTags": [
+      "succession",
+      "stalin",
+      "collective-leadership"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-malenkov-east-germany",
+    "countryId": "rus",
+    "termId": "ru-malenkov-1953",
+    "date": "1953-06-17",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "East German uprising",
+    "displayDescription": "Protests in East Germany are suppressed by Soviet troops.",
+    "modelTags": [
+      "east-germany",
+      "uprising",
+      "repression"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-malenkov-hydrogen",
+    "countryId": "rus",
+    "termId": "ru-malenkov-1953",
+    "date": "1953-08-12",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Hydrogen bomb test",
+    "displayDescription": "The Soviet Union tests a thermonuclear weapon.",
+    "modelTags": [
+      "nuclear",
+      "hydrogen-bomb",
+      "arms-race"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-khrushchev-secret-speech",
+    "countryId": "rus",
+    "termId": "ru-khrushchev-1953",
+    "date": "1956-02-25",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Secret Speech",
+    "displayDescription": "Khrushchev denounces Stalin and opens a period of de-Stalinization.",
+    "modelTags": [
+      "destalinization",
+      "stalin",
+      "reform"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-khrushchev-sputnik",
+    "countryId": "rus",
+    "termId": "ru-khrushchev-1953",
+    "date": "1957-10-04",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Sputnik",
+    "displayDescription": "The first artificial satellite intensifies the space race.",
+    "modelTags": [
+      "sputnik",
+      "space-race",
+      "technology"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-khrushchev-berlin",
+    "countryId": "rus",
+    "termId": "ru-khrushchev-1953",
+    "date": "1961-08-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Berlin Wall",
+    "displayDescription": "The Berlin Wall is built and the division of the city hardens.",
+    "modelTags": [
+      "berlin-wall",
+      "cold-war",
+      "division"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-khrushchev-cuba",
+    "countryId": "rus",
+    "termId": "ru-khrushchev-1953",
+    "date": "1962-10-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Cuban Missile Crisis",
+    "displayDescription": "A nuclear confrontation brings the superpowers close to war.",
+    "modelTags": [
+      "cuba",
+      "nuclear",
+      "crisis"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-brezhnev-prague",
+    "countryId": "rus",
+    "termId": "ru-brezhnev-1964",
+    "date": "1968-08-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Prague Spring invasion",
+    "displayDescription": "Soviet-led forces invade Czechoslovakia and enforce the Brezhnev Doctrine.",
+    "modelTags": [
+      "prague-spring",
+      "invasion",
+      "eastern-bloc"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-brezhnev-salt",
+    "countryId": "rus",
+    "termId": "ru-brezhnev-1964",
+    "date": "1972-05-26",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "SALT I",
+    "displayDescription": "The first strategic arms limitation treaty is signed with the United States.",
+    "modelTags": [
+      "salt",
+      "arms-control",
+      "detente"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-brezhnev-helsinki",
+    "countryId": "rus",
+    "termId": "ru-brezhnev-1964",
+    "date": "1975-07-15",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Helsinki Accords",
+    "displayDescription": "The Soviet Union signs a European security and human-rights framework.",
+    "modelTags": [
+      "helsinki",
+      "detente",
+      "human-rights"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-brezhnev-afghanistan",
+    "countryId": "rus",
+    "termId": "ru-brezhnev-1964",
+    "date": "1979-12-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Afghan War",
+    "displayDescription": "The Soviet invasion of Afghanistan becomes a prolonged military and political burden.",
+    "modelTags": [
+      "afghanistan",
+      "war",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-andropov-kal",
+    "countryId": "rus",
+    "termId": "ru-andropov-1982",
+    "date": "1983-09-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Korean Air Lines 007",
+    "displayDescription": "The downing of a civilian airliner deepens Cold War confrontation.",
+    "modelTags": [
+      "kal-007",
+      "cold-war",
+      "aviation"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-andropov-inf",
+    "countryId": "rus",
+    "termId": "ru-andropov-1982",
+    "date": "1983-11-24",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "INF negotiations",
+    "displayDescription": "Arms-control talks resume amid renewed tension.",
+    "modelTags": [
+      "inf",
+      "arms-control",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-andropov-succession",
+    "countryId": "rus",
+    "termId": "ru-andropov-1982",
+    "date": "1982-11-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Leadership transition",
+    "displayDescription": "Andropov takes power after Brezhnev's death.",
+    "modelTags": [
+      "succession",
+      "brezhnev",
+      "leadership"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-chernenko-succession",
+    "countryId": "rus",
+    "termId": "ru-chernenko-1984",
+    "date": "1984-02-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Leadership transition",
+    "displayDescription": "Chernenko succeeds Andropov during a period of rapid leadership turnover.",
+    "modelTags": [
+      "succession",
+      "andropov",
+      "leadership"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-chernenko-death",
+    "countryId": "rus",
+    "termId": "ru-chernenko-1984",
+    "date": "1985-03-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Death and transition",
+    "displayDescription": "Chernenko's death opens the way for Gorbachev.",
+    "modelTags": [
+      "death",
+      "succession",
+      "gorbachev"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-gorbachev-chernobyl",
+    "countryId": "rus",
+    "termId": "ru-gorbachev-1985",
+    "date": "1986-04-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Chernobyl disaster",
+    "displayDescription": "The nuclear accident exposes the limits of Soviet transparency and control.",
+    "modelTags": [
+      "chernobyl",
+      "nuclear",
+      "disaster"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-gorbachev-inf",
+    "countryId": "rus",
+    "termId": "ru-gorbachev-1985",
+    "date": "1987-12-08",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "INF Treaty",
+    "displayDescription": "The Soviet Union and the United States eliminate an entire missile class.",
+    "modelTags": [
+      "inf",
+      "arms-control",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-gorbachev-berlin",
+    "countryId": "rus",
+    "termId": "ru-gorbachev-1985",
+    "date": "1989-11-09",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Fall of the Berlin Wall",
+    "displayDescription": "The collapse of the East German border accelerates the end of the Cold War.",
+    "modelTags": [
+      "berlin-wall",
+      "cold-war",
+      "europe"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-gorbachev-collapse",
+    "countryId": "rus",
+    "termId": "ru-gorbachev-1985",
+    "date": "1991-12-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Soviet dissolution",
+    "displayDescription": "The Soviet Union formally dissolves and Gorbachev resigns.",
+    "modelTags": [
+      "soviet-union",
+      "dissolution",
+      "resignation"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-yeltsin-liberalization",
+    "countryId": "rus",
+    "termId": "ru-yeltsin-1991",
+    "date": "1992-01-02",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Price liberalization",
+    "displayDescription": "Shock therapy ends price controls and transforms the economy.",
+    "modelTags": [
+      "shock-therapy",
+      "liberalization",
+      "economy"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-yeltsin-constitution",
+    "countryId": "rus",
+    "termId": "ru-yeltsin-1991",
+    "date": "1993-09-21",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Constitutional crisis",
+    "displayDescription": "A confrontation between president and parliament ends with military force.",
+    "modelTags": [
+      "constitution",
+      "parliament",
+      "crisis"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-yeltsin-chechnya",
+    "countryId": "rus",
+    "termId": "ru-yeltsin-1991",
+    "date": "1994-12-11",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "First Chechen War",
+    "displayDescription": "The first Chechen war becomes a costly test of Russian statehood.",
+    "modelTags": [
+      "chechnya",
+      "war",
+      "statehood"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-yeltsin-resignation",
+    "countryId": "rus",
+    "termId": "ru-yeltsin-1991",
+    "date": "1999-12-31",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Resignation",
+    "displayDescription": "Yeltsin resigns and names Putin as acting president.",
+    "modelTags": [
+      "resignation",
+      "putin",
+      "transition"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-putin-election",
+    "countryId": "rus",
+    "termId": "ru-putin-1999",
+    "date": "2000-03-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Presidential election",
+    "displayDescription": "Putin wins the presidency after serving as acting president.",
+    "modelTags": [
+      "election",
+      "putin",
+      "president"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-putin-chechnya",
+    "countryId": "rus",
+    "termId": "ru-putin-1999",
+    "date": "2000-08-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Second Chechen War",
+    "displayDescription": "The second Chechen war consolidates central authority amid heavy conflict.",
+    "modelTags": [
+      "chechnya",
+      "war",
+      "centralization"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-putin-yukos",
+    "countryId": "rus",
+    "termId": "ru-putin-1999",
+    "date": "2003-10-25",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Yukos affair",
+    "displayDescription": "The prosecution of a major oil company reshapes state-business relations.",
+    "modelTags": [
+      "yukos",
+      "oligarchs",
+      "state"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-putin-munich",
+    "countryId": "rus",
+    "termId": "ru-putin-1999",
+    "date": "2007-02-10",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Munich speech",
+    "displayDescription": "Putin publicly challenges the post-Cold War security order.",
+    "modelTags": [
+      "munich",
+      "security",
+      "russia"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-medvedev-georgia",
+    "countryId": "rus",
+    "termId": "ru-medvedev-2008",
+    "date": "2008-08-08",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Russo-Georgian War",
+    "displayDescription": "A short war with Georgia deepens tensions with the West.",
+    "modelTags": [
+      "georgia",
+      "war",
+      "russia"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-medvedev-crisis",
+    "countryId": "rus",
+    "termId": "ru-medvedev-2008",
+    "date": "2008-09-15",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Financial crisis",
+    "displayDescription": "The global financial crisis hits Russian markets and growth.",
+    "modelTags": [
+      "financial-crisis",
+      "markets",
+      "economy"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-medvedev-reset",
+    "countryId": "rus",
+    "termId": "ru-medvedev-2008",
+    "date": "2009-03-06",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "US reset",
+    "displayDescription": "Washington and Moscow attempt to reset relations.",
+    "modelTags": [
+      "reset",
+      "diplomacy",
+      "united-states"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-medvedev-protests",
+    "countryId": "rus",
+    "termId": "ru-medvedev-2008",
+    "date": "2011-12-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "2011 protests",
+    "displayDescription": "Election disputes trigger the largest protest movement of the period.",
+    "modelTags": [
+      "protests",
+      "election",
+      "civil-society"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-putin-crimea",
+    "countryId": "rus",
+    "termId": "ru-putin-2012",
+    "date": "2014-03-18",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Crimean annexation",
+    "displayDescription": "Russia annexes Crimea after a contested referendum.",
+    "modelTags": [
+      "crimea",
+      "annexation",
+      "ukraine"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-putin-constitution",
+    "countryId": "rus",
+    "termId": "ru-putin-2012",
+    "date": "2020-07-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Constitutional amendments",
+    "displayDescription": "A national vote approves constitutional changes affecting presidential terms.",
+    "modelTags": [
+      "constitution",
+      "amendments",
+      "putin"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-putin-pensions",
+    "countryId": "rus",
+    "termId": "ru-putin-2012",
+    "date": "2018-06-14",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Pension reform",
+    "displayDescription": "A pension reform raises the retirement age amid public opposition.",
+    "modelTags": [
+      "pension",
+      "reform",
+      "protest"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-putin-ukraine",
+    "countryId": "rus",
+    "termId": "ru-putin-2012",
+    "date": "2022-02-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Invasion of Ukraine",
+    "displayDescription": "Russia launches a full-scale invasion of Ukraine, triggering a prolonged war.",
+    "modelTags": [
+      "ukraine",
+      "war",
+      "invasion"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ru-putin-wto",
+    "countryId": "rus",
+    "termId": "ru-putin-2012",
+    "date": "2012-08-22",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "WTO accession",
+    "displayDescription": "Russia joins the World Trade Organization and deepens its integration into global trade rules.",
+    "modelTags": [
+      "wto",
+      "trade",
+      "integration"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "britannica-russia-leaders",
+      "history-soviet-union"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  }
+]

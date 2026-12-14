@@ -1,0 +1,1806 @@
+[
+  {
+    "id": "jp-suzuki-1945-e1",
+    "countryId": "jpn",
+    "termId": "jp-suzuki-1945",
+    "date": "1945-04-07",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Japan surrender",
+    "displayDescription": "Japan accepts the Potsdam Declaration and ends the war.",
+    "modelTags": [
+      "wwii",
+      "surrender",
+      "transition"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-suzuki-1945-e2",
+    "countryId": "jpn",
+    "termId": "jp-suzuki-1945",
+    "date": "1945-04-07",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Wartime cabinet ends",
+    "displayDescription": "The Suzuki cabinet resigns as the occupation era begins.",
+    "modelTags": [
+      "cabinet",
+      "surrender",
+      "occupation"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-higashikuni-1945-e1",
+    "countryId": "jpn",
+    "termId": "jp-higashikuni-1945",
+    "date": "1945-08-17",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Occupation begins",
+    "displayDescription": "The Higashikuni cabinet manages the first months of Allied occupation.",
+    "modelTags": [
+      "occupation",
+      "transition",
+      "reform"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-higashikuni-1945-e2",
+    "countryId": "jpn",
+    "termId": "jp-higashikuni-1945",
+    "date": "1945-08-17",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Demobilization",
+    "displayDescription": "Military demobilization and reconstruction begin.",
+    "modelTags": [
+      "demobilization",
+      "reconstruction",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-shidehara-1945-e1",
+    "countryId": "jpn",
+    "termId": "jp-shidehara-1945",
+    "date": "1945-10-09",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Constitutional reform",
+    "displayDescription": "The occupation authorities and Japanese government begin drafting a new constitution.",
+    "modelTags": [
+      "constitution",
+      "reform",
+      "occupation"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-shidehara-1945-e2",
+    "countryId": "jpn",
+    "termId": "jp-shidehara-1945",
+    "date": "1945-10-09",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Land reform",
+    "displayDescription": "A major land reform changes rural ownership and agriculture.",
+    "modelTags": [
+      "land-reform",
+      "agriculture",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-yoshida-1946-e1",
+    "countryId": "jpn",
+    "termId": "jp-yoshida-1946",
+    "date": "1946-05-22",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "New constitution",
+    "displayDescription": "A new constitution is promulgated with sovereignty vested in the people.",
+    "modelTags": [
+      "constitution",
+      "democracy",
+      "reform"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-yoshida-1946-e2",
+    "countryId": "jpn",
+    "termId": "jp-yoshida-1946",
+    "date": "1946-05-22",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic stabilization",
+    "displayDescription": "Price controls and reconstruction policy shape the early postwar economy.",
+    "modelTags": [
+      "economy",
+      "reconstruction",
+      "stabilization"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-katayama-1947-e1",
+    "countryId": "jpn",
+    "termId": "jp-katayama-1947",
+    "date": "1947-05-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Coalition government",
+    "displayDescription": "A socialist-led coalition takes office under the new constitution.",
+    "modelTags": [
+      "coalition",
+      "socialist",
+      "constitution"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-katayama-1947-e2",
+    "countryId": "jpn",
+    "termId": "jp-katayama-1947",
+    "date": "1947-05-24",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Land reform implementation",
+    "displayDescription": "Land reform is implemented across rural Japan.",
+    "modelTags": [
+      "land-reform",
+      "agriculture",
+      "equality"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-ashida-1948-e1",
+    "countryId": "jpn",
+    "termId": "jp-ashida-1948",
+    "date": "1948-03-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Coalition crisis",
+    "displayDescription": "The Ashida coalition collapses amid budget and corruption disputes.",
+    "modelTags": [
+      "coalition",
+      "crisis",
+      "budget"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-ashida-1948-e2",
+    "countryId": "jpn",
+    "termId": "jp-ashida-1948",
+    "date": "1948-03-10",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Austerity budget",
+    "displayDescription": "An austerity budget attempts to control inflation.",
+    "modelTags": [
+      "austerity",
+      "inflation",
+      "budget"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-yoshida-1948-e1",
+    "countryId": "jpn",
+    "termId": "jp-yoshida-1948",
+    "date": "1948-10-15",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "San Francisco Peace Treaty",
+    "displayDescription": "Japan signs the peace treaty ending the occupation and regaining sovereignty.",
+    "modelTags": [
+      "peace-treaty",
+      "san-francisco",
+      "sovereignty"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-yoshida-1948-e2",
+    "countryId": "jpn",
+    "termId": "jp-yoshida-1948",
+    "date": "1948-10-15",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "US security alliance",
+    "displayDescription": "The US-Japan security treaty anchors Japan in the Western alliance.",
+    "modelTags": [
+      "security-treaty",
+      "united-states",
+      "alliance"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-hatoyama-1954-e1",
+    "countryId": "jpn",
+    "termId": "jp-hatoyama-1954",
+    "date": "1954-12-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "LDP formation",
+    "displayDescription": "The Liberal Democratic Party is formed and begins its long dominance.",
+    "modelTags": [
+      "ldp",
+      "party",
+      "politics"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-hatoyama-1954-e2",
+    "countryId": "jpn",
+    "termId": "jp-hatoyama-1954",
+    "date": "1954-12-10",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Soviet normalization",
+    "displayDescription": "Japan and the Soviet Union restore diplomatic relations.",
+    "modelTags": [
+      "soviet-union",
+      "normalization",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-ishibashi-1956-e1",
+    "countryId": "jpn",
+    "termId": "jp-ishibashi-1956",
+    "date": "1956-12-23",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic policy",
+    "displayDescription": "The Ishibashi cabinet advances expansionary economic policy.",
+    "modelTags": [
+      "economy",
+      "growth",
+      "policy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-ishibashi-1956-e2",
+    "countryId": "jpn",
+    "termId": "jp-ishibashi-1956",
+    "date": "1956-12-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Illness resignation",
+    "displayDescription": "Ishibashi resigns because of illness after a short term.",
+    "modelTags": [
+      "illness",
+      "resignation",
+      "transition"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-kishi-1957-e1",
+    "countryId": "jpn",
+    "termId": "jp-kishi-1957",
+    "date": "1957-02-25",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Security treaty revision",
+    "displayDescription": "Japan and the United States revise the security treaty.",
+    "modelTags": [
+      "security-treaty",
+      "united-states",
+      "alliance"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-kishi-1957-e2",
+    "countryId": "jpn",
+    "termId": "jp-kishi-1957",
+    "date": "1957-02-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "1960 protests",
+    "displayDescription": "Mass protests against the treaty shake the government.",
+    "modelTags": [
+      "protests",
+      "security-treaty",
+      "crisis"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-ikeda-1960-e1",
+    "countryId": "jpn",
+    "termId": "jp-ikeda-1960",
+    "date": "1960-07-19",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Income doubling plan",
+    "displayDescription": "The government launches a high-growth economic plan.",
+    "modelTags": [
+      "growth",
+      "income",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-ikeda-1960-e2",
+    "countryId": "jpn",
+    "termId": "jp-ikeda-1960",
+    "date": "1960-07-19",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Tokyo Olympics",
+    "displayDescription": "The 1964 Tokyo Olympics project Japan as a postwar success.",
+    "modelTags": [
+      "olympics",
+      "tokyo",
+      "prestige"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-sato-1964-e1",
+    "countryId": "jpn",
+    "termId": "jp-sato-1964",
+    "date": "1964-11-09",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Okinawa reversion",
+    "displayDescription": "Okinawa returns to Japanese administration in 1972.",
+    "modelTags": [
+      "okinawa",
+      "reversion",
+      "sovereignty"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-sato-1964-e2",
+    "countryId": "jpn",
+    "termId": "jp-sato-1964",
+    "date": "1964-11-09",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic miracle",
+    "displayDescription": "Rapid growth makes Japan a leading industrial economy.",
+    "modelTags": [
+      "growth",
+      "industry",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-tanaka-1972-e1",
+    "countryId": "jpn",
+    "termId": "jp-tanaka-1972",
+    "date": "1972-07-07",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "China normalization",
+    "displayDescription": "Japan and the People's Republic of China normalize relations.",
+    "modelTags": [
+      "china",
+      "normalization",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-tanaka-1972-e2",
+    "countryId": "jpn",
+    "termId": "jp-tanaka-1972",
+    "date": "1972-07-07",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Oil shock",
+    "displayDescription": "The oil crisis disrupts growth and inflation.",
+    "modelTags": [
+      "oil-shock",
+      "inflation",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-miki-1974-e1",
+    "countryId": "jpn",
+    "termId": "jp-miki-1974",
+    "date": "1974-12-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Political reform",
+    "displayDescription": "The Miki cabinet pursues political funding reform.",
+    "modelTags": [
+      "reform",
+      "politics",
+      "funding"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-miki-1974-e2",
+    "countryId": "jpn",
+    "termId": "jp-miki-1974",
+    "date": "1974-12-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Lockheed scandal",
+    "displayDescription": "The Lockheed bribery scandal damages the LDP.",
+    "modelTags": [
+      "scandal",
+      "lockheed",
+      "ldp"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-fukuda-1976-e1",
+    "countryId": "jpn",
+    "termId": "jp-fukuda-1976",
+    "date": "1976-12-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Fukuda Doctrine",
+    "displayDescription": "Japan articulates a new Southeast Asia diplomacy.",
+    "modelTags": [
+      "southeast-asia",
+      "diplomacy",
+      "fukuda"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-fukuda-1976-e2",
+    "countryId": "jpn",
+    "termId": "jp-fukuda-1976",
+    "date": "1976-12-24",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic recovery",
+    "displayDescription": "The economy recovers from the oil shock.",
+    "modelTags": [
+      "recovery",
+      "growth",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-ohira-1978-e1",
+    "countryId": "jpn",
+    "termId": "jp-ohira-1978",
+    "date": "1978-12-07",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Second oil crisis",
+    "displayDescription": "The second oil shock pressures the economy.",
+    "modelTags": [
+      "oil-shock",
+      "inflation",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-ohira-1978-e2",
+    "countryId": "jpn",
+    "termId": "jp-ohira-1978",
+    "date": "1978-12-07",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "No-confidence election",
+    "displayDescription": "A no-confidence vote leads to a general election.",
+    "modelTags": [
+      "election",
+      "no-confidence",
+      "politics"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-ito-1980-e1",
+    "countryId": "jpn",
+    "termId": "jp-ito-1980",
+    "date": "1980-06-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Interim government",
+    "displayDescription": "Ito becomes acting prime minister after Ohira death.",
+    "modelTags": [
+      "interim",
+      "death",
+      "transition"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-ito-1980-e2",
+    "countryId": "jpn",
+    "termId": "jp-ito-1980",
+    "date": "1980-06-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Leadership transition",
+    "displayDescription": "The LDP chooses a new prime minister.",
+    "modelTags": [
+      "succession",
+      "ldp",
+      "transition"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-suzuki-1980-e1",
+    "countryId": "jpn",
+    "termId": "jp-suzuki-1980",
+    "date": "1980-07-17",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Budget reform",
+    "displayDescription": "The Suzuki cabinet promises fiscal reconstruction.",
+    "modelTags": [
+      "budget",
+      "reform",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-suzuki-1980-e2",
+    "countryId": "jpn",
+    "termId": "jp-suzuki-1980",
+    "date": "1980-07-17",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Textbook controversy",
+    "displayDescription": "A textbook dispute strains relations with Asian neighbors.",
+    "modelTags": [
+      "textbook",
+      "diplomacy",
+      "history"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-nakasone-1982-e1",
+    "countryId": "jpn",
+    "termId": "jp-nakasone-1982",
+    "date": "1982-11-27",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Privatization",
+    "displayDescription": "Japan begins privatization of major state enterprises.",
+    "modelTags": [
+      "privatization",
+      "reform",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-nakasone-1982-e2",
+    "countryId": "jpn",
+    "termId": "jp-nakasone-1982",
+    "date": "1982-11-27",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Plaza Accord",
+    "displayDescription": "Japan accepts a major currency realignment.",
+    "modelTags": [
+      "plaza-accord",
+      "currency",
+      "united-states"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-takeshita-1987-e1",
+    "countryId": "jpn",
+    "termId": "jp-takeshita-1987",
+    "date": "1987-11-06",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Consumption tax",
+    "displayDescription": "A consumption tax is introduced.",
+    "modelTags": [
+      "tax",
+      "consumption",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-takeshita-1987-e2",
+    "countryId": "jpn",
+    "termId": "jp-takeshita-1987",
+    "date": "1987-11-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Recruit scandal",
+    "displayDescription": "A political funding scandal damages the LDP.",
+    "modelTags": [
+      "recruit",
+      "scandal",
+      "ldp"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-uno-1989-e1",
+    "countryId": "jpn",
+    "termId": "jp-uno-1989",
+    "date": "1989-06-03",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Sex scandal",
+    "displayDescription": "A sex scandal forces Uno to resign quickly.",
+    "modelTags": [
+      "scandal",
+      "resignation",
+      "politics"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-uno-1989-e2",
+    "countryId": "jpn",
+    "termId": "jp-uno-1989",
+    "date": "1989-06-03",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Consumption tax debate",
+    "displayDescription": "The new consumption tax dominates political debate.",
+    "modelTags": [
+      "tax",
+      "consumption",
+      "politics"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-kaifu-1989-e1",
+    "countryId": "jpn",
+    "termId": "jp-kaifu-1989",
+    "date": "1989-08-10",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Gulf War support",
+    "displayDescription": "Japan provides financial support but faces criticism for its limited military role.",
+    "modelTags": [
+      "gulf-war",
+      "united-states",
+      "security"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-kaifu-1989-e2",
+    "countryId": "jpn",
+    "termId": "jp-kaifu-1989",
+    "date": "1989-08-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Political reform",
+    "displayDescription": "Electoral reform becomes a central issue.",
+    "modelTags": [
+      "electoral-reform",
+      "politics",
+      "change"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-miyazawa-1991-e1",
+    "countryId": "jpn",
+    "termId": "jp-miyazawa-1991",
+    "date": "1991-11-05",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Bubble collapse",
+    "displayDescription": "The asset bubble begins to collapse, weakening the economy.",
+    "modelTags": [
+      "bubble",
+      "recession",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-miyazawa-1991-e2",
+    "countryId": "jpn",
+    "termId": "jp-miyazawa-1991",
+    "date": "1991-11-05",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "PKO law",
+    "displayDescription": "Japan expands its international peacekeeping role.",
+    "modelTags": [
+      "peacekeeping",
+      "united-nations",
+      "security"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-hosokawa-1993-e1",
+    "countryId": "jpn",
+    "termId": "jp-hosokawa-1993",
+    "date": "1993-08-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Coalition reform",
+    "displayDescription": "A non-LDP coalition takes power and promises political reform.",
+    "modelTags": [
+      "coalition",
+      "reform",
+      "politics"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-hosokawa-1993-e2",
+    "countryId": "jpn",
+    "termId": "jp-hosokawa-1993",
+    "date": "1993-08-09",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Rice market opening",
+    "displayDescription": "Japan opens its rice market under international pressure.",
+    "modelTags": [
+      "rice",
+      "trade",
+      "agriculture"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-hata-1994-e1",
+    "countryId": "jpn",
+    "termId": "jp-hata-1994",
+    "date": "1994-04-28",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Minority government",
+    "displayDescription": "A minority coalition forms after Hosokawa resigns.",
+    "modelTags": [
+      "minority",
+      "coalition",
+      "transition"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-hata-1994-e2",
+    "countryId": "jpn",
+    "termId": "jp-hata-1994",
+    "date": "1994-04-28",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Tax reform",
+    "displayDescription": "The government debates tax and fiscal reform.",
+    "modelTags": [
+      "tax",
+      "reform",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-murayama-1994-e1",
+    "countryId": "jpn",
+    "termId": "jp-murayama-1994",
+    "date": "1994-06-30",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "War apology",
+    "displayDescription": "Murayama issues a formal apology for wartime aggression.",
+    "modelTags": [
+      "apology",
+      "history",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-murayama-1994-e2",
+    "countryId": "jpn",
+    "termId": "jp-murayama-1994",
+    "date": "1994-06-30",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Kobe earthquake",
+    "displayDescription": "The Great Hanshin earthquake tests disaster response.",
+    "modelTags": [
+      "earthquake",
+      "disaster",
+      "kobe"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-hashimoto-1996-e1",
+    "countryId": "jpn",
+    "termId": "jp-hashimoto-1996",
+    "date": "1996-01-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Administrative reform",
+    "displayDescription": "Hashimoto advances administrative and financial reform.",
+    "modelTags": [
+      "reform",
+      "administration",
+      "politics"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-hashimoto-1996-e2",
+    "countryId": "jpn",
+    "termId": "jp-hashimoto-1996",
+    "date": "1996-01-11",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Asian financial crisis",
+    "displayDescription": "The Asian financial crisis pressures Japan and the region.",
+    "modelTags": [
+      "financial-crisis",
+      "asia",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-obuchi-1998-e1",
+    "countryId": "jpn",
+    "termId": "jp-obuchi-1998",
+    "date": "1998-07-30",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic stimulus",
+    "displayDescription": "The Obuchi cabinet launches large public spending packages.",
+    "modelTags": [
+      "stimulus",
+      "public-spending",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-obuchi-1998-e2",
+    "countryId": "jpn",
+    "termId": "jp-obuchi-1998",
+    "date": "1998-07-30",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Okinawa G8",
+    "displayDescription": "Japan hosts the G8 summit in Okinawa.",
+    "modelTags": [
+      "g8",
+      "okinawa",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-mori-2000-e1",
+    "countryId": "jpn",
+    "termId": "jp-mori-2000",
+    "date": "2000-04-05",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "IT revolution",
+    "displayDescription": "Japan promotes an information-technology strategy.",
+    "modelTags": [
+      "it",
+      "technology",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-mori-2000-e2",
+    "countryId": "jpn",
+    "termId": "jp-mori-2000",
+    "date": "2000-04-05",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Submarine incident",
+    "displayDescription": "A fatal submarine collision damages the government.",
+    "modelTags": [
+      "submarine",
+      "incident",
+      "security"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-koizumi-2001-e1",
+    "countryId": "jpn",
+    "termId": "jp-koizumi-2001",
+    "date": "2001-04-26",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Postal privatization",
+    "displayDescription": "Koizumi advances a major postal privatization reform.",
+    "modelTags": [
+      "privatization",
+      "postal",
+      "reform"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-koizumi-2001-e2",
+    "countryId": "jpn",
+    "termId": "jp-koizumi-2001",
+    "date": "2001-04-26",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Iraq deployment",
+    "displayDescription": "Japan deploys non-combat troops to Iraq.",
+    "modelTags": [
+      "iraq",
+      "deployment",
+      "security"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-abe-2006-e1",
+    "countryId": "jpn",
+    "termId": "jp-abe-2006",
+    "date": "2006-09-26",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Constitutional debate",
+    "displayDescription": "The Abe cabinet advances debate on constitutional revision.",
+    "modelTags": [
+      "constitution",
+      "revision",
+      "politics"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-abe-2006-e2",
+    "countryId": "jpn",
+    "termId": "jp-abe-2006",
+    "date": "2006-09-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Illness resignation",
+    "displayDescription": "Abe resigns abruptly because of illness.",
+    "modelTags": [
+      "illness",
+      "resignation",
+      "transition"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-fukuda-2007-e1",
+    "countryId": "jpn",
+    "termId": "jp-fukuda-2007",
+    "date": "2007-09-26",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Financial crisis",
+    "displayDescription": "The global financial crisis pushes Japan into recession.",
+    "modelTags": [
+      "financial-crisis",
+      "recession",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-fukuda-2007-e2",
+    "countryId": "jpn",
+    "termId": "jp-fukuda-2007",
+    "date": "2007-09-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Resignation",
+    "displayDescription": "Yasuo Fukuda resigns amid low approval and gridlock.",
+    "modelTags": [
+      "resignation",
+      "approval",
+      "politics"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-aso-2008-e1",
+    "countryId": "jpn",
+    "termId": "jp-aso-2008",
+    "date": "2008-09-24",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Stimulus policy",
+    "displayDescription": "The Aso cabinet responds to the global recession with stimulus.",
+    "modelTags": [
+      "stimulus",
+      "recession",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-aso-2008-e2",
+    "countryId": "jpn",
+    "termId": "jp-aso-2008",
+    "date": "2008-09-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Election defeat",
+    "displayDescription": "The LDP loses power in a historic election.",
+    "modelTags": [
+      "election",
+      "ldp",
+      "change"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-hatoyama-2009-e1",
+    "countryId": "jpn",
+    "termId": "jp-hatoyama-2009",
+    "date": "2009-09-16",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Futenma dispute",
+    "displayDescription": "The Hatoyama cabinet struggles with the US base relocation issue.",
+    "modelTags": [
+      "futenma",
+      "okinawa",
+      "united-states"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-hatoyama-2009-e2",
+    "countryId": "jpn",
+    "termId": "jp-hatoyama-2009",
+    "date": "2009-09-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Resignation",
+    "displayDescription": "Hatoyama resigns after less than a year.",
+    "modelTags": [
+      "resignation",
+      "coalition",
+      "politics"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-kan-2010-e1",
+    "countryId": "jpn",
+    "termId": "jp-kan-2010",
+    "date": "2010-06-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Fukushima disaster",
+    "displayDescription": "The earthquake and nuclear disaster dominate the final year.",
+    "modelTags": [
+      "fukushima",
+      "earthquake",
+      "disaster"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-kan-2010-e2",
+    "countryId": "jpn",
+    "termId": "jp-kan-2010",
+    "date": "2010-06-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "DPJ turmoil",
+    "displayDescription": "Leadership and coalition turmoil weakens the government.",
+    "modelTags": [
+      "dpj",
+      "coalition",
+      "politics"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-noda-2011-e1",
+    "countryId": "jpn",
+    "termId": "jp-noda-2011",
+    "date": "2011-09-02",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Consumption tax",
+    "displayDescription": "Noda raises the consumption tax despite opposition.",
+    "modelTags": [
+      "tax",
+      "consumption",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-noda-2011-e2",
+    "countryId": "jpn",
+    "termId": "jp-noda-2011",
+    "date": "2011-09-02",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Senkaku dispute",
+    "displayDescription": "A territorial dispute with China raises regional tension.",
+    "modelTags": [
+      "senkaku",
+      "china",
+      "territory"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-abe-2012-e1",
+    "countryId": "jpn",
+    "termId": "jp-abe-2012",
+    "date": "2012-12-26",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Abenomics",
+    "displayDescription": "Abenomics combines monetary easing, fiscal stimulus, and structural reform.",
+    "modelTags": [
+      "abenomics",
+      "economy",
+      "reform"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-abe-2012-e2",
+    "countryId": "jpn",
+    "termId": "jp-abe-2012",
+    "date": "2012-12-26",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Security legislation",
+    "displayDescription": "Japan expands the legal scope of its security role.",
+    "modelTags": [
+      "security",
+      "legislation",
+      "alliance"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-suga-2020-e1",
+    "countryId": "jpn",
+    "termId": "jp-suga-2020",
+    "date": "2020-09-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "COVID response",
+    "displayDescription": "The Suga cabinet manages pandemic restrictions and vaccines.",
+    "modelTags": [
+      "covid",
+      "pandemic",
+      "public-health"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-suga-2020-e2",
+    "countryId": "jpn",
+    "termId": "jp-suga-2020",
+    "date": "2020-09-16",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Tokyo Olympics",
+    "displayDescription": "The postponed Tokyo Olympics take place during the pandemic.",
+    "modelTags": [
+      "olympics",
+      "tokyo",
+      "pandemic"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-kishida-2021-e1",
+    "countryId": "jpn",
+    "termId": "jp-kishida-2021",
+    "date": "2021-10-04",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "New capitalism",
+    "displayDescription": "Kishida promotes a new capitalism agenda.",
+    "modelTags": [
+      "new-capitalism",
+      "growth",
+      "economy"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-kishida-2021-e2",
+    "countryId": "jpn",
+    "termId": "jp-kishida-2021",
+    "date": "2021-10-04",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Ukraine support",
+    "displayDescription": "Japan joins sanctions and support for Ukraine.",
+    "modelTags": [
+      "ukraine",
+      "sanctions",
+      "security"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-ishiba-2024-e1",
+    "countryId": "jpn",
+    "termId": "jp-ishiba-2024",
+    "date": "2024-10-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Minority government",
+    "displayDescription": "Ishiba leads a minority coalition after election losses.",
+    "modelTags": [
+      "minority",
+      "coalition",
+      "politics"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-ishiba-2024-e2",
+    "countryId": "jpn",
+    "termId": "jp-ishiba-2024",
+    "date": "2024-10-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Defense spending",
+    "displayDescription": "Japan accelerates defense-spending increases.",
+    "modelTags": [
+      "defense",
+      "spending",
+      "security"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-takaichi-2025-e1",
+    "countryId": "jpn",
+    "termId": "jp-takaichi-2025",
+    "date": "2025-10-21",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "First female prime minister",
+    "displayDescription": "Takaichi becomes Japan's first female prime minister.",
+    "modelTags": [
+      "takaichi",
+      "gender",
+      "leadership"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "jp-takaichi-2025-e2",
+    "countryId": "jpn",
+    "termId": "jp-takaichi-2025",
+    "date": "2025-10-21",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic package",
+    "displayDescription": "The government announces measures to support growth and households.",
+    "modelTags": [
+      "economy",
+      "growth",
+      "households"
+    ],
+    "sourceIds": [
+      "kantei-prime-ministers",
+      "ndl-japan-pms",
+      "britannica-japan-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  }
+]

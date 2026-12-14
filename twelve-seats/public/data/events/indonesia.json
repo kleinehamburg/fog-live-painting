@@ -1,0 +1,882 @@
+[
+  {
+    "id": "id-sukarno-1945-proclamation-of-independence",
+    "countryId": "idn",
+    "termId": "id-sukarno-1945",
+    "date": "1945-08-17",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Proclamation of independence",
+    "displayDescription": "Sukarno and Mohammad Hatta proclaim Indonesian independence.",
+    "modelTags": [
+      "independence",
+      "revolution",
+      "nationhood"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-sukarno-1945-sukarno-elected-president",
+    "countryId": "idn",
+    "termId": "id-sukarno-1945",
+    "date": "1945-08-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Sukarno elected president",
+    "displayDescription": "The Preparatory Committee for Indonesian Independence elects Sukarno as president.",
+    "modelTags": [
+      "president",
+      "founding",
+      "government"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-sukarno-1945-battle-of-surabaya",
+    "countryId": "idn",
+    "termId": "id-sukarno-1945",
+    "date": "1945-11-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Battle of Surabaya",
+    "displayDescription": "Republican forces and civilians resist British and Dutch-linked forces in Surabaya.",
+    "modelTags": [
+      "surabaya",
+      "revolution",
+      "conflict"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "id-sukarno-1945-dutch-recognition-of-sovereignty",
+    "countryId": "idn",
+    "termId": "id-sukarno-1945",
+    "date": "1949-12-27",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Dutch recognition of sovereignty",
+    "displayDescription": "The Netherlands formally transfers sovereignty to the United States of Indonesia.",
+    "modelTags": [
+      "sovereignty",
+      "netherlands",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-sukarno-1945-bandung-conference",
+    "countryId": "idn",
+    "termId": "id-sukarno-1945",
+    "date": "1955-04-18",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Bandung Conference",
+    "displayDescription": "Asian and African states meet in Bandung and advance the Non-Aligned movement.",
+    "modelTags": [
+      "bandung",
+      "non-aligned",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-sukarno-1945-first-national-elections",
+    "countryId": "idn",
+    "termId": "id-sukarno-1945",
+    "date": "1955-09-29",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "First national elections",
+    "displayDescription": "Indonesia holds its first nationwide legislative elections.",
+    "modelTags": [
+      "election",
+      "democracy",
+      "parliament"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-sukarno-1945-guided-democracy",
+    "countryId": "idn",
+    "termId": "id-sukarno-1945",
+    "date": "1957-03-14",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Guided Democracy",
+    "displayDescription": "Sukarno declares martial law and moves toward Guided Democracy.",
+    "modelTags": [
+      "guided-democracy",
+      "martial-law",
+      "authoritarianism"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "id-sukarno-1945-30-september-movement",
+    "countryId": "idn",
+    "termId": "id-sukarno-1945",
+    "date": "1965-09-30",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "30 September Movement",
+    "displayDescription": "A coup attempt and the ensuing anti-communist violence transform Indonesian politics.",
+    "modelTags": [
+      "coup",
+      "violence",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "id-sukarno-1945-supersemar",
+    "countryId": "idn",
+    "termId": "id-sukarno-1945",
+    "date": "1966-03-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Supersemar",
+    "displayDescription": "Sukarno transfers key executive authority to Suharto through the Supersemar letter.",
+    "modelTags": [
+      "supersemar",
+      "transition",
+      "military"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "id-sukarno-1945-sukarno-removed",
+    "countryId": "idn",
+    "termId": "id-sukarno-1945",
+    "date": "1967-03-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Sukarno removed",
+    "displayDescription": "The MPRS removes Sukarno from the presidency and names Suharto acting president.",
+    "modelTags": [
+      "sukarno",
+      "mprs",
+      "transition"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "id-suharto-1967-suharto-acting-presidency",
+    "countryId": "idn",
+    "termId": "id-suharto-1967",
+    "date": "1967-03-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Suharto acting presidency",
+    "displayDescription": "Suharto assumes the acting presidency after Sukarno is removed.",
+    "modelTags": [
+      "suharto",
+      "acting-president",
+      "transition"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "id-suharto-1967-suharto-elected-president",
+    "countryId": "idn",
+    "termId": "id-suharto-1967",
+    "date": "1968-03-27",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Suharto elected president",
+    "displayDescription": "The MPRS elects Suharto as president, formalizing the New Order.",
+    "modelTags": [
+      "election",
+      "suharto",
+      "new-order"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "id-suharto-1968-suharto-takes-office",
+    "countryId": "idn",
+    "termId": "id-suharto-1968",
+    "date": "1968-03-27",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Suharto takes office",
+    "displayDescription": "Suharto begins his formal presidency and consolidates the New Order.",
+    "modelTags": [
+      "suharto",
+      "new-order",
+      "government"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "id-suharto-1968-east-timor-invasion",
+    "countryId": "idn",
+    "termId": "id-suharto-1968",
+    "date": "1975-12-07",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "East Timor invasion",
+    "displayDescription": "Indonesian forces invade East Timor after the Portuguese withdrawal.",
+    "modelTags": [
+      "east-timor",
+      "invasion",
+      "military"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "id-suharto-1968-economic-development",
+    "countryId": "idn",
+    "termId": "id-suharto-1968",
+    "date": "1988-03-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic development",
+    "displayDescription": "Export-led growth and infrastructure expansion continue during the New Order.",
+    "modelTags": [
+      "development",
+      "economy",
+      "infrastructure"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-suharto-1968-asian-financial-crisis",
+    "countryId": "idn",
+    "termId": "id-suharto-1968",
+    "date": "1997-07-02",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Asian financial crisis",
+    "displayDescription": "The Asian financial crisis hits Indonesia and the rupiah collapses.",
+    "modelTags": [
+      "financial-crisis",
+      "rupiah",
+      "economy"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "id-suharto-1968-suharto-resigns",
+    "countryId": "idn",
+    "termId": "id-suharto-1968",
+    "date": "1998-05-21",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Suharto resigns",
+    "displayDescription": "Suharto resigns after mass protests and the collapse of the New Order.",
+    "modelTags": [
+      "resignation",
+      "reformasi",
+      "crisis"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "id-habibie-1998-habibie-takes-office",
+    "countryId": "idn",
+    "termId": "id-habibie-1998",
+    "date": "1998-05-21",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Habibie takes office",
+    "displayDescription": "B. J. Habibie becomes president after Suharto resigns.",
+    "modelTags": [
+      "habibie",
+      "succession",
+      "reformasi"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "id-habibie-1998-east-timor-referendum-announced",
+    "countryId": "idn",
+    "termId": "id-habibie-1998",
+    "date": "1999-01-27",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "East Timor referendum announced",
+    "displayDescription": "The government announces a referendum on East Timor independence.",
+    "modelTags": [
+      "east-timor",
+      "referendum",
+      "transition"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "id-habibie-1998-east-timor-referendum",
+    "countryId": "idn",
+    "termId": "id-habibie-1998",
+    "date": "1999-08-30",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "East Timor referendum",
+    "displayDescription": "East Timorese voters choose independence in a UN-supervised referendum.",
+    "modelTags": [
+      "east-timor",
+      "referendum",
+      "democracy"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-habibie-1998-habibie-leaves-office",
+    "countryId": "idn",
+    "termId": "id-habibie-1998",
+    "date": "1999-10-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Habibie leaves office",
+    "displayDescription": "The MPR elects Abdurrahman Wahid and the democratic transition continues.",
+    "modelTags": [
+      "transition",
+      "election",
+      "democracy"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-wahid-1999-wahid-takes-office",
+    "countryId": "idn",
+    "termId": "id-wahid-1999",
+    "date": "1999-10-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Wahid takes office",
+    "displayDescription": "Abdurrahman Wahid becomes president after the 1999 election.",
+    "modelTags": [
+      "wahid",
+      "inauguration",
+      "democracy"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-wahid-1999-christmas-eve-bombings",
+    "countryId": "idn",
+    "termId": "id-wahid-1999",
+    "date": "2000-12-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Christmas Eve bombings",
+    "displayDescription": "Coordinated bombings target churches across Indonesia.",
+    "modelTags": [
+      "bombings",
+      "security",
+      "religion"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "id-wahid-1999-wahid-impeached",
+    "countryId": "idn",
+    "termId": "id-wahid-1999",
+    "date": "2001-07-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Wahid impeached",
+    "displayDescription": "The MPR removes Abdurrahman Wahid from office.",
+    "modelTags": [
+      "impeachment",
+      "mpr",
+      "crisis"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "id-megawati-2001-megawati-takes-office",
+    "countryId": "idn",
+    "termId": "id-megawati-2001",
+    "date": "2001-07-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Megawati takes office",
+    "displayDescription": "Megawati Sukarnoputri becomes Indonesia's first woman president.",
+    "modelTags": [
+      "megawati",
+      "representation",
+      "inauguration"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-megawati-2001-bali-bombing",
+    "countryId": "idn",
+    "termId": "id-megawati-2001",
+    "date": "2002-10-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Bali bombing",
+    "displayDescription": "Bombings in Bali kill more than 200 people and reshape security policy.",
+    "modelTags": [
+      "bali",
+      "bombing",
+      "security"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "id-megawati-2001-2004-democratic-transition",
+    "countryId": "idn",
+    "termId": "id-megawati-2001",
+    "date": "2004-10-20",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "2004 democratic transition",
+    "displayDescription": "Indonesia completes its first direct presidential transition.",
+    "modelTags": [
+      "election",
+      "democracy",
+      "transition"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-sby-2004-yudhoyono-takes-office",
+    "countryId": "idn",
+    "termId": "id-sby-2004",
+    "date": "2004-10-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Yudhoyono takes office",
+    "displayDescription": "Susilo Bambang Yudhoyono begins the first directly elected presidency.",
+    "modelTags": [
+      "sby",
+      "inauguration",
+      "democracy"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-sby-2004-indian-ocean-tsunami",
+    "countryId": "idn",
+    "termId": "id-sby-2004",
+    "date": "2004-12-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Indian Ocean tsunami",
+    "displayDescription": "A massive tsunami devastates Aceh and other Indian Ocean communities.",
+    "modelTags": [
+      "tsunami",
+      "aceh",
+      "emergency"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "id-sby-2004-aceh-peace-agreement",
+    "countryId": "idn",
+    "termId": "id-sby-2004",
+    "date": "2005-08-15",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Aceh peace agreement",
+    "displayDescription": "The government and the Free Aceh Movement sign a peace agreement in Helsinki.",
+    "modelTags": [
+      "aceh",
+      "peace",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-sby-2004-yudhoyono-re-elected",
+    "countryId": "idn",
+    "termId": "id-sby-2004",
+    "date": "2009-07-08",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Yudhoyono re-elected",
+    "displayDescription": "Yudhoyono wins a second term in a direct presidential election.",
+    "modelTags": [
+      "election",
+      "sby",
+      "democracy"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-jokowi-2014-jokowi-takes-office",
+    "countryId": "idn",
+    "termId": "id-jokowi-2014",
+    "date": "2014-10-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Jokowi takes office",
+    "displayDescription": "Joko Widodo begins a presidency focused on infrastructure and social programs.",
+    "modelTags": [
+      "jokowi",
+      "inauguration",
+      "development"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-jokowi-2014-asian-games",
+    "countryId": "idn",
+    "termId": "id-jokowi-2014",
+    "date": "2018-08-18",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Asian Games",
+    "displayDescription": "Indonesia hosts the Asian Games in Jakarta and Palembang.",
+    "modelTags": [
+      "asian-games",
+      "sport",
+      "international"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-jokowi-2014-new-capital-announced",
+    "countryId": "idn",
+    "termId": "id-jokowi-2014",
+    "date": "2019-08-26",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "New capital announced",
+    "displayDescription": "The government announces a plan to move the capital from Jakarta to Nusantara.",
+    "modelTags": [
+      "capital",
+      "nusantara",
+      "infrastructure"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "id-jokowi-2014-first-covid-19-cases",
+    "countryId": "idn",
+    "termId": "id-jokowi-2014",
+    "date": "2020-03-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "First COVID-19 cases",
+    "displayDescription": "Indonesia confirms its first COVID-19 cases and begins emergency health measures.",
+    "modelTags": [
+      "covid-19",
+      "public-health",
+      "emergency"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "id-jokowi-2014-g20-bali-summit",
+    "countryId": "idn",
+    "termId": "id-jokowi-2014",
+    "date": "2022-11-15",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "G20 Bali summit",
+    "displayDescription": "Indonesia hosts the G20 summit in Bali.",
+    "modelTags": [
+      "g20",
+      "bali",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-jokowi-2014-jokowi-leaves-office",
+    "countryId": "idn",
+    "termId": "id-jokowi-2014",
+    "date": "2024-10-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Jokowi leaves office",
+    "displayDescription": "Prabowo Subianto succeeds Joko Widodo after the 2024 election.",
+    "modelTags": [
+      "transition",
+      "election",
+      "government"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "id-prabowo-2024-prabowo-takes-office",
+    "countryId": "idn",
+    "termId": "id-prabowo-2024",
+    "date": "2024-10-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Prabowo takes office",
+    "displayDescription": "Prabowo Subianto becomes president after the 2024 election.",
+    "modelTags": [
+      "prabowo",
+      "inauguration",
+      "government"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "id-prabowo-2024-free-nutritious-meals",
+    "countryId": "idn",
+    "termId": "id-prabowo-2024",
+    "date": "2025-01-06",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Free nutritious meals",
+    "displayDescription": "The government launches a national school-meal program.",
+    "modelTags": [
+      "social-policy",
+      "food",
+      "education"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "id-prabowo-2024-danantara-sovereign-fund",
+    "countryId": "idn",
+    "termId": "id-prabowo-2024",
+    "date": "2025-02-24",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Danantara sovereign fund",
+    "displayDescription": "The government launches a new sovereign wealth fund.",
+    "modelTags": [
+      "sovereign-fund",
+      "investment",
+      "economy"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "indonesia-kpu",
+      "britannica-indonesia-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,2026 @@
+[
+  {
+    "id": "ar-farrell-1945-declaration-of-war-on-the-axis",
+    "countryId": "arg",
+    "termId": "ar-farrell-1945",
+    "date": "1945-03-27",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Declaration of war on the Axis",
+    "displayDescription": "Argentina declares war on Germany and Japan in the final phase of the Second World War.",
+    "modelTags": [
+      "wwii",
+      "axis",
+      "alliance"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-farrell-1945-loyalty-day",
+    "countryId": "arg",
+    "termId": "ar-farrell-1945",
+    "date": "1945-10-17",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Loyalty Day",
+    "displayDescription": "Mass demonstrations secure the release of Juan Perón and transform the political transition.",
+    "modelTags": [
+      "peron",
+      "protest",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-farrell-1945-perón-elected-president",
+    "countryId": "arg",
+    "termId": "ar-farrell-1945",
+    "date": "1946-06-04",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Perón elected president",
+    "displayDescription": "Juan Perón takes office after the 1946 election.",
+    "modelTags": [
+      "peron",
+      "election",
+      "democracy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-peron-1946-perón-takes-office",
+    "countryId": "arg",
+    "termId": "ar-peron-1946",
+    "date": "1946-06-04",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Perón takes office",
+    "displayDescription": "Juan Perón begins a presidency that reshapes Argentine politics and social policy.",
+    "modelTags": [
+      "peron",
+      "inauguration",
+      "government"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-peron-1946-women-suffrage",
+    "countryId": "arg",
+    "termId": "ar-peron-1946",
+    "date": "1947-09-23",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Women suffrage",
+    "displayDescription": "Argentine women gain the right to vote in national elections.",
+    "modelTags": [
+      "women",
+      "suffrage",
+      "rights"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-peron-1946-peronist-constitution",
+    "countryId": "arg",
+    "termId": "ar-peron-1946",
+    "date": "1949-03-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Peronist Constitution",
+    "displayDescription": "A new constitution expands social rights and allows presidential re-election.",
+    "modelTags": [
+      "constitution",
+      "peronism",
+      "rights"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-peron-1946-death-of-eva-perón",
+    "countryId": "arg",
+    "termId": "ar-peron-1946",
+    "date": "1952-07-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Death of Eva Perón",
+    "displayDescription": "Eva Perón dies, producing a profound national and political shock.",
+    "modelTags": [
+      "eva-peron",
+      "death",
+      "peronism"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-peron-1946-military-coup",
+    "countryId": "arg",
+    "termId": "ar-peron-1946",
+    "date": "1955-09-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Military coup",
+    "displayDescription": "The armed forces overthrow Juan Perón and begin a new political era.",
+    "modelTags": [
+      "coup",
+      "military",
+      "peronism"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-lonardi-1955-lonardi-takes-office",
+    "countryId": "arg",
+    "termId": "ar-lonardi-1955",
+    "date": "1955-09-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Lonardi takes office",
+    "displayDescription": "Eduardo Lonardi becomes president after the coup against Perón.",
+    "modelTags": [
+      "lonardi",
+      "military",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-lonardi-1955-lonardi-replaced",
+    "countryId": "arg",
+    "termId": "ar-lonardi-1955",
+    "date": "1955-11-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Lonardi replaced",
+    "displayDescription": "Internal military conflict ends Lonardi short presidency.",
+    "modelTags": [
+      "military",
+      "crisis",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-aramburu-1955-aramburu-takes-office",
+    "countryId": "arg",
+    "termId": "ar-aramburu-1955",
+    "date": "1955-11-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Aramburu takes office",
+    "displayDescription": "Pedro Eugenio Aramburu begins a de facto presidency.",
+    "modelTags": [
+      "aramburu",
+      "military",
+      "government"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-aramburu-1955-execution-of-peronist-rebels",
+    "countryId": "arg",
+    "termId": "ar-aramburu-1955",
+    "date": "1956-06-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Execution of Peronist rebels",
+    "displayDescription": "The government executes military and civilian rebels after an attempted uprising.",
+    "modelTags": [
+      "repression",
+      "peronism",
+      "military"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-aramburu-1955-constitutional-convention",
+    "countryId": "arg",
+    "termId": "ar-aramburu-1955",
+    "date": "1957-07-28",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Constitutional convention",
+    "displayDescription": "A constitutional convention debates the legal framework of the post-Peronist order.",
+    "modelTags": [
+      "constitution",
+      "convention",
+      "politics"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-frondizi-1958-frondizi-takes-office",
+    "countryId": "arg",
+    "termId": "ar-frondizi-1958",
+    "date": "1958-05-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Frondizi takes office",
+    "displayDescription": "Arturo Frondizi begins a developmentalist presidency.",
+    "modelTags": [
+      "frondizi",
+      "inauguration",
+      "development"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-frondizi-1958-battle-for-oil",
+    "countryId": "arg",
+    "termId": "ar-frondizi-1958",
+    "date": "1958-07-24",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Battle for oil",
+    "displayDescription": "The government promotes foreign investment and domestic oil production.",
+    "modelTags": [
+      "oil",
+      "investment",
+      "development"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-frondizi-1958-military-coup",
+    "countryId": "arg",
+    "termId": "ar-frondizi-1958",
+    "date": "1962-03-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Military coup",
+    "displayDescription": "The armed forces remove Frondizi after the 1962 election crisis.",
+    "modelTags": [
+      "coup",
+      "military",
+      "democracy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-guido-1962-guido-acting-presidency",
+    "countryId": "arg",
+    "termId": "ar-guido-1962",
+    "date": "1962-03-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Guido acting presidency",
+    "displayDescription": "José María Guido assumes the executive after Frondizi removal.",
+    "modelTags": [
+      "guido",
+      "acting-president",
+      "crisis"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-guido-1962-1963-election",
+    "countryId": "arg",
+    "termId": "ar-guido-1962",
+    "date": "1963-07-07",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1963 election",
+    "displayDescription": "A new election prepares the return to civilian government.",
+    "modelTags": [
+      "election",
+      "civilian-rule",
+      "democracy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-illia-1963-illia-takes-office",
+    "countryId": "arg",
+    "termId": "ar-illia-1963",
+    "date": "1963-10-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Illia takes office",
+    "displayDescription": "Arturo Illia begins a civilian presidency focused on constitutional government.",
+    "modelTags": [
+      "illia",
+      "inauguration",
+      "civilian-rule"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-illia-1963-legislative-election",
+    "countryId": "arg",
+    "termId": "ar-illia-1963",
+    "date": "1965-03-14",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Legislative election",
+    "displayDescription": "The 1965 election reshapes Congress and increases political tension.",
+    "modelTags": [
+      "election",
+      "congress",
+      "politics"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-illia-1963-military-coup",
+    "countryId": "arg",
+    "termId": "ar-illia-1963",
+    "date": "1966-06-28",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Military coup",
+    "displayDescription": "The armed forces overthrow Illia and begin the Argentine Revolution.",
+    "modelTags": [
+      "coup",
+      "military",
+      "democracy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-ongania-1966-onganía-takes-office",
+    "countryId": "arg",
+    "termId": "ar-ongania-1966",
+    "date": "1966-06-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Onganía takes office",
+    "displayDescription": "Juan Carlos Onganía begins an authoritarian modernization program.",
+    "modelTags": [
+      "ongania",
+      "military",
+      "authoritarianism"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-ongania-1966-cordobazo",
+    "countryId": "arg",
+    "termId": "ar-ongania-1966",
+    "date": "1969-05-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Cordobazo",
+    "displayDescription": "A general uprising in Córdoba challenges the military government.",
+    "modelTags": [
+      "cordobazo",
+      "protest",
+      "labour"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-ongania-1966-onganía-removed",
+    "countryId": "arg",
+    "termId": "ar-ongania-1966",
+    "date": "1970-06-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Onganía removed",
+    "displayDescription": "The military junta removes Onganía after a period of growing unrest.",
+    "modelTags": [
+      "military",
+      "crisis",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-levingston-1970-levingston-takes-office",
+    "countryId": "arg",
+    "termId": "ar-levingston-1970",
+    "date": "1970-06-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Levingston takes office",
+    "displayDescription": "Roberto Levingston begins a short de facto presidency.",
+    "modelTags": [
+      "levingston",
+      "military",
+      "government"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-levingston-1970-levingston-removed",
+    "countryId": "arg",
+    "termId": "ar-levingston-1970",
+    "date": "1971-03-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Levingston removed",
+    "displayDescription": "The military junta replaces Levingston amid internal conflict.",
+    "modelTags": [
+      "military",
+      "crisis",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-lanusse-1971-lanusse-takes-office",
+    "countryId": "arg",
+    "termId": "ar-lanusse-1971",
+    "date": "1971-03-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Lanusse takes office",
+    "displayDescription": "Alejandro Lanusse begins a military presidency and opens a path to elections.",
+    "modelTags": [
+      "lanusse",
+      "military",
+      "opening"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-lanusse-1971-gran-acuerdo-nacional",
+    "countryId": "arg",
+    "termId": "ar-lanusse-1971",
+    "date": "1971-07-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Gran Acuerdo Nacional",
+    "displayDescription": "The government promotes a national agreement intended to manage the return to democracy.",
+    "modelTags": [
+      "gran-acuerdo-nacional",
+      "transition",
+      "politics"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-lanusse-1971-peronist-election-victory",
+    "countryId": "arg",
+    "termId": "ar-lanusse-1971",
+    "date": "1973-03-11",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Peronist election victory",
+    "displayDescription": "Peronist candidates win the 1973 election and prepare the return of Juan Perón.",
+    "modelTags": [
+      "election",
+      "peronism",
+      "democracy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-campora-1973-cámpora-takes-office",
+    "countryId": "arg",
+    "termId": "ar-campora-1973",
+    "date": "1973-05-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Cámpora takes office",
+    "displayDescription": "Héctor Cámpora becomes president and opens the Peronist return to power.",
+    "modelTags": [
+      "campora",
+      "peronism",
+      "inauguration"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-campora-1973-cámpora-resigns",
+    "countryId": "arg",
+    "termId": "ar-campora-1973",
+    "date": "1973-07-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Cámpora resigns",
+    "displayDescription": "Cámpora resigns to allow Juan Perón to return to the presidency.",
+    "modelTags": [
+      "resignation",
+      "peronism",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-lastiri-1973-lastiri-acting-presidency",
+    "countryId": "arg",
+    "termId": "ar-lastiri-1973",
+    "date": "1973-07-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Lastiri acting presidency",
+    "displayDescription": "Raúl Lastiri takes charge during the transition to Juan Perón.",
+    "modelTags": [
+      "lastiri",
+      "acting-president",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-lastiri-1973-perón-returns-to-office",
+    "countryId": "arg",
+    "termId": "ar-lastiri-1973",
+    "date": "1973-10-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Perón returns to office",
+    "displayDescription": "Juan Perón is inaugurated for his third presidency.",
+    "modelTags": [
+      "peron",
+      "inauguration",
+      "peronism"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-peron-1973-perón-takes-office",
+    "countryId": "arg",
+    "termId": "ar-peron-1973",
+    "date": "1973-10-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Perón takes office",
+    "displayDescription": "Juan Perón returns to the presidency amid economic and political tension.",
+    "modelTags": [
+      "peron",
+      "inauguration",
+      "government"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-peron-1973-death-of-juan-perón",
+    "countryId": "arg",
+    "termId": "ar-peron-1973",
+    "date": "1974-07-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Death of Juan Perón",
+    "displayDescription": "Juan Perón dies in office and Isabel Perón becomes president.",
+    "modelTags": [
+      "peron",
+      "death",
+      "succession"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-isabel-peron-1974-isabel-perón-takes-office",
+    "countryId": "arg",
+    "termId": "ar-isabel-peron-1974",
+    "date": "1974-07-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Isabel Perón takes office",
+    "displayDescription": "Isabel Martínez de Perón becomes the first woman president in the Americas at the national level.",
+    "modelTags": [
+      "isabel-peron",
+      "succession",
+      "representation"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-isabel-peron-1974-operation-independence",
+    "countryId": "arg",
+    "termId": "ar-isabel-peron-1974",
+    "date": "1975-02-05",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Operation Independence",
+    "displayDescription": "The government launches a military operation against guerrilla groups in Tucumán.",
+    "modelTags": [
+      "operation-independence",
+      "military",
+      "conflict"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-isabel-peron-1974-military-coup",
+    "countryId": "arg",
+    "termId": "ar-isabel-peron-1974",
+    "date": "1976-03-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Military coup",
+    "displayDescription": "The armed forces overthrow Isabel Perón and begin the National Reorganization Process.",
+    "modelTags": [
+      "coup",
+      "military",
+      "authoritarianism"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-videla-1976-videla-takes-office",
+    "countryId": "arg",
+    "termId": "ar-videla-1976",
+    "date": "1976-03-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Videla takes office",
+    "displayDescription": "Jorge Rafael Videla becomes president of the military junta.",
+    "modelTags": [
+      "videla",
+      "military",
+      "authoritarianism"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-videla-1976-mothers-of-plaza-de-mayo",
+    "countryId": "arg",
+    "termId": "ar-videla-1976",
+    "date": "1977-04-30",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Mothers of Plaza de Mayo",
+    "displayDescription": "Mothers of the disappeared begin public demonstrations demanding information about their children.",
+    "modelTags": [
+      "mothers",
+      "human-rights",
+      "protest"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-videla-1976-world-cup-victory",
+    "countryId": "arg",
+    "termId": "ar-videla-1976",
+    "date": "1978-06-25",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "World Cup victory",
+    "displayDescription": "Argentina wins the FIFA World Cup as the country hosts the tournament.",
+    "modelTags": [
+      "world-cup",
+      "sport",
+      "national-mood"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-videla-1976-military-transition",
+    "countryId": "arg",
+    "termId": "ar-videla-1976",
+    "date": "1981-03-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Military transition",
+    "displayDescription": "Videla hands power to Roberto Viola within the military regime.",
+    "modelTags": [
+      "military",
+      "transition",
+      "government"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-viola-1981-viola-takes-office",
+    "countryId": "arg",
+    "termId": "ar-viola-1981",
+    "date": "1981-03-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Viola takes office",
+    "displayDescription": "Roberto Viola begins a military presidency amid economic deterioration.",
+    "modelTags": [
+      "viola",
+      "military",
+      "economy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-viola-1981-viola-suspended",
+    "countryId": "arg",
+    "termId": "ar-viola-1981",
+    "date": "1981-11-21",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Viola suspended",
+    "displayDescription": "The junta suspends Viola from power because of health and political conflict.",
+    "modelTags": [
+      "viola",
+      "junta",
+      "crisis"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-liendo-1981-liendo-acting-presidency",
+    "countryId": "arg",
+    "termId": "ar-liendo-1981",
+    "date": "1981-11-21",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Liendo acting presidency",
+    "displayDescription": "Horacio Tomás Liendo exercises executive power during Viola suspension.",
+    "modelTags": [
+      "liendo",
+      "acting-president",
+      "military"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-liendo-1981-lacoste-interim-presidency",
+    "countryId": "arg",
+    "termId": "ar-liendo-1981",
+    "date": "1981-12-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Lacoste interim presidency",
+    "displayDescription": "Carlos Lacoste takes over as interim president during the junta transition.",
+    "modelTags": [
+      "lacoste",
+      "interim-president",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-lacoste-1981-lacoste-takes-office",
+    "countryId": "arg",
+    "termId": "ar-lacoste-1981",
+    "date": "1981-12-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Lacoste takes office",
+    "displayDescription": "The military junta installs Carlos Lacoste as interim president.",
+    "modelTags": [
+      "lacoste",
+      "interim-president",
+      "military"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-lacoste-1981-galtieri-appointed",
+    "countryId": "arg",
+    "termId": "ar-lacoste-1981",
+    "date": "1981-12-22",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Galtieri appointed",
+    "displayDescription": "Leopoldo Galtieri is appointed president by the military junta.",
+    "modelTags": [
+      "galtieri",
+      "military",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-galtieri-1981-galtieri-takes-office",
+    "countryId": "arg",
+    "termId": "ar-galtieri-1981",
+    "date": "1981-12-22",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Galtieri takes office",
+    "displayDescription": "Leopoldo Galtieri begins a military presidency marked by confrontation.",
+    "modelTags": [
+      "galtieri",
+      "military",
+      "government"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-galtieri-1981-falklands-invasion",
+    "countryId": "arg",
+    "termId": "ar-galtieri-1981",
+    "date": "1982-04-02",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Falklands invasion",
+    "displayDescription": "Argentina invades the Falkland Islands, triggering war with the United Kingdom.",
+    "modelTags": [
+      "falklands",
+      "war",
+      "sovereignty"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-galtieri-1981-argentine-surrender",
+    "countryId": "arg",
+    "termId": "ar-galtieri-1981",
+    "date": "1982-06-14",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Argentine surrender",
+    "displayDescription": "Argentine forces surrender in the Falklands and the military regime enters crisis.",
+    "modelTags": [
+      "falklands",
+      "surrender",
+      "defeat"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-saint-jean-1982-saint-jean-interim-presidency",
+    "countryId": "arg",
+    "termId": "ar-saint-jean-1982",
+    "date": "1982-06-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Saint-Jean interim presidency",
+    "displayDescription": "Alfredo Oscar Saint-Jean takes over the military transition after Galtieri resigns.",
+    "modelTags": [
+      "saint-jean",
+      "interim-president",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-saint-jean-1982-bignone-takes-office",
+    "countryId": "arg",
+    "termId": "ar-saint-jean-1982",
+    "date": "1982-07-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Bignone takes office",
+    "displayDescription": "Reynaldo Bignone becomes the final military president.",
+    "modelTags": [
+      "bignone",
+      "military",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-bignone-1982-bignone-takes-office",
+    "countryId": "arg",
+    "termId": "ar-bignone-1982",
+    "date": "1982-07-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Bignone takes office",
+    "displayDescription": "The last military government attempts to manage the return to democracy.",
+    "modelTags": [
+      "bignone",
+      "military",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-bignone-1982-1983-election",
+    "countryId": "arg",
+    "termId": "ar-bignone-1982",
+    "date": "1983-10-30",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1983 election",
+    "displayDescription": "Raúl Alfonsín wins the presidential election and prepares the democratic transition.",
+    "modelTags": [
+      "election",
+      "alfonsin",
+      "democracy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-bignone-1982-return-to-democracy",
+    "countryId": "arg",
+    "termId": "ar-bignone-1982",
+    "date": "1983-12-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Return to democracy",
+    "displayDescription": "Raúl Alfonsín takes office and restores constitutional government.",
+    "modelTags": [
+      "democracy",
+      "alfonsin",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-alfonsin-1983-alfonsín-takes-office",
+    "countryId": "arg",
+    "termId": "ar-alfonsin-1983",
+    "date": "1983-12-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Alfonsín takes office",
+    "displayDescription": "Raúl Alfonsín begins the democratic transition after military rule.",
+    "modelTags": [
+      "alfonsin",
+      "inauguration",
+      "democracy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-alfonsin-1983-trial-of-the-juntas",
+    "countryId": "arg",
+    "termId": "ar-alfonsin-1983",
+    "date": "1985-12-09",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Trial of the Juntas",
+    "displayDescription": "A civilian court convicts senior military leaders for human-rights crimes.",
+    "modelTags": [
+      "trial",
+      "human-rights",
+      "justice"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-alfonsin-1983-hyperinflation-crisis",
+    "countryId": "arg",
+    "termId": "ar-alfonsin-1983",
+    "date": "1989-05-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Hyperinflation crisis",
+    "displayDescription": "Hyperinflation and social unrest overwhelm the final phase of the government.",
+    "modelTags": [
+      "inflation",
+      "crisis",
+      "economy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-menem-1989-menem-takes-office",
+    "countryId": "arg",
+    "termId": "ar-menem-1989",
+    "date": "1989-07-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Menem takes office",
+    "displayDescription": "Carlos Menem begins a presidency built on market reform and privatization.",
+    "modelTags": [
+      "menem",
+      "inauguration",
+      "market-reform"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-menem-1989-convertibility-plan",
+    "countryId": "arg",
+    "termId": "ar-menem-1989",
+    "date": "1991-04-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Convertibility Plan",
+    "displayDescription": "A currency board pegs the peso to the dollar and stabilizes inflation.",
+    "modelTags": [
+      "convertibility",
+      "currency",
+      "economy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-menem-1989-amia-bombing",
+    "countryId": "arg",
+    "termId": "ar-menem-1989",
+    "date": "1994-07-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "AMIA bombing",
+    "displayDescription": "A bombing at the AMIA Jewish community center in Buenos Aires kills dozens and wounds hundreds.",
+    "modelTags": [
+      "amia",
+      "bombing",
+      "terrorism"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-menem-1989-presidential-transition",
+    "countryId": "arg",
+    "termId": "ar-menem-1989",
+    "date": "1999-12-10",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Presidential transition",
+    "displayDescription": "The 1999 election produces a change of government.",
+    "modelTags": [
+      "election",
+      "transition",
+      "democracy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-de-la-rua-1999-de-la-rúa-takes-office",
+    "countryId": "arg",
+    "termId": "ar-de-la-rua-1999",
+    "date": "1999-12-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "De la Rúa takes office",
+    "displayDescription": "Fernando de la Rúa begins a presidency confronted by fiscal fragility.",
+    "modelTags": [
+      "de-la-rua",
+      "inauguration",
+      "government"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-de-la-rua-1999-social-explosion",
+    "countryId": "arg",
+    "termId": "ar-de-la-rua-1999",
+    "date": "2001-12-19",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Social explosion",
+    "displayDescription": "A national protest wave forces the government into crisis.",
+    "modelTags": [
+      "protest",
+      "crisis",
+      "economy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-de-la-rua-1999-de-la-rúa-resigns",
+    "countryId": "arg",
+    "termId": "ar-de-la-rua-1999",
+    "date": "2001-12-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "De la Rúa resigns",
+    "displayDescription": "Fernando de la Rúa resigns as the political crisis deepens.",
+    "modelTags": [
+      "resignation",
+      "crisis",
+      "government"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-puerta-2001-puerta-acting-presidency",
+    "countryId": "arg",
+    "termId": "ar-puerta-2001",
+    "date": "2001-12-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Puerta acting presidency",
+    "displayDescription": "Ramón Puerta exercises the presidency after De la Rúa resignation.",
+    "modelTags": [
+      "puerta",
+      "acting-president",
+      "crisis"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-puerta-2001-congress-selects-rodríguez-saá",
+    "countryId": "arg",
+    "termId": "ar-puerta-2001",
+    "date": "2001-12-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Congress selects Rodríguez Saá",
+    "displayDescription": "Congress elects Adolfo Rodríguez Saá as interim president.",
+    "modelTags": [
+      "congress",
+      "interim-president",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-rodriguez-saa-2001-rodríguez-saá-interim-presidency",
+    "countryId": "arg",
+    "termId": "ar-rodriguez-saa-2001",
+    "date": "2001-12-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Rodríguez Saá interim presidency",
+    "displayDescription": "Adolfo Rodríguez Saá begins a short interim presidency during the debt crisis.",
+    "modelTags": [
+      "rodriguez-saa",
+      "interim-president",
+      "crisis"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-rodriguez-saa-2001-sovereign-debt-default",
+    "countryId": "arg",
+    "termId": "ar-rodriguez-saa-2001",
+    "date": "2001-12-30",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Sovereign debt default",
+    "displayDescription": "The interim government declares a default on sovereign debt.",
+    "modelTags": [
+      "default",
+      "debt",
+      "economy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-camano-2001-camaño-acting-presidency",
+    "countryId": "arg",
+    "termId": "ar-camano-2001",
+    "date": "2001-12-30",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Camaño acting presidency",
+    "displayDescription": "Eduardo Camaño takes over after Rodríguez Saá resigns.",
+    "modelTags": [
+      "camano",
+      "acting-president",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-camano-2001-duhalde-takes-office",
+    "countryId": "arg",
+    "termId": "ar-camano-2001",
+    "date": "2002-01-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Duhalde takes office",
+    "displayDescription": "Congress selects Eduardo Duhalde to lead the emergency government.",
+    "modelTags": [
+      "duhalde",
+      "transition",
+      "congress"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-duhalde-2002-duhalde-takes-office",
+    "countryId": "arg",
+    "termId": "ar-duhalde-2002",
+    "date": "2002-01-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Duhalde takes office",
+    "displayDescription": "Eduardo Duhalde begins a transitional presidency amid economic collapse.",
+    "modelTags": [
+      "duhalde",
+      "inauguration",
+      "crisis"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-duhalde-2002-economic-recovery-begins",
+    "countryId": "arg",
+    "termId": "ar-duhalde-2002",
+    "date": "2002-06-26",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic recovery begins",
+    "displayDescription": "The end of convertibility and a new export framework begin a recovery from crisis.",
+    "modelTags": [
+      "recovery",
+      "peso",
+      "economy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-duhalde-2002-kirchner-elected",
+    "countryId": "arg",
+    "termId": "ar-duhalde-2002",
+    "date": "2003-05-25",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Kirchner elected",
+    "displayDescription": "Néstor Kirchner takes office after the 2003 election.",
+    "modelTags": [
+      "election",
+      "kirchner",
+      "democracy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-kirchner-2003-kirchner-takes-office",
+    "countryId": "arg",
+    "termId": "ar-kirchner-2003",
+    "date": "2003-05-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Kirchner takes office",
+    "displayDescription": "Néstor Kirchner begins a presidency focused on debt restructuring and human rights.",
+    "modelTags": [
+      "kirchner",
+      "inauguration",
+      "government"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-kirchner-2003-debt-restructuring",
+    "countryId": "arg",
+    "termId": "ar-kirchner-2003",
+    "date": "2005-03-03",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Debt restructuring",
+    "displayDescription": "Argentina completes a major restructuring of defaulted sovereign debt.",
+    "modelTags": [
+      "debt-restructuring",
+      "economy",
+      "finance"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-kirchner-2003-presidential-transition",
+    "countryId": "arg",
+    "termId": "ar-kirchner-2003",
+    "date": "2007-12-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Presidential transition",
+    "displayDescription": "Cristina Fernández de Kirchner succeeds Néstor Kirchner.",
+    "modelTags": [
+      "transition",
+      "fernandez",
+      "democracy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-cristina-2007-cristina-fernández-takes-office",
+    "countryId": "arg",
+    "termId": "ar-cristina-2007",
+    "date": "2007-12-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Cristina Fernández takes office",
+    "displayDescription": "Cristina Fernández de Kirchner begins her first presidency.",
+    "modelTags": [
+      "cristina",
+      "inauguration",
+      "government"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-cristina-2007-ypf-nationalization",
+    "countryId": "arg",
+    "termId": "ar-cristina-2007",
+    "date": "2012-05-03",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "YPF nationalization",
+    "displayDescription": "Argentina nationalizes the majority stake in the energy company YPF.",
+    "modelTags": [
+      "ypf",
+      "nationalization",
+      "energy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-cristina-2007-sovereign-debt-default",
+    "countryId": "arg",
+    "termId": "ar-cristina-2007",
+    "date": "2014-07-30",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Sovereign debt default",
+    "displayDescription": "Argentina enters a new default after a legal dispute with holdout creditors.",
+    "modelTags": [
+      "default",
+      "debt",
+      "economy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-cristina-2007-macri-elected",
+    "countryId": "arg",
+    "termId": "ar-cristina-2007",
+    "date": "2015-12-10",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Macri elected",
+    "displayDescription": "Mauricio Macri wins the 2015 election and ends twelve years of Kirchnerist government.",
+    "modelTags": [
+      "election",
+      "macri",
+      "democracy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-macri-2015-macri-takes-office",
+    "countryId": "arg",
+    "termId": "ar-macri-2015",
+    "date": "2015-12-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Macri takes office",
+    "displayDescription": "Mauricio Macri begins a presidency focused on market opening and reform.",
+    "modelTags": [
+      "macri",
+      "inauguration",
+      "reform"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-macri-2015-imf-financial-support",
+    "countryId": "arg",
+    "termId": "ar-macri-2015",
+    "date": "2018-06-20",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "IMF financial support",
+    "displayDescription": "Argentina secures a major IMF credit line during a currency crisis.",
+    "modelTags": [
+      "imf",
+      "currency",
+      "economy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-macri-2015-alberto-fernández-takes-office",
+    "countryId": "arg",
+    "termId": "ar-macri-2015",
+    "date": "2019-12-10",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Alberto Fernández takes office",
+    "displayDescription": "The 2019 election returns the Peronist coalition to power.",
+    "modelTags": [
+      "election",
+      "fernandez",
+      "transition"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-alberto-2019-alberto-fernández-takes-office",
+    "countryId": "arg",
+    "termId": "ar-alberto-2019",
+    "date": "2019-12-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Alberto Fernández takes office",
+    "displayDescription": "Alberto Fernández begins a presidency focused on debt negotiations and social policy.",
+    "modelTags": [
+      "alberto-fernandez",
+      "inauguration",
+      "government"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-alberto-2019-covid-19-lockdown",
+    "countryId": "arg",
+    "termId": "ar-alberto-2019",
+    "date": "2020-03-19",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "COVID-19 lockdown",
+    "displayDescription": "Argentina imposes a national lockdown during the first wave of the pandemic.",
+    "modelTags": [
+      "covid-19",
+      "lockdown",
+      "public-health"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-alberto-2019-world-cup-victory",
+    "countryId": "arg",
+    "termId": "ar-alberto-2019",
+    "date": "2022-12-18",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "World Cup victory",
+    "displayDescription": "Argentina wins the FIFA World Cup in Qatar, producing a national celebration.",
+    "modelTags": [
+      "world-cup",
+      "sport",
+      "national-mood"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-alberto-2019-milei-elected",
+    "countryId": "arg",
+    "termId": "ar-alberto-2019",
+    "date": "2023-12-10",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Milei elected",
+    "displayDescription": "Javier Milei wins the 2023 election and promises a radical economic reset.",
+    "modelTags": [
+      "election",
+      "milei",
+      "democracy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-milei-2023-milei-takes-office",
+    "countryId": "arg",
+    "termId": "ar-milei-2023",
+    "date": "2023-12-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Milei takes office",
+    "displayDescription": "Javier Milei begins a presidency centered on fiscal shock and deregulation.",
+    "modelTags": [
+      "milei",
+      "inauguration",
+      "reform"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-milei-2023-pacto-de-mayo",
+    "countryId": "arg",
+    "termId": "ar-milei-2023",
+    "date": "2024-07-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Pacto de Mayo",
+    "displayDescription": "The government signs a ten-point political agreement with provincial leaders.",
+    "modelTags": [
+      "pacto-de-mayo",
+      "federalism",
+      "reform"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ar-milei-2023-first-year-of-adjustment",
+    "countryId": "arg",
+    "termId": "ar-milei-2023",
+    "date": "2024-12-10",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "First year of adjustment",
+    "displayDescription": "The government marks a year of fiscal adjustment and inflation reduction amid social pressure.",
+    "modelTags": [
+      "fiscal-adjustment",
+      "inflation",
+      "economy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "argentina-electoral",
+      "britannica-argentina-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  }
+]

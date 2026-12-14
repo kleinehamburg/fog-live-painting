@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "za-smuts-1945-victory-in-europe",
+    "countryId": "zaf",
+    "termId": "za-smuts-1945",
+    "date": "1945-05-08",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Victory in Europe",
+    "displayDescription": "South Africa marks the Allied victory after wartime service and industrial mobilization.",
+    "modelTags": [
+      "wwii",
+      "allied-victory",
+      "military"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "za-smuts-1945-united-nations-founding",
+    "countryId": "zaf",
+    "termId": "za-smuts-1945",
+    "date": "1945-10-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "United Nations founding",
+    "displayDescription": "South Africa participates in the founding of the United Nations.",
+    "modelTags": [
+      "united-nations",
+      "multilateralism",
+      "postwar"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "za-smuts-1945-african-mineworkers-strike",
+    "countryId": "zaf",
+    "termId": "za-smuts-1945",
+    "date": "1946-08-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "African mineworkers strike",
+    "displayDescription": "A major African mineworkers strike is met with repression.",
+    "modelTags": [
+      "strike",
+      "labour",
+      "repression"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-smuts-1945-national-party-election-victory",
+    "countryId": "zaf",
+    "termId": "za-smuts-1945",
+    "date": "1948-05-26",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "National Party election victory",
+    "displayDescription": "The National Party wins the 1948 election and begins constructing apartheid.",
+    "modelTags": [
+      "election",
+      "national-party",
+      "apartheid"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-malan-1948-malan-takes-office",
+    "countryId": "zaf",
+    "termId": "za-malan-1948",
+    "date": "1948-06-04",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Malan takes office",
+    "displayDescription": "D. F. Malan begins the National Party government.",
+    "modelTags": [
+      "malan",
+      "apartheid",
+      "government"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-malan-1948-mixed-marriages-act",
+    "countryId": "zaf",
+    "termId": "za-malan-1948",
+    "date": "1949-07-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Mixed Marriages Act",
+    "displayDescription": "A law prohibits marriage across racial categories.",
+    "modelTags": [
+      "apartheid",
+      "mixed-marriages",
+      "law"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-malan-1948-population-registration-act",
+    "countryId": "zaf",
+    "termId": "za-malan-1948",
+    "date": "1950-06-17",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Population Registration Act",
+    "displayDescription": "The state begins classifying citizens by racial category.",
+    "modelTags": [
+      "apartheid",
+      "population-registration",
+      "classification"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-malan-1948-malan-retires",
+    "countryId": "zaf",
+    "termId": "za-malan-1948",
+    "date": "1954-11-30",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Malan retires",
+    "displayDescription": "D. F. Malan retires and J. G. Strijdom becomes prime minister.",
+    "modelTags": [
+      "retirement",
+      "succession",
+      "government"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "za-strijdom-1954-strijdom-takes-office",
+    "countryId": "zaf",
+    "termId": "za-strijdom-1954",
+    "date": "1954-11-30",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Strijdom takes office",
+    "displayDescription": "J. G. Strijdom becomes prime minister and hardens apartheid policy.",
+    "modelTags": [
+      "strijdom",
+      "apartheid",
+      "government"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-strijdom-1954-coloured-vote-crisis",
+    "countryId": "zaf",
+    "termId": "za-strijdom-1954",
+    "date": "1955-05-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Coloured vote crisis",
+    "displayDescription": "The government moves to remove Coloured voters from the common electoral roll.",
+    "modelTags": [
+      "coloured-vote",
+      "constitution",
+      "apartheid"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-strijdom-1954-strijdom-dies",
+    "countryId": "zaf",
+    "termId": "za-strijdom-1954",
+    "date": "1958-08-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Strijdom dies",
+    "displayDescription": "J. G. Strijdom dies in office and a leadership transition begins.",
+    "modelTags": [
+      "death",
+      "succession",
+      "government"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-verwoerd-1958-verwoerd-takes-office",
+    "countryId": "zaf",
+    "termId": "za-verwoerd-1958",
+    "date": "1958-09-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Verwoerd takes office",
+    "displayDescription": "Hendrik Verwoerd becomes prime minister and expands apartheid social engineering.",
+    "modelTags": [
+      "verwoerd",
+      "apartheid",
+      "government"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-verwoerd-1958-sharpeville-massacre",
+    "countryId": "zaf",
+    "termId": "za-verwoerd-1958",
+    "date": "1960-03-21",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Sharpeville massacre",
+    "displayDescription": "Police kill protesters at Sharpeville, producing an international crisis.",
+    "modelTags": [
+      "sharpeville",
+      "massacre",
+      "apartheid"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-verwoerd-1958-republic-of-south-africa",
+    "countryId": "zaf",
+    "termId": "za-verwoerd-1958",
+    "date": "1961-05-31",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Republic of South Africa",
+    "displayDescription": "South Africa becomes a republic and leaves the Commonwealth.",
+    "modelTags": [
+      "republic",
+      "commonwealth",
+      "constitution"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "za-verwoerd-1958-verwoerd-assassinated",
+    "countryId": "zaf",
+    "termId": "za-verwoerd-1958",
+    "date": "1966-09-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Verwoerd assassinated",
+    "displayDescription": "Hendrik Verwoerd is assassinated in Parliament.",
+    "modelTags": [
+      "assassination",
+      "verwoerd",
+      "crisis"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-vorster-1966-vorster-takes-office",
+    "countryId": "zaf",
+    "termId": "za-vorster-1966",
+    "date": "1966-09-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Vorster takes office",
+    "displayDescription": "B. J. Vorster becomes prime minister after Verwoerd assassination.",
+    "modelTags": [
+      "vorster",
+      "apartheid",
+      "government"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-vorster-1966-soweto-uprising",
+    "countryId": "zaf",
+    "termId": "za-vorster-1966",
+    "date": "1976-06-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Soweto uprising",
+    "displayDescription": "Schoolchildren protest against Afrikaans-medium education and are met with lethal force.",
+    "modelTags": [
+      "soweto",
+      "uprising",
+      "apartheid"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-vorster-1966-muldergate-scandal",
+    "countryId": "zaf",
+    "termId": "za-vorster-1966",
+    "date": "1978-09-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Muldergate scandal",
+    "displayDescription": "A political funding scandal weakens the government and forces a transition.",
+    "modelTags": [
+      "scandal",
+      "corruption",
+      "government"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-vorster-1966-vorster-resigns",
+    "countryId": "zaf",
+    "termId": "za-vorster-1966",
+    "date": "1978-10-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Vorster resigns",
+    "displayDescription": "B. J. Vorster resigns and P. W. Botha becomes prime minister.",
+    "modelTags": [
+      "resignation",
+      "transition",
+      "government"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-botha-1978-botha-takes-office",
+    "countryId": "zaf",
+    "termId": "za-botha-1978",
+    "date": "1978-10-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Botha takes office",
+    "displayDescription": "P. W. Botha begins a reformist but authoritarian premiership.",
+    "modelTags": [
+      "botha",
+      "apartheid",
+      "reform"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "za-botha-1978-executive-presidency",
+    "countryId": "zaf",
+    "termId": "za-botha-1978",
+    "date": "1984-09-14",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Executive presidency",
+    "displayDescription": "A new constitution creates an executive state presidency.",
+    "modelTags": [
+      "executive-presidency",
+      "constitution",
+      "apartheid"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "za-botha-1978-state-of-emergency",
+    "countryId": "zaf",
+    "termId": "za-botha-1978",
+    "date": "1985-07-21",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "State of emergency",
+    "displayDescription": "The government imposes a national state of emergency.",
+    "modelTags": [
+      "state-of-emergency",
+      "repression",
+      "apartheid"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-botha-1978-botha-resigns",
+    "countryId": "zaf",
+    "termId": "za-botha-1978",
+    "date": "1989-08-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Botha resigns",
+    "displayDescription": "P. W. Botha resigns as state president and F. W. de Klerk takes over.",
+    "modelTags": [
+      "resignation",
+      "transition",
+      "apartheid"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-de-klerk-1989-de-klerk-takes-office",
+    "countryId": "zaf",
+    "termId": "za-de-klerk-1989",
+    "date": "1989-08-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "De Klerk takes office",
+    "displayDescription": "F. W. de Klerk becomes acting state president after Botha resigns.",
+    "modelTags": [
+      "de-klerk",
+      "transition",
+      "apartheid"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "za-de-klerk-1989-anc-unbanned",
+    "countryId": "zaf",
+    "termId": "za-de-klerk-1989",
+    "date": "1990-02-02",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "ANC unbanned",
+    "displayDescription": "The government lifts the ban on the ANC and other liberation movements.",
+    "modelTags": [
+      "anc",
+      "democracy",
+      "reform"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "za-de-klerk-1989-mandela-released",
+    "countryId": "zaf",
+    "termId": "za-de-klerk-1989",
+    "date": "1990-02-11",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Mandela released",
+    "displayDescription": "Nelson Mandela is released after twenty-seven years in prison.",
+    "modelTags": [
+      "mandela",
+      "release",
+      "democracy"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "za-de-klerk-1989-apartheid-laws-repealed",
+    "countryId": "zaf",
+    "termId": "za-de-klerk-1989",
+    "date": "1991-06-17",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Apartheid laws repealed",
+    "displayDescription": "The Population Registration Act and other apartheid laws are repealed.",
+    "modelTags": [
+      "apartheid",
+      "repeal",
+      "rights"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "za-de-klerk-1989-first-democratic-election",
+    "countryId": "zaf",
+    "termId": "za-de-klerk-1989",
+    "date": "1994-04-27",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "First democratic election",
+    "displayDescription": "South Africa holds its first universal democratic election.",
+    "modelTags": [
+      "election",
+      "democracy",
+      "mandela"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "za-mandela-1994-mandela-takes-office",
+    "countryId": "zaf",
+    "termId": "za-mandela-1994",
+    "date": "1994-05-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Mandela takes office",
+    "displayDescription": "Nelson Mandela becomes South Africa's first democratically elected president.",
+    "modelTags": [
+      "mandela",
+      "inauguration",
+      "democracy"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "za-mandela-1994-reconciliation-framework",
+    "countryId": "zaf",
+    "termId": "za-mandela-1994",
+    "date": "1995-07-19",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Reconciliation framework",
+    "displayDescription": "The government establishes the legal framework for the Truth and Reconciliation Commission.",
+    "modelTags": [
+      "reconciliation",
+      "truth-commission",
+      "rights"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "za-mandela-1994-constitution-signed",
+    "countryId": "zaf",
+    "termId": "za-mandela-1994",
+    "date": "1996-12-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Constitution signed",
+    "displayDescription": "President Mandela signs the final Constitution of democratic South Africa.",
+    "modelTags": [
+      "constitution",
+      "democracy",
+      "rights"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "za-mandela-1994-mbeki-takes-office",
+    "countryId": "zaf",
+    "termId": "za-mandela-1994",
+    "date": "1999-06-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Mbeki takes office",
+    "displayDescription": "Thabo Mbeki succeeds Nelson Mandela after the 1999 election.",
+    "modelTags": [
+      "transition",
+      "mbeki",
+      "democracy"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "za-mbeki-1999-mbeki-takes-office",
+    "countryId": "zaf",
+    "termId": "za-mbeki-1999",
+    "date": "1999-06-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Mbeki takes office",
+    "displayDescription": "Thabo Mbeki begins a presidency focused on economic growth and African diplomacy.",
+    "modelTags": [
+      "mbeki",
+      "inauguration",
+      "government"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "za-mbeki-1999-hiv-aids-controversy",
+    "countryId": "zaf",
+    "termId": "za-mbeki-1999",
+    "date": "2001-04-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "HIV/AIDS controversy",
+    "displayDescription": "The government faces criticism over its response to the HIV/AIDS epidemic.",
+    "modelTags": [
+      "hiv",
+      "public-health",
+      "controversy"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-mbeki-1999-mbeki-resigns",
+    "countryId": "zaf",
+    "termId": "za-mbeki-1999",
+    "date": "2008-09-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Mbeki resigns",
+    "displayDescription": "Thabo Mbeki resigns after a leadership struggle and Kgalema Motlanthe takes over.",
+    "modelTags": [
+      "resignation",
+      "transition",
+      "politics"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-motlanthe-2008-motlanthe-takes-office",
+    "countryId": "zaf",
+    "termId": "za-motlanthe-2008",
+    "date": "2008-09-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Motlanthe takes office",
+    "displayDescription": "Kgalema Motlanthe becomes interim president after Mbeki resignation.",
+    "modelTags": [
+      "motlanthe",
+      "interim-president",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "za-motlanthe-2008-zuma-inaugurated",
+    "countryId": "zaf",
+    "termId": "za-motlanthe-2008",
+    "date": "2009-05-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Zuma inaugurated",
+    "displayDescription": "Jacob Zuma takes office after the 2009 election.",
+    "modelTags": [
+      "zuma",
+      "election",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "za-zuma-2009-zuma-takes-office",
+    "countryId": "zaf",
+    "termId": "za-zuma-2009",
+    "date": "2009-05-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Zuma takes office",
+    "displayDescription": "Jacob Zuma begins a presidency marked by political and economic tension.",
+    "modelTags": [
+      "zuma",
+      "inauguration",
+      "government"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "za-zuma-2009-world-cup-in-south-africa",
+    "countryId": "zaf",
+    "termId": "za-zuma-2009",
+    "date": "2010-06-11",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "World Cup in South Africa",
+    "displayDescription": "South Africa hosts the first FIFA World Cup held on the African continent.",
+    "modelTags": [
+      "world-cup",
+      "sport",
+      "international"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "za-zuma-2009-marikana-massacre",
+    "countryId": "zaf",
+    "termId": "za-zuma-2009",
+    "date": "2012-08-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Marikana massacre",
+    "displayDescription": "Police kill striking miners at Marikana, triggering a national crisis.",
+    "modelTags": [
+      "marikana",
+      "mining",
+      "police-violence"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-zuma-2009-fees-must-fall",
+    "countryId": "zaf",
+    "termId": "za-zuma-2009",
+    "date": "2015-10-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Fees Must Fall",
+    "displayDescription": "Student protests challenge university fees and economic exclusion.",
+    "modelTags": [
+      "fees-must-fall",
+      "students",
+      "protest"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-zuma-2009-zuma-resigns",
+    "countryId": "zaf",
+    "termId": "za-zuma-2009",
+    "date": "2018-02-14",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Zuma resigns",
+    "displayDescription": "Jacob Zuma resigns under pressure from the ANC and public opinion.",
+    "modelTags": [
+      "resignation",
+      "zuma",
+      "crisis"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-ramaphosa-2018-ramaphosa-takes-office",
+    "countryId": "zaf",
+    "termId": "za-ramaphosa-2018",
+    "date": "2018-02-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Ramaphosa takes office",
+    "displayDescription": "Cyril Ramaphosa becomes president after Zuma resignation.",
+    "modelTags": [
+      "ramaphosa",
+      "inauguration",
+      "transition"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "za-ramaphosa-2018-2019-election",
+    "countryId": "zaf",
+    "termId": "za-ramaphosa-2018",
+    "date": "2019-05-08",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "2019 election",
+    "displayDescription": "The ANC wins the 2019 election and Ramaphosa forms a new government.",
+    "modelTags": [
+      "election",
+      "anc",
+      "democracy"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "za-ramaphosa-2018-covid-19-pandemic",
+    "countryId": "zaf",
+    "termId": "za-ramaphosa-2018",
+    "date": "2020-03-05",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "COVID-19 pandemic",
+    "displayDescription": "South Africa confirms its first COVID-19 case and begins emergency measures.",
+    "modelTags": [
+      "covid-19",
+      "pandemic",
+      "public-health"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-ramaphosa-2018-july-unrest",
+    "countryId": "zaf",
+    "termId": "za-ramaphosa-2018",
+    "date": "2021-07-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "July unrest",
+    "displayDescription": "Violent unrest and looting spread through KwaZulu-Natal and Gauteng.",
+    "modelTags": [
+      "unrest",
+      "violence",
+      "economy"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "za-ramaphosa-2018-coalition-government",
+    "countryId": "zaf",
+    "termId": "za-ramaphosa-2018",
+    "date": "2024-06-14",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Coalition government",
+    "displayDescription": "The ANC forms a government of national unity after losing its majority.",
+    "modelTags": [
+      "election",
+      "coalition",
+      "democracy"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "za-ramaphosa-2018-g20-johannesburg",
+    "countryId": "zaf",
+    "termId": "za-ramaphosa-2018",
+    "date": "2025-11-22",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "G20 Johannesburg",
+    "displayDescription": "South Africa hosts the G20 summit in Johannesburg.",
+    "modelTags": [
+      "g20",
+      "johannesburg",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,922 @@
+[
+  {
+    "id": "it-parri-1945",
+    "countryId": "ita",
+    "name": "Ferruccio Parri",
+    "office": "Prime Minister",
+    "startDate": "1945-06-21",
+    "endDate": "1945-12-10",
+    "birthDate": "1890-01-19",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "First postwar coalition government; democratic reconstruction and the transition from liberation to constitutional debate define the term.",
+    "counterReading": "The brief ministry combines national reconstruction with unresolved questions about institutional legitimacy.",
+    "zodiacReading": "Ox birth sign meets Rooster term sign: a harmony reading. Boundary case: ox under Lunar New Year; tiger under Gregorian-year convention."
+  },
+  {
+    "id": "it-degasperi-1945",
+    "countryId": "ita",
+    "name": "Alcide De Gasperi",
+    "office": "Prime Minister",
+    "startDate": "1945-12-10",
+    "endDate": "1953-08-17",
+    "birthDate": "1881-04-03",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The 1946 republic referendum, the peace treaty, the Constitution, NATO membership, and postwar reconstruction define the long term.",
+    "counterReading": "Constitutional founding and Cold War alignment coexist with economic hardship and deep political division.",
+    "zodiacReading": "Snake birth sign meets Rooster term sign: a harmony reading."
+  },
+  {
+    "id": "it-pella-1953",
+    "countryId": "ita",
+    "name": "Giuseppe Pella",
+    "office": "Prime Minister",
+    "startDate": "1953-08-17",
+    "endDate": "1954-01-19",
+    "birthDate": "1902-04-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A budget-focused government manages the Trieste question and the fragile balance of the governing coalition.",
+    "counterReading": "The short term is dominated by fiscal and territorial disputes rather than a single national mood.",
+    "zodiacReading": "Tiger birth sign meets Snake term sign: a clash reading."
+  },
+  {
+    "id": "it-fanfani-1954a",
+    "countryId": "ita",
+    "name": "Amintore Fanfani",
+    "office": "Prime Minister",
+    "startDate": "1954-01-19",
+    "endDate": "1954-02-10",
+    "birthDate": "1908-02-06",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A very short centrist ministry tests parliamentary confidence during a period of coalition fragility.",
+    "counterReading": "The term is too brief for a stable retrospective reading, though it signals the shifting balance within Christian Democracy.",
+    "zodiacReading": "Monkey birth sign meets Horse term sign: a neutral reading."
+  },
+  {
+    "id": "it-scelba-1954",
+    "countryId": "ita",
+    "name": "Mario Scelba",
+    "office": "Prime Minister",
+    "startDate": "1954-02-10",
+    "endDate": "1955-07-06",
+    "birthDate": "1901-09-05",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The return of Trieste to Italian administration and public-order politics define the term.",
+    "counterReading": "Territorial recovery and social tension coexist, complicating a single zodiac interpretation.",
+    "zodiacReading": "Ox birth sign meets Horse term sign: a clash reading."
+  },
+  {
+    "id": "it-segni-1955",
+    "countryId": "ita",
+    "name": "Antonio Segni",
+    "office": "Prime Minister",
+    "startDate": "1955-07-06",
+    "endDate": "1957-05-20",
+    "birthDate": "1891-02-02",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Italy joins the United Nations, the economy expands, and the Suez crisis tests the country's international posture.",
+    "counterReading": "Institutional recognition and international uncertainty coexist during a period of rapid economic change.",
+    "zodiacReading": "Tiger birth sign meets Goat term sign: a neutral reading. Boundary case: tiger under Lunar New Year; rabbit under Gregorian-year convention."
+  },
+  {
+    "id": "it-zoli-1957",
+    "countryId": "ita",
+    "name": "Adone Zoli",
+    "office": "Prime Minister",
+    "startDate": "1957-05-20",
+    "endDate": "1958-07-02",
+    "birthDate": "1887-12-16",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Treaty of Rome is signed and the 1958 election reshapes the political landscape.",
+    "counterReading": "European integration and domestic coalition bargaining advance together.",
+    "zodiacReading": "Pig birth sign meets Rooster term sign: a neutral reading."
+  },
+  {
+    "id": "it-fanfani-1958",
+    "countryId": "ita",
+    "name": "Amintore Fanfani",
+    "office": "Prime Minister",
+    "startDate": "1958-07-02",
+    "endDate": "1959-02-16",
+    "birthDate": "1908-02-06",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The economic boom and the opening toward the centre-left define a short but consequential ministry.",
+    "counterReading": "Growth and political experimentation coexist, making the term more active than its duration suggests.",
+    "zodiacReading": "Monkey birth sign meets Dog term sign: a neutral reading."
+  },
+  {
+    "id": "it-segni-1959",
+    "countryId": "ita",
+    "name": "Antonio Segni",
+    "office": "Prime Minister",
+    "startDate": "1959-02-16",
+    "endDate": "1960-03-26",
+    "birthDate": "1891-02-02",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Economic expansion and coalition management define the second Segni government.",
+    "counterReading": "The term combines prosperity with unresolved tensions inside the governing alliance.",
+    "zodiacReading": "Tiger birth sign meets Pig term sign: a harmony reading. Boundary case: tiger under Lunar New Year; rabbit under Gregorian-year convention."
+  },
+  {
+    "id": "it-tambroni-1960",
+    "countryId": "ita",
+    "name": "Fernando Tambroni",
+    "office": "Prime Minister",
+    "startDate": "1960-03-26",
+    "endDate": "1960-07-27",
+    "birthDate": "1905-11-25",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A right-leaning cabinet faces nationwide protests and a major legitimacy crisis.",
+    "counterReading": "Public disorder and parliamentary isolation dominate the term.",
+    "zodiacReading": "Snake birth sign meets Rat term sign: a neutral reading."
+  },
+  {
+    "id": "it-fanfani-1960",
+    "countryId": "ita",
+    "name": "Amintore Fanfani",
+    "office": "Prime Minister",
+    "startDate": "1960-07-27",
+    "endDate": "1963-06-22",
+    "birthDate": "1908-02-06",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Rome Olympics, electricity nationalization, and the centre-left opening define the term.",
+    "counterReading": "Modernization and political controversy advance together during the economic boom.",
+    "zodiacReading": "Monkey birth sign meets Rat term sign: a harmony reading."
+  },
+  {
+    "id": "it-leone-1963",
+    "countryId": "ita",
+    "name": "Giovanni Leone",
+    "office": "Prime Minister",
+    "startDate": "1963-06-22",
+    "endDate": "1963-12-05",
+    "birthDate": "1908-11-03",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A short centre-left ministry is overshadowed by the Vajont disaster and coalition uncertainty.",
+    "counterReading": "Disaster response and political fragility make the term difficult to reduce to a single reading.",
+    "zodiacReading": "Monkey birth sign meets Rabbit term sign: a neutral reading."
+  },
+  {
+    "id": "it-moro-1963",
+    "countryId": "ita",
+    "name": "Aldo Moro",
+    "office": "Prime Minister",
+    "startDate": "1963-12-05",
+    "endDate": "1968-06-25",
+    "birthDate": "1916-09-23",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Centre-left reform, the Florence flood, and the rise of student protest define the term.",
+    "counterReading": "Institutional reform and social mobilization coexist in a period of rapid transformation.",
+    "zodiacReading": "Dragon birth sign meets Rabbit term sign: a clash reading."
+  },
+  {
+    "id": "it-leone-1968",
+    "countryId": "ita",
+    "name": "Giovanni Leone",
+    "office": "Prime Minister",
+    "startDate": "1968-06-25",
+    "endDate": "1968-12-13",
+    "birthDate": "1908-11-03",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A brief government manages the 1968 protest cycle and the transition toward a new coalition balance.",
+    "counterReading": "The term is too short for a stable retrospective reading, though it marks a moment of political recalibration.",
+    "zodiacReading": "Monkey birth sign meets Monkey term sign: a mixed reading."
+  },
+  {
+    "id": "it-rumor-1968",
+    "countryId": "ita",
+    "name": "Mariano Rumor",
+    "office": "Prime Minister",
+    "startDate": "1968-12-13",
+    "endDate": "1970-08-06",
+    "birthDate": "1915-06-16",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Piazza Fontana bombing, regionalization, and labour unrest define the term.",
+    "counterReading": "Institutional decentralization and political violence coexist.",
+    "zodiacReading": "Rabbit birth sign meets Monkey term sign: a neutral reading."
+  },
+  {
+    "id": "it-colombo-1970",
+    "countryId": "ita",
+    "name": "Emilio Colombo",
+    "office": "Prime Minister",
+    "startDate": "1970-08-06",
+    "endDate": "1972-02-18",
+    "birthDate": "1920-04-11",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The divorce law, the election of Giovanni Leone as president, and economic strain define the term.",
+    "counterReading": "Social liberalization and economic uncertainty advance together.",
+    "zodiacReading": "Monkey birth sign meets Dog term sign: a neutral reading."
+  },
+  {
+    "id": "it-andreotti-1972",
+    "countryId": "ita",
+    "name": "Giulio Andreotti",
+    "office": "Prime Minister",
+    "startDate": "1972-02-18",
+    "endDate": "1973-07-08",
+    "birthDate": "1919-01-14",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A centre-right government manages the 1972 election and the early phase of the international oil crisis.",
+    "counterReading": "Political continuity and economic shock coexist.",
+    "zodiacReading": "Horse birth sign meets Rat term sign: a clash reading. Boundary case: horse under Lunar New Year; goat under Gregorian-year convention."
+  },
+  {
+    "id": "it-rumor-1973",
+    "countryId": "ita",
+    "name": "Mariano Rumor",
+    "office": "Prime Minister",
+    "startDate": "1973-07-08",
+    "endDate": "1974-11-23",
+    "birthDate": "1915-06-16",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The oil shock, the divorce referendum, and the Piazza della Loggia bombing define the term.",
+    "counterReading": "Economic adjustment and social conflict press against the coalition from several directions.",
+    "zodiacReading": "Rabbit birth sign meets Ox term sign: a neutral reading."
+  },
+  {
+    "id": "it-moro-1974",
+    "countryId": "ita",
+    "name": "Aldo Moro",
+    "office": "Prime Minister",
+    "startDate": "1974-11-23",
+    "endDate": "1976-07-30",
+    "birthDate": "1916-09-23",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Regional elections, the abortion debate, and the 1976 election define the second Moro government.",
+    "counterReading": "Social change and political instability coexist.",
+    "zodiacReading": "Dragon birth sign meets Tiger term sign: a neutral reading."
+  },
+  {
+    "id": "it-andreotti-1976",
+    "countryId": "ita",
+    "name": "Giulio Andreotti",
+    "office": "Prime Minister",
+    "startDate": "1976-07-30",
+    "endDate": "1979-08-05",
+    "birthDate": "1919-01-14",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The historic compromise, the Moro kidnapping, the abortion law, and the 1979 election define the term.",
+    "counterReading": "National emergency and legislative reform coexist in one of the republic's most difficult political passages.",
+    "zodiacReading": "Horse birth sign meets Dragon term sign: a neutral reading. Boundary case: horse under Lunar New Year; goat under Gregorian-year convention."
+  },
+  {
+    "id": "it-cossiga-1979",
+    "countryId": "ita",
+    "name": "Francesco Cossiga",
+    "office": "Prime Minister",
+    "startDate": "1979-08-05",
+    "endDate": "1980-10-18",
+    "birthDate": "1928-07-26",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Bologna bombing, labour conflict, and coalition management define the term.",
+    "counterReading": "Security emergencies and industrial policy coexist.",
+    "zodiacReading": "Dragon birth sign meets Goat term sign: a neutral reading."
+  },
+  {
+    "id": "it-forlani-1980",
+    "countryId": "ita",
+    "name": "Arnaldo Forlani",
+    "office": "Prime Minister",
+    "startDate": "1980-10-18",
+    "endDate": "1981-06-28",
+    "birthDate": "1925-12-08",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Irpinia earthquake and the P2 lodge scandal define a government under pressure.",
+    "counterReading": "Disaster recovery and institutional crisis dominate the term.",
+    "zodiacReading": "Ox birth sign meets Monkey term sign: a neutral reading."
+  },
+  {
+    "id": "it-spadolini-1981",
+    "countryId": "ita",
+    "name": "Giovanni Spadolini",
+    "office": "Prime Minister",
+    "startDate": "1981-06-28",
+    "endDate": "1982-12-01",
+    "birthDate": "1925-06-21",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The first non-Christian Democratic prime minister leads Italy through the World Cup, Lebanon peacekeeping, and coalition tension.",
+    "counterReading": "National celebration and international military responsibility coexist.",
+    "zodiacReading": "Ox birth sign meets Rooster term sign: a harmony reading."
+  },
+  {
+    "id": "it-fanfani-1982",
+    "countryId": "ita",
+    "name": "Amintore Fanfani",
+    "office": "Prime Minister",
+    "startDate": "1982-12-01",
+    "endDate": "1983-08-04",
+    "birthDate": "1908-02-06",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A short ministry prepares the 1983 election amid economic adjustment.",
+    "counterReading": "The term is dominated by transition and fiscal discipline.",
+    "zodiacReading": "Monkey birth sign meets Dog term sign: a neutral reading."
+  },
+  {
+    "id": "it-craxi-1983",
+    "countryId": "ita",
+    "name": "Bettino Craxi",
+    "office": "Prime Minister",
+    "startDate": "1983-08-04",
+    "endDate": "1987-04-18",
+    "birthDate": "1934-02-24",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The revised Concordat, the Sigonella crisis, Chernobyl, and the 1987 election define the term.",
+    "counterReading": "Political assertiveness and international emergencies coexist.",
+    "zodiacReading": "Dog birth sign meets Pig term sign: a neutral reading."
+  },
+  {
+    "id": "it-fanfani-1987",
+    "countryId": "ita",
+    "name": "Amintore Fanfani",
+    "office": "Prime Minister",
+    "startDate": "1987-04-18",
+    "endDate": "1987-07-29",
+    "birthDate": "1908-02-06",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A caretaker government manages the 1987 election and the formation of a new coalition.",
+    "counterReading": "The term is too brief for a stable retrospective reading.",
+    "zodiacReading": "Monkey birth sign meets Rabbit term sign: a neutral reading."
+  },
+  {
+    "id": "it-goria-1987",
+    "countryId": "ita",
+    "name": "Giovanni Goria",
+    "office": "Prime Minister",
+    "startDate": "1987-07-29",
+    "endDate": "1988-04-13",
+    "birthDate": "1943-07-30",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Budget discipline and coalition management define a short government after the 1987 election.",
+    "counterReading": "Fiscal pressure and political fragility coexist.",
+    "zodiacReading": "Goat birth sign meets Rabbit term sign: a harmony reading."
+  },
+  {
+    "id": "it-demita-1988",
+    "countryId": "ita",
+    "name": "Ciriaco De Mita",
+    "office": "Prime Minister",
+    "startDate": "1988-04-13",
+    "endDate": "1989-07-23",
+    "birthDate": "1928-02-02",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The 1989 European election and internal Christian Democratic reform define the term.",
+    "counterReading": "European integration and party politics advance together.",
+    "zodiacReading": "Dragon birth sign meets Dragon term sign: a mixed reading."
+  },
+  {
+    "id": "it-andreotti-1989",
+    "countryId": "ita",
+    "name": "Giulio Andreotti",
+    "office": "Prime Minister",
+    "startDate": "1989-07-23",
+    "endDate": "1992-06-28",
+    "birthDate": "1919-01-14",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The end of the Cold War, the Gulf crisis, Maastricht, and the first major Mafia bombings define the term.",
+    "counterReading": "International transformation and domestic criminal violence coexist.",
+    "zodiacReading": "Horse birth sign meets Snake term sign: a neutral reading. Boundary case: horse under Lunar New Year; goat under Gregorian-year convention."
+  },
+  {
+    "id": "it-amato-1992",
+    "countryId": "ita",
+    "name": "Giuliano Amato",
+    "office": "Prime Minister",
+    "startDate": "1992-06-28",
+    "endDate": "1993-04-29",
+    "birthDate": "1938-05-13",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The lira crisis, Tangentopoli, and the 1993 referendum define a government managing systemic transition.",
+    "counterReading": "Economic emergency and political corruption investigations converge.",
+    "zodiacReading": "Tiger birth sign meets Monkey term sign: a clash reading."
+  },
+  {
+    "id": "it-ciampi-1993",
+    "countryId": "ita",
+    "name": "Carlo Azeglio Ciampi",
+    "office": "Prime Minister",
+    "startDate": "1993-04-29",
+    "endDate": "1994-05-11",
+    "birthDate": "1920-12-09",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Electoral reform, austerity, and the 1994 election define the technocratic transition.",
+    "counterReading": "Institutional reform and fiscal restraint dominate the term.",
+    "zodiacReading": "Monkey birth sign meets Rooster term sign: a neutral reading."
+  },
+  {
+    "id": "it-berlusconi-1994",
+    "countryId": "ita",
+    "name": "Silvio Berlusconi",
+    "office": "Prime Minister",
+    "startDate": "1994-05-11",
+    "endDate": "1995-01-17",
+    "birthDate": "1936-09-29",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The first Berlusconi government combines a new centre-right coalition, the Naples G7, and rapid coalition collapse.",
+    "counterReading": "Political renewal and instability coexist.",
+    "zodiacReading": "Rat birth sign meets Dog term sign: a neutral reading."
+  },
+  {
+    "id": "it-dini-1995",
+    "countryId": "ita",
+    "name": "Lamberto Dini",
+    "office": "Prime Minister",
+    "startDate": "1995-01-17",
+    "endDate": "1996-05-18",
+    "birthDate": "1931-03-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A technocratic government implements pension reform and prepares the 1996 election.",
+    "counterReading": "Reform and public distrust of party politics coexist.",
+    "zodiacReading": "Goat birth sign meets Pig term sign: a harmony reading."
+  },
+  {
+    "id": "it-prodi-1996",
+    "countryId": "ita",
+    "name": "Romano Prodi",
+    "office": "Prime Minister",
+    "startDate": "1996-05-18",
+    "endDate": "1998-10-21",
+    "birthDate": "1939-08-09",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Euro convergence, the Amsterdam Treaty, and the 1998 budget define the first Prodi government.",
+    "counterReading": "European integration and coalition strain advance together.",
+    "zodiacReading": "Rabbit birth sign meets Rat term sign: a neutral reading."
+  },
+  {
+    "id": "it-dalema-1998",
+    "countryId": "ita",
+    "name": "Massimo D'Alema",
+    "office": "Prime Minister",
+    "startDate": "1998-10-21",
+    "endDate": "2000-04-26",
+    "birthDate": "1949-04-20",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The adoption of the euro and the Kosovo operation define the term.",
+    "counterReading": "Monetary integration and military intervention coexist.",
+    "zodiacReading": "Ox birth sign meets Tiger term sign: a neutral reading."
+  },
+  {
+    "id": "it-amato-2000",
+    "countryId": "ita",
+    "name": "Giuliano Amato",
+    "office": "Prime Minister",
+    "startDate": "2000-04-26",
+    "endDate": "2001-06-11",
+    "birthDate": "1938-05-13",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A caretaker coalition manages the end of the legislature and the 2001 election.",
+    "counterReading": "The term is dominated by transition and fiscal completion.",
+    "zodiacReading": "Tiger birth sign meets Dragon term sign: a neutral reading."
+  },
+  {
+    "id": "it-berlusconi-2001",
+    "countryId": "ita",
+    "name": "Silvio Berlusconi",
+    "office": "Prime Minister",
+    "startDate": "2001-06-11",
+    "endDate": "2006-05-17",
+    "birthDate": "1936-09-29",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Genoa G8, the Iraq war, labour reform, and the 2006 election define the long second Berlusconi government.",
+    "counterReading": "Alliance politics and domestic protest coexist.",
+    "zodiacReading": "Rat birth sign meets Snake term sign: a neutral reading."
+  },
+  {
+    "id": "it-prodi-2006",
+    "countryId": "ita",
+    "name": "Romano Prodi",
+    "office": "Prime Minister",
+    "startDate": "2006-05-17",
+    "endDate": "2008-05-08",
+    "birthDate": "1939-08-09",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The European Reform Treaty and the 2008 election define the second Prodi government.",
+    "counterReading": "European commitment and coalition fragility coexist.",
+    "zodiacReading": "Rabbit birth sign meets Dog term sign: a harmony reading."
+  },
+  {
+    "id": "it-berlusconi-2008",
+    "countryId": "ita",
+    "name": "Silvio Berlusconi",
+    "office": "Prime Minister",
+    "startDate": "2008-05-08",
+    "endDate": "2011-11-16",
+    "birthDate": "1936-09-29",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The L'Aquila earthquake and the sovereign-debt crisis define the third Berlusconi government.",
+    "counterReading": "Emergency reconstruction and financial-market pressure coexist.",
+    "zodiacReading": "Rat birth sign meets Rat term sign: a mixed reading."
+  },
+  {
+    "id": "it-monti-2011",
+    "countryId": "ita",
+    "name": "Mario Monti",
+    "office": "Prime Minister",
+    "startDate": "2011-11-16",
+    "endDate": "2013-04-28",
+    "birthDate": "1943-03-19",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A technocratic government introduces austerity and pension reform during the euro crisis.",
+    "counterReading": "Financial stabilization and social strain coexist.",
+    "zodiacReading": "Goat birth sign meets Rabbit term sign: a harmony reading."
+  },
+  {
+    "id": "it-letta-2013",
+    "countryId": "ita",
+    "name": "Enrico Letta",
+    "office": "Prime Minister",
+    "startDate": "2013-04-28",
+    "endDate": "2014-02-22",
+    "birthDate": "1966-08-20",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A grand coalition manages the Lampedusa migrant crisis and the first phase of recovery.",
+    "counterReading": "Humanitarian emergency and political fragility coexist.",
+    "zodiacReading": "Horse birth sign meets Snake term sign: a neutral reading."
+  },
+  {
+    "id": "it-renzi-2014",
+    "countryId": "ita",
+    "name": "Matteo Renzi",
+    "office": "Prime Minister",
+    "startDate": "2014-02-22",
+    "endDate": "2016-12-12",
+    "birthDate": "1975-01-11",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Jobs Act, Expo Milan, the 2016 earthquake, and the constitutional referendum define the term.",
+    "counterReading": "Reform ambition and public rejection coexist.",
+    "zodiacReading": "Tiger birth sign meets Horse term sign: a harmony reading. Boundary case: tiger under Lunar New Year; rabbit under Gregorian-year convention."
+  },
+  {
+    "id": "it-gentiloni-2016",
+    "countryId": "ita",
+    "name": "Paolo Gentiloni",
+    "office": "Prime Minister",
+    "startDate": "2016-12-12",
+    "endDate": "2018-06-01",
+    "birthDate": "1954-11-22",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Taormina G7, migration cooperation with Libya, and the 2018 election define the term.",
+    "counterReading": "International coordination and domestic political change coexist.",
+    "zodiacReading": "Horse birth sign meets Monkey term sign: a neutral reading."
+  },
+  {
+    "id": "it-conte-2018",
+    "countryId": "ita",
+    "name": "Giuseppe Conte",
+    "office": "Prime Minister",
+    "startDate": "2018-06-01",
+    "endDate": "2021-02-13",
+    "birthDate": "1964-08-08",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Two coalition governments, the COVID-19 lockdown, and the EU recovery fund define the term.",
+    "counterReading": "Public-health emergency and unprecedented fiscal cooperation coexist.",
+    "zodiacReading": "Dragon birth sign meets Dog term sign: a clash reading."
+  },
+  {
+    "id": "it-draghi-2021",
+    "countryId": "ita",
+    "name": "Mario Draghi",
+    "office": "Prime Minister",
+    "startDate": "2021-02-13",
+    "endDate": "2022-10-22",
+    "birthDate": "1947-09-03",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The vaccination campaign, the Rome G20, the Ukraine war, and the 2022 government crisis define the term.",
+    "counterReading": "National recovery and international conflict coexist.",
+    "zodiacReading": "Pig birth sign meets Ox term sign: a neutral reading."
+  },
+  {
+    "id": "it-meloni-2022",
+    "countryId": "ita",
+    "name": "Giorgia Meloni",
+    "office": "Prime Minister",
+    "startDate": "2022-10-22",
+    "endDate": null,
+    "birthDate": "1977-01-15",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "italy-camera-governments",
+      "britannica-italy-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The first woman prime minister leads a centre-right coalition through migration policy, the 2024 G7, and the current budget cycle.",
+    "counterReading": "The current term is in progress; its record is too recent for a stable retrospective reading.",
+    "zodiacReading": "Dragon birth sign meets Tiger term sign: a neutral reading. Boundary case: dragon under Lunar New Year; snake under Gregorian-year convention."
+  }
+]

@@ -1,0 +1,1718 @@
+[
+  {
+    "id": "uk-attlee-nhs",
+    "countryId": "gbr",
+    "termId": "uk-attlee-1945",
+    "date": "1948-07-05",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "National Health Service",
+    "displayDescription": "The NHS is established as a universal public health service.",
+    "modelTags": [
+      "nhs",
+      "welfare",
+      "public-service"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-attlee-austerity",
+    "countryId": "gbr",
+    "termId": "uk-attlee-1945",
+    "date": "1947-01-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Postwar austerity",
+    "displayDescription": "Rationing and reconstruction constrain household consumption.",
+    "modelTags": [
+      "austerity",
+      "rationing",
+      "reconstruction"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-attlee-india",
+    "countryId": "gbr",
+    "termId": "uk-attlee-1945",
+    "date": "1947-08-15",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Indian independence",
+    "displayDescription": "India becomes independent and the imperial order begins to unravel.",
+    "modelTags": [
+      "decolonization",
+      "india",
+      "empire"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-attlee-nato",
+    "countryId": "gbr",
+    "termId": "uk-attlee-1945",
+    "date": "1949-04-04",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "NATO founding",
+    "displayDescription": "The United Kingdom becomes a founding member of the Atlantic alliance.",
+    "modelTags": [
+      "nato",
+      "alliance",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-churchill-housing",
+    "countryId": "gbr",
+    "termId": "uk-churchill-1951",
+    "date": "1953-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Housing programme",
+    "displayDescription": "A large public housing drive supports postwar reconstruction.",
+    "modelTags": [
+      "housing",
+      "reconstruction",
+      "welfare"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-churchill-rearmament",
+    "countryId": "gbr",
+    "termId": "uk-churchill-1951",
+    "date": "1952-01-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Cold War rearmament",
+    "displayDescription": "Defence spending rises as the Korean War and Cold War intensify.",
+    "modelTags": [
+      "rearmament",
+      "cold-war",
+      "defence"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-churchill-europe",
+    "countryId": "gbr",
+    "termId": "uk-churchill-1951",
+    "date": "1951-12-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "European integration",
+    "displayDescription": "Britain stays outside the emerging European coal and steel community.",
+    "modelTags": [
+      "europe",
+      "integration",
+      "sovereignty"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-churchill-korea",
+    "countryId": "gbr",
+    "termId": "uk-churchill-1951",
+    "date": "1953-07-27",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Korean War armistice",
+    "displayDescription": "Britain participates in the UN coalition and the postwar settlement.",
+    "modelTags": [
+      "korea",
+      "united-nations",
+      "war"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-eden-suez",
+    "countryId": "gbr",
+    "termId": "uk-eden-1955",
+    "date": "1956-10-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Suez Crisis",
+    "displayDescription": "The invasion of Egypt triggers a political and diplomatic rupture.",
+    "modelTags": [
+      "suez",
+      "egypt",
+      "crisis"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-eden-sterling",
+    "countryId": "gbr",
+    "termId": "uk-eden-1955",
+    "date": "1956-12-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Sterling pressure",
+    "displayDescription": "Currency pressure and inflation constrain the government.",
+    "modelTags": [
+      "sterling",
+      "inflation",
+      "economy"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-eden-baghdad",
+    "countryId": "gbr",
+    "termId": "uk-eden-1955",
+    "date": "1955-11-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Baghdad Pact",
+    "displayDescription": "Britain joins a regional security alignment in the Middle East.",
+    "modelTags": [
+      "baghdad-pact",
+      "middle-east",
+      "alliance"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-eden-resignation",
+    "countryId": "gbr",
+    "termId": "uk-eden-1955",
+    "date": "1957-01-10",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Leadership collapse",
+    "displayDescription": "Eden resigns after the Suez failure and a health crisis.",
+    "modelTags": [
+      "resignation",
+      "suez",
+      "leadership"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-macmillan-boom",
+    "countryId": "gbr",
+    "termId": "uk-macmillan-1957",
+    "date": "1959-10-08",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Consumer boom",
+    "displayDescription": "Economic growth and rising consumption define the late 1950s.",
+    "modelTags": [
+      "growth",
+      "consumption",
+      "election"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-macmillan-profumo",
+    "countryId": "gbr",
+    "termId": "uk-macmillan-1957",
+    "date": "1963-06-05",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Profumo affair",
+    "displayDescription": "A political and security scandal damages public trust.",
+    "modelTags": [
+      "scandal",
+      "security",
+      "trust"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-macmillan-eec",
+    "countryId": "gbr",
+    "termId": "uk-macmillan-1957",
+    "date": "1963-01-14",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "EEC veto",
+    "displayDescription": "France vetoes the British application to join the European Communities.",
+    "modelTags": [
+      "eec",
+      "europe",
+      "veto"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-macmillan-testban",
+    "countryId": "gbr",
+    "termId": "uk-macmillan-1957",
+    "date": "1963-08-05",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Nuclear Test Ban Treaty",
+    "displayDescription": "Britain signs a landmark arms-control agreement with the superpowers.",
+    "modelTags": [
+      "test-ban",
+      "arms-control",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-home-transition",
+    "countryId": "gbr",
+    "termId": "uk-home-1963",
+    "date": "1963-10-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Leadership transition",
+    "displayDescription": "Douglas-Home takes office after Macmillan resigns.",
+    "modelTags": [
+      "leadership",
+      "transition",
+      "conservatives"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-home-economy",
+    "countryId": "gbr",
+    "termId": "uk-home-1963",
+    "date": "1964-04-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic modernization",
+    "displayDescription": "The government promotes modernization amid slow growth.",
+    "modelTags": [
+      "modernization",
+      "growth",
+      "economy"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-home-rhodesia",
+    "countryId": "gbr",
+    "termId": "uk-home-1963",
+    "date": "1964-01-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Rhodesian crisis",
+    "displayDescription": "A unilateral independence declaration begins a prolonged imperial crisis.",
+    "modelTags": [
+      "rhodesia",
+      "decolonization",
+      "commonwealth"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-home-election",
+    "countryId": "gbr",
+    "termId": "uk-home-1963",
+    "date": "1964-10-15",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "General election",
+    "displayDescription": "A narrow election defeats the government after a short term.",
+    "modelTags": [
+      "election",
+      "leadership",
+      "politics"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-wilson-devaluation",
+    "countryId": "gbr",
+    "termId": "uk-wilson-1964",
+    "date": "1967-11-18",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Sterling devaluation",
+    "displayDescription": "The pound is devalued after persistent balance-of-payments pressure.",
+    "modelTags": [
+      "devaluation",
+      "sterling",
+      "economy"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-wilson-unrest",
+    "countryId": "gbr",
+    "termId": "uk-wilson-1964",
+    "date": "1969-01-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Industrial unrest",
+    "displayDescription": "Strikes and union conflicts challenge the government.",
+    "modelTags": [
+      "strikes",
+      "unions",
+      "unrest"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-wilson-eec",
+    "countryId": "gbr",
+    "termId": "uk-wilson-1964",
+    "date": "1967-11-27",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "EEC application",
+    "displayDescription": "A second British application to join the European Communities is blocked.",
+    "modelTags": [
+      "eec",
+      "europe",
+      "veto"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-wilson-east-of-suez",
+    "countryId": "gbr",
+    "termId": "uk-wilson-1964",
+    "date": "1968-01-16",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "East of Suez withdrawal",
+    "displayDescription": "Britain announces withdrawal from military bases east of Suez.",
+    "modelTags": [
+      "withdrawal",
+      "empire",
+      "defence"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-heath-eec",
+    "countryId": "gbr",
+    "termId": "uk-heath-1970",
+    "date": "1973-01-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "EEC accession",
+    "displayDescription": "Britain joins the European Economic Community.",
+    "modelTags": [
+      "eec",
+      "europe",
+      "membership"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-heath-stagflation",
+    "countryId": "gbr",
+    "termId": "uk-heath-1970",
+    "date": "1973-10-17",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Oil shock and stagflation",
+    "displayDescription": "The oil crisis deepens inflation and slows growth.",
+    "modelTags": [
+      "oil-shock",
+      "inflation",
+      "stagflation"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-heath-miners",
+    "countryId": "gbr",
+    "termId": "uk-heath-1970",
+    "date": "1974-01-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Miners strike",
+    "displayDescription": "A national miners' strike leads to a three-day working week.",
+    "modelTags": [
+      "miners-strike",
+      "energy",
+      "industrial-conflict"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-heath-sunningdale",
+    "countryId": "gbr",
+    "termId": "uk-heath-1970",
+    "date": "1973-12-09",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Sunningdale Agreement",
+    "displayDescription": "A power-sharing settlement in Northern Ireland is negotiated.",
+    "modelTags": [
+      "northern-ireland",
+      "sunningdale",
+      "peace"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-wilson-imf",
+    "countryId": "gbr",
+    "termId": "uk-wilson-1974",
+    "date": "1976-03-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "IMF crisis",
+    "displayDescription": "Inflation and sterling pressure force reliance on an IMF loan.",
+    "modelTags": [
+      "imf",
+      "inflation",
+      "austerity"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-wilson-referendum",
+    "countryId": "gbr",
+    "termId": "uk-wilson-1974",
+    "date": "1975-06-05",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "EEC referendum",
+    "displayDescription": "Britain votes to remain in the European Communities.",
+    "modelTags": [
+      "eec",
+      "referendum",
+      "europe"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-wilson-social-contract",
+    "countryId": "gbr",
+    "termId": "uk-wilson-1974",
+    "date": "1975-01-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Social contract",
+    "displayDescription": "The government and unions agree to wage restraint and social policy.",
+    "modelTags": [
+      "unions",
+      "wages",
+      "social-contract"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-wilson-cyprus",
+    "countryId": "gbr",
+    "termId": "uk-wilson-1974",
+    "date": "1974-07-20",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Cyprus crisis",
+    "displayDescription": "Britain participates in a fragile international response to the Cyprus conflict.",
+    "modelTags": [
+      "cyprus",
+      "mediterranean",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-callaghan-imf",
+    "countryId": "gbr",
+    "termId": "uk-callaghan-1976",
+    "date": "1977-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "IMF austerity",
+    "displayDescription": "Public spending cuts follow the IMF loan and sterling crisis.",
+    "modelTags": [
+      "imf",
+      "austerity",
+      "economy"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-callaghan-winter",
+    "countryId": "gbr",
+    "termId": "uk-callaghan-1976",
+    "date": "1979-01-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Winter of Discontent",
+    "displayDescription": "Widespread strikes paralyse public services and undermine the government.",
+    "modelTags": [
+      "strikes",
+      "public-services",
+      "winter"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-callaghan-devolution",
+    "countryId": "gbr",
+    "termId": "uk-callaghan-1976",
+    "date": "1979-03-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Devolution referendums",
+    "displayDescription": "Scotland and Wales vote on devolution amid constitutional tension.",
+    "modelTags": [
+      "devolution",
+      "scotland",
+      "wales"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-callaghan-nato",
+    "countryId": "gbr",
+    "termId": "uk-callaghan-1976",
+    "date": "1978-01-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "NATO and Cold War",
+    "displayDescription": "Britain reinforces its NATO commitments during renewed superpower tension.",
+    "modelTags": [
+      "nato",
+      "cold-war",
+      "defence"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-thatcher-falklands",
+    "countryId": "gbr",
+    "termId": "uk-thatcher-1979",
+    "date": "1982-04-02",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Falklands War",
+    "displayDescription": "Britain recovers the Falkland Islands after an Argentine invasion.",
+    "modelTags": [
+      "falklands",
+      "war",
+      "sovereignty"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-thatcher-privatization",
+    "countryId": "gbr",
+    "termId": "uk-thatcher-1979",
+    "date": "1984-11-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Privatization",
+    "displayDescription": "State assets are sold and market liberalization accelerates.",
+    "modelTags": [
+      "privatization",
+      "markets",
+      "economy"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-thatcher-miners",
+    "countryId": "gbr",
+    "termId": "uk-thatcher-1979",
+    "date": "1984-03-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Miners strike",
+    "displayDescription": "A year-long miners' strike becomes a defining social conflict.",
+    "modelTags": [
+      "miners-strike",
+      "unions",
+      "conflict"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-thatcher-single-act",
+    "countryId": "gbr",
+    "termId": "uk-thatcher-1979",
+    "date": "1986-02-17",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Single European Act",
+    "displayDescription": "Britain signs an agreement deepening the European single market.",
+    "modelTags": [
+      "single-market",
+      "europe",
+      "integration"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-major-black-wednesday",
+    "countryId": "gbr",
+    "termId": "uk-major-1990",
+    "date": "1992-09-16",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Black Wednesday",
+    "displayDescription": "Sterling is forced out of the European Exchange Rate Mechanism.",
+    "modelTags": [
+      "sterling",
+      "erm",
+      "economy"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-major-maastricht",
+    "countryId": "gbr",
+    "termId": "uk-major-1990",
+    "date": "1992-07-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Maastricht rebellion",
+    "displayDescription": "A parliamentary revolt over European integration divides the government.",
+    "modelTags": [
+      "maastricht",
+      "europe",
+      "rebellion"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-major-gulf",
+    "countryId": "gbr",
+    "termId": "uk-major-1990",
+    "date": "1991-01-17",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Gulf War",
+    "displayDescription": "Britain joins the multinational coalition against Iraq.",
+    "modelTags": [
+      "gulf-war",
+      "iraq",
+      "coalition"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-major-peace",
+    "countryId": "gbr",
+    "termId": "uk-major-1990",
+    "date": "1993-12-15",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Downing Street Declaration",
+    "displayDescription": "A joint declaration advances the Northern Ireland peace process.",
+    "modelTags": [
+      "northern-ireland",
+      "peace",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-blair-minimum-wage",
+    "countryId": "gbr",
+    "termId": "uk-blair-1997",
+    "date": "1999-04-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Minimum wage",
+    "displayDescription": "A national minimum wage is introduced.",
+    "modelTags": [
+      "minimum-wage",
+      "labour",
+      "welfare"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-blair-devolution",
+    "countryId": "gbr",
+    "termId": "uk-blair-1997",
+    "date": "1999-07-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Devolution",
+    "displayDescription": "Scotland and Wales gain devolved parliaments and assemblies.",
+    "modelTags": [
+      "devolution",
+      "scotland",
+      "wales"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-blair-good-friday",
+    "countryId": "gbr",
+    "termId": "uk-blair-1997",
+    "date": "1998-04-10",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Good Friday Agreement",
+    "displayDescription": "A landmark settlement creates a power-sharing framework in Northern Ireland.",
+    "modelTags": [
+      "northern-ireland",
+      "peace",
+      "agreement"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-blair-iraq",
+    "countryId": "gbr",
+    "termId": "uk-blair-1997",
+    "date": "2003-03-20",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Iraq War",
+    "displayDescription": "Britain joins the US-led invasion of Iraq amid mass opposition.",
+    "modelTags": [
+      "iraq-war",
+      "coalition",
+      "controversy"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-brown-crisis",
+    "countryId": "gbr",
+    "termId": "uk-brown-2007",
+    "date": "2008-09-15",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Financial crisis",
+    "displayDescription": "The global financial crisis forces bank rescues and recession.",
+    "modelTags": [
+      "financial-crisis",
+      "banks",
+      "recession"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-brown-expenses",
+    "countryId": "gbr",
+    "termId": "uk-brown-2007",
+    "date": "2009-05-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Expenses scandal",
+    "displayDescription": "A parliamentary expenses scandal damages trust in politics.",
+    "modelTags": [
+      "expenses",
+      "scandal",
+      "trust"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-brown-g20",
+    "countryId": "gbr",
+    "termId": "uk-brown-2007",
+    "date": "2009-04-02",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "London G20 summit",
+    "displayDescription": "The G20 agrees to a coordinated response to the global financial crisis.",
+    "modelTags": [
+      "g20",
+      "financial-crisis",
+      "multilateralism"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-brown-afghanistan",
+    "countryId": "gbr",
+    "termId": "uk-brown-2007",
+    "date": "2009-01-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Afghanistan and Iraq",
+    "displayDescription": "Britain manages the political legacy of two ongoing wars.",
+    "modelTags": [
+      "afghanistan",
+      "iraq",
+      "defence"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-cameron-austerity",
+    "countryId": "gbr",
+    "termId": "uk-cameron-2010",
+    "date": "2010-06-22",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Austerity",
+    "displayDescription": "Public spending cuts dominate the response to the deficit.",
+    "modelTags": [
+      "austerity",
+      "deficit",
+      "public-spending"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-cameron-scotland",
+    "countryId": "gbr",
+    "termId": "uk-cameron-2010",
+    "date": "2014-09-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Scottish independence referendum",
+    "displayDescription": "Scotland votes to remain in the United Kingdom.",
+    "modelTags": [
+      "scotland",
+      "referendum",
+      "union"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-cameron-libya",
+    "countryId": "gbr",
+    "termId": "uk-cameron-2010",
+    "date": "2011-03-19",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Libya intervention",
+    "displayDescription": "Britain participates in the NATO intervention in Libya.",
+    "modelTags": [
+      "libya",
+      "nato",
+      "intervention"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-cameron-brexit",
+    "countryId": "gbr",
+    "termId": "uk-cameron-2010",
+    "date": "2016-06-23",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Brexit referendum",
+    "displayDescription": "Britain votes to leave the European Union.",
+    "modelTags": [
+      "brexit",
+      "eu",
+      "referendum"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-may-brexit",
+    "countryId": "gbr",
+    "termId": "uk-may-2016",
+    "date": "2017-03-29",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Article 50 triggered",
+    "displayDescription": "Britain formally begins the process of leaving the European Union.",
+    "modelTags": [
+      "brexit",
+      "article-50",
+      "eu"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-may-grenfell",
+    "countryId": "gbr",
+    "termId": "uk-may-2016",
+    "date": "2017-06-14",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Grenfell Tower fire",
+    "displayDescription": "A catastrophic fire exposes failures in housing and regulation.",
+    "modelTags": [
+      "grenfell",
+      "housing",
+      "public-safety"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-may-salisbury",
+    "countryId": "gbr",
+    "termId": "uk-may-2016",
+    "date": "2018-03-04",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Salisbury poisoning",
+    "displayDescription": "A nerve-agent attack triggers a major diplomatic confrontation with Russia.",
+    "modelTags": [
+      "salisbury",
+      "russia",
+      "security"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-may-chequers",
+    "countryId": "gbr",
+    "termId": "uk-may-2016",
+    "date": "2018-07-06",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Chequers plan",
+    "displayDescription": "A proposed Brexit settlement divides the cabinet and parliament.",
+    "modelTags": [
+      "brexit",
+      "chequers",
+      "economy"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-johnson-brexit",
+    "countryId": "gbr",
+    "termId": "uk-johnson-2019",
+    "date": "2020-01-31",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Brexit withdrawal",
+    "displayDescription": "Britain formally leaves the European Union.",
+    "modelTags": [
+      "brexit",
+      "eu",
+      "withdrawal"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-johnson-covid",
+    "countryId": "gbr",
+    "termId": "uk-johnson-2019",
+    "date": "2020-03-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "COVID-19 lockdown",
+    "displayDescription": "A national lockdown begins in response to the pandemic.",
+    "modelTags": [
+      "covid",
+      "lockdown",
+      "public-health"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-johnson-furlough",
+    "countryId": "gbr",
+    "termId": "uk-johnson-2019",
+    "date": "2020-03-20",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Furlough scheme",
+    "displayDescription": "The government supports wages during the pandemic shutdown.",
+    "modelTags": [
+      "furlough",
+      "pandemic",
+      "economy"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-johnson-ukraine",
+    "countryId": "gbr",
+    "termId": "uk-johnson-2019",
+    "date": "2022-02-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Ukraine support",
+    "displayDescription": "Britain becomes an early and prominent supplier of military aid to Ukraine.",
+    "modelTags": [
+      "ukraine",
+      "russia",
+      "security"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-truss-mini-budget",
+    "countryId": "gbr",
+    "termId": "uk-truss-2022",
+    "date": "2022-09-23",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Mini-budget",
+    "displayDescription": "Large unfunded tax cuts trigger market turmoil and a sterling crisis.",
+    "modelTags": [
+      "mini-budget",
+      "markets",
+      "sterling"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-truss-energy",
+    "countryId": "gbr",
+    "termId": "uk-truss-2022",
+    "date": "2022-09-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Energy price guarantee",
+    "displayDescription": "The government caps energy bills during a cost-of-living crisis.",
+    "modelTags": [
+      "energy",
+      "cost-of-living",
+      "public-support"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-truss-resignation",
+    "countryId": "gbr",
+    "termId": "uk-truss-2022",
+    "date": "2022-10-20",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Leadership collapse",
+    "displayDescription": "Truss resigns after fifty days, the shortest premiership in British history.",
+    "modelTags": [
+      "resignation",
+      "leadership",
+      "crisis"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-sunak-inflation",
+    "countryId": "gbr",
+    "termId": "uk-sunak-2022",
+    "date": "2023-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Inflation and cost of living",
+    "displayDescription": "Inflation and high prices dominate the domestic economy.",
+    "modelTags": [
+      "inflation",
+      "cost-of-living",
+      "economy"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-sunak-windsor",
+    "countryId": "gbr",
+    "termId": "uk-sunak-2022",
+    "date": "2023-02-27",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Windsor Framework",
+    "displayDescription": "Britain and the EU agree a revised framework for Northern Ireland trade.",
+    "modelTags": [
+      "windsor-framework",
+      "eu",
+      "northern-ireland"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-sunak-ukraine",
+    "countryId": "gbr",
+    "termId": "uk-sunak-2022",
+    "date": "2023-02-08",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Ukraine support",
+    "displayDescription": "Britain continues military and diplomatic support for Ukraine.",
+    "modelTags": [
+      "ukraine",
+      "russia",
+      "security"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-sunak-strikes",
+    "countryId": "gbr",
+    "termId": "uk-sunak-2022",
+    "date": "2022-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Public-sector strikes",
+    "displayDescription": "Strikes across health, rail, and education intensify.",
+    "modelTags": [
+      "strikes",
+      "public-services",
+      "unrest"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-starmer-election",
+    "countryId": "gbr",
+    "termId": "uk-starmer-2024",
+    "date": "2024-07-05",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "2024 election",
+    "displayDescription": "Labour wins a large parliamentary majority after fourteen years of Conservative-led government.",
+    "modelTags": [
+      "election",
+      "labour",
+      "change"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-starmer-budget",
+    "countryId": "gbr",
+    "termId": "uk-starmer-2024",
+    "date": "2024-10-30",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Budget and growth agenda",
+    "displayDescription": "The government sets out a budget focused on investment and public services.",
+    "modelTags": [
+      "budget",
+      "growth",
+      "public-services"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-starmer-eu",
+    "countryId": "gbr",
+    "termId": "uk-starmer-2024",
+    "date": "2025-05-19",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "EU reset",
+    "displayDescription": "Britain and the EU agree a new framework for cooperation.",
+    "modelTags": [
+      "eu",
+      "reset",
+      "trade"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-starmer-nato",
+    "countryId": "gbr",
+    "termId": "uk-starmer-2024",
+    "date": "2025-06-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "NATO spending pledge",
+    "displayDescription": "Britain supports a higher long-term NATO defence-spending target.",
+    "modelTags": [
+      "nato",
+      "defence-spending",
+      "ukraine"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-churchill-1945-ve",
+    "countryId": "gbr",
+    "termId": "uk-churchill-1945",
+    "date": "1945-05-08",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Victory in Europe",
+    "displayDescription": "Germany surrenders and the wartime coalition enters its final months.",
+    "modelTags": [
+      "wwii",
+      "victory",
+      "europe"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-churchill-1945-un",
+    "countryId": "gbr",
+    "termId": "uk-churchill-1945",
+    "date": "1945-06-26",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "United Nations Charter",
+    "displayDescription": "Britain signs the founding charter of the United Nations.",
+    "modelTags": [
+      "united-nations",
+      "charter",
+      "postwar"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "uk-churchill-1945-election",
+    "countryId": "gbr",
+    "termId": "uk-churchill-1945",
+    "date": "1945-07-05",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "General election",
+    "displayDescription": "A landslide election ends the wartime coalition and brings Labour to power.",
+    "modelTags": [
+      "election",
+      "labour",
+      "transition"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  }
+]

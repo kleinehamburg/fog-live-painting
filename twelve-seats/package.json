@@ -1,0 +1,19 @@
+{
+  "name": "twelve-seats",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An interactive zodiac archive of world leaders.",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test",
+    "validate": "node scripts/validate-data.mjs",
+    "build:map": "python3 scripts/build-map.py",
+    "china:disable": "node scripts/china-archive.mjs disable",
+    "china:enable": "node scripts/china-archive.mjs enable",
+    "china:status": "node scripts/china-archive.mjs status"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

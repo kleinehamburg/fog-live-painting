@@ -1,0 +1,970 @@
+[
+  {
+    "id": "ca-king-un",
+    "countryId": "can",
+    "termId": "ca-king-1945",
+    "date": "1945-06-26",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "United Nations Charter",
+    "displayDescription": "Canada signs the UN Charter as a founding member.",
+    "modelTags": [
+      "united-nations",
+      "charter",
+      "postwar"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-king-reconstruction",
+    "countryId": "can",
+    "termId": "ca-king-1945",
+    "date": "1945-09-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Postwar reconstruction",
+    "displayDescription": "Canada converts wartime industry to civilian production.",
+    "modelTags": [
+      "reconstruction",
+      "industry",
+      "economy"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-king-transition",
+    "countryId": "can",
+    "termId": "ca-king-1945",
+    "date": "1948-11-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Leadership transition",
+    "displayDescription": "Mackenzie King retires after a long wartime and postwar leadership.",
+    "modelTags": [
+      "transition",
+      "king",
+      "politics"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-stlaurent-nato",
+    "countryId": "can",
+    "termId": "ca-stlaurent-1948",
+    "date": "1949-04-04",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "NATO founding",
+    "displayDescription": "Canada becomes a founding member of NATO.",
+    "modelTags": [
+      "nato",
+      "alliance",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-stlaurent-korea",
+    "countryId": "can",
+    "termId": "ca-stlaurent-1948",
+    "date": "1950-06-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Korean War",
+    "displayDescription": "Canada contributes forces to the UN coalition in Korea.",
+    "modelTags": [
+      "korea",
+      "united-nations",
+      "war"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-stlaurent-highway",
+    "countryId": "can",
+    "termId": "ca-stlaurent-1948",
+    "date": "1950-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Trans-Canada Highway",
+    "displayDescription": "A national highway program links the provinces.",
+    "modelTags": [
+      "infrastructure",
+      "highway",
+      "national-unity"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-diefenbaker-rights",
+    "countryId": "can",
+    "termId": "ca-diefenbaker-1957",
+    "date": "1960-08-10",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Canadian Bill of Rights",
+    "displayDescription": "Canada adopts a national bill of rights.",
+    "modelTags": [
+      "rights",
+      "law",
+      "reform"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-diefenbaker-arrow",
+    "countryId": "can",
+    "termId": "ca-diefenbaker-1957",
+    "date": "1959-02-20",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Avro Arrow cancellation",
+    "displayDescription": "The government cancels the Avro Arrow fighter program.",
+    "modelTags": [
+      "avro-arrow",
+      "defence",
+      "industry"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-diefenbaker-cuba",
+    "countryId": "can",
+    "termId": "ca-diefenbaker-1957",
+    "date": "1962-10-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Cuban Missile Crisis",
+    "displayDescription": "Canada manages alliance pressure during the nuclear confrontation.",
+    "modelTags": [
+      "cuba",
+      "nuclear",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-pearson-medicare",
+    "countryId": "can",
+    "termId": "ca-pearson-1963",
+    "date": "1966-12-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Medicare",
+    "displayDescription": "A national medicare framework expands public health insurance.",
+    "modelTags": [
+      "medicare",
+      "health",
+      "welfare"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-pearson-flag",
+    "countryId": "can",
+    "termId": "ca-pearson-1963",
+    "date": "1965-02-15",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "New national flag",
+    "displayDescription": "Canada adopts the Maple Leaf flag.",
+    "modelTags": [
+      "flag",
+      "identity",
+      "national-unity"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-pearson-expo",
+    "countryId": "can",
+    "termId": "ca-pearson-1963",
+    "date": "1967-04-27",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Expo 67",
+    "displayDescription": "Montreal hosts a world exposition marking Canada's centennial.",
+    "modelTags": [
+      "expo",
+      "montreal",
+      "prestige"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-trudeau-1968-languages",
+    "countryId": "can",
+    "termId": "ca-trudeau-1968",
+    "date": "1969-07-09",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Official Languages Act",
+    "displayDescription": "English and French gain official-language status.",
+    "modelTags": [
+      "bilingualism",
+      "language",
+      "national-unity"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-trudeau-1968-october",
+    "countryId": "can",
+    "termId": "ca-trudeau-1968",
+    "date": "1970-10-05",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "October Crisis",
+    "displayDescription": "The government invokes emergency powers during a political crisis.",
+    "modelTags": [
+      "october-crisis",
+      "security",
+      "civil-liberties"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-trudeau-1968-oil",
+    "countryId": "can",
+    "termId": "ca-trudeau-1968",
+    "date": "1973-10-17",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Oil shock",
+    "displayDescription": "The oil crisis pressures Canadian energy policy.",
+    "modelTags": [
+      "oil-shock",
+      "inflation",
+      "energy"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-clark-budget",
+    "countryId": "can",
+    "termId": "ca-clark-1979",
+    "date": "1979-12-11",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Budget defeat",
+    "displayDescription": "A minority government loses a budget vote.",
+    "modelTags": [
+      "budget",
+      "minority",
+      "defeat"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-clark-government",
+    "countryId": "can",
+    "termId": "ca-clark-1979",
+    "date": "1979-06-04",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Minority government",
+    "displayDescription": "Clark forms a short-lived minority government.",
+    "modelTags": [
+      "minority",
+      "government",
+      "politics"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-trudeau-1980-charter",
+    "countryId": "can",
+    "termId": "ca-trudeau-1980",
+    "date": "1982-04-17",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Charter of Rights",
+    "displayDescription": "The Constitution Act and Charter of Rights are proclaimed.",
+    "modelTags": [
+      "charter",
+      "constitution",
+      "rights"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-trudeau-1980-energy",
+    "countryId": "can",
+    "termId": "ca-trudeau-1980",
+    "date": "1980-10-28",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "National Energy Program",
+    "displayDescription": "A national energy program expands federal control over energy.",
+    "modelTags": [
+      "energy",
+      "federalism",
+      "economy"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-trudeau-1980-recession",
+    "countryId": "can",
+    "termId": "ca-trudeau-1980",
+    "date": "1981-07-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Recession",
+    "displayDescription": "A severe recession raises unemployment and deficits.",
+    "modelTags": [
+      "recession",
+      "unemployment",
+      "economy"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-turner-election",
+    "countryId": "can",
+    "termId": "ca-turner-1984",
+    "date": "1984-09-04",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Election defeat",
+    "displayDescription": "Turner loses a landslide election after a short term.",
+    "modelTags": [
+      "election",
+      "defeat",
+      "transition"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-turner-transition",
+    "countryId": "can",
+    "termId": "ca-turner-1984",
+    "date": "1984-06-30",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Leadership transition",
+    "displayDescription": "Turner succeeds Trudeau in a brief leadership period.",
+    "modelTags": [
+      "transition",
+      "trudeau",
+      "politics"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-mulroney-trade",
+    "countryId": "can",
+    "termId": "ca-mulroney-1984",
+    "date": "1988-12-31",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Free trade agreement",
+    "displayDescription": "Canada and the United States implement a free trade agreement.",
+    "modelTags": [
+      "free-trade",
+      "united-states",
+      "economy"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-mulroney-gst",
+    "countryId": "can",
+    "termId": "ca-mulroney-1984",
+    "date": "1991-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "GST",
+    "displayDescription": "A national goods and services tax is introduced.",
+    "modelTags": [
+      "gst",
+      "tax",
+      "economy"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-mulroney-meech",
+    "countryId": "can",
+    "termId": "ca-mulroney-1984",
+    "date": "1990-06-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Meech Lake Accord",
+    "displayDescription": "The constitutional accord fails to secure ratification.",
+    "modelTags": [
+      "meech-lake",
+      "constitution",
+      "federalism"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-campbell-election",
+    "countryId": "can",
+    "termId": "ca-campbell-1993",
+    "date": "1993-10-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Election defeat",
+    "displayDescription": "The Progressive Conservatives suffer a major electoral defeat.",
+    "modelTags": [
+      "election",
+      "defeat",
+      "politics"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-campbell-transition",
+    "countryId": "can",
+    "termId": "ca-campbell-1993",
+    "date": "1993-06-25",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Leadership transition",
+    "displayDescription": "Campbell becomes Canada's first female prime minister.",
+    "modelTags": [
+      "campbell",
+      "gender",
+      "leadership"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-chretien-deficit",
+    "countryId": "can",
+    "termId": "ca-chretien-1993",
+    "date": "1995-02-27",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Deficit elimination",
+    "displayDescription": "The federal budget moves toward eliminating the deficit.",
+    "modelTags": [
+      "deficit",
+      "budget",
+      "fiscal"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-chretien-nafta",
+    "countryId": "can",
+    "termId": "ca-chretien-1993",
+    "date": "1994-01-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "NAFTA",
+    "displayDescription": "The North American Free Trade Agreement enters into force.",
+    "modelTags": [
+      "nafta",
+      "trade",
+      "north-america"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-chretien-kosovo",
+    "countryId": "can",
+    "termId": "ca-chretien-1993",
+    "date": "1999-03-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Kosovo intervention",
+    "displayDescription": "Canada participates in the NATO air campaign in Kosovo.",
+    "modelTags": [
+      "kosovo",
+      "nato",
+      "intervention"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-martin-marriage",
+    "countryId": "can",
+    "termId": "ca-martin-2003",
+    "date": "2005-07-20",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Same-sex marriage",
+    "displayDescription": "Canada legalizes same-sex marriage nationwide.",
+    "modelTags": [
+      "marriage",
+      "rights",
+      "social-reform"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-martin-scandal",
+    "countryId": "can",
+    "termId": "ca-martin-2003",
+    "date": "2004-02-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Sponsorship scandal",
+    "displayDescription": "A public spending scandal damages the government.",
+    "modelTags": [
+      "sponsorship",
+      "scandal",
+      "accountability"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-martin-budget",
+    "countryId": "can",
+    "termId": "ca-martin-2003",
+    "date": "2005-05-19",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Budget vote",
+    "displayDescription": "A minority government survives a confidence budget vote.",
+    "modelTags": [
+      "budget",
+      "minority",
+      "confidence"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-harper-crisis",
+    "countryId": "can",
+    "termId": "ca-harper-2006",
+    "date": "2008-09-15",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Financial crisis",
+    "displayDescription": "The global financial crisis slows Canada's economy.",
+    "modelTags": [
+      "financial-crisis",
+      "recession",
+      "economy"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-harper-afghanistan",
+    "countryId": "can",
+    "termId": "ca-harper-2006",
+    "date": "2008-01-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Afghanistan mission",
+    "displayDescription": "Canada extends its military and development role in Afghanistan.",
+    "modelTags": [
+      "afghanistan",
+      "military",
+      "nato"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-harper-resources",
+    "countryId": "can",
+    "termId": "ca-harper-2006",
+    "date": "2012-01-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Resource development",
+    "displayDescription": "Resource exports and pipeline debates shape national policy.",
+    "modelTags": [
+      "resources",
+      "energy",
+      "environment"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-trudeau-2015-cannabis",
+    "countryId": "can",
+    "termId": "ca-trudeau-2015",
+    "date": "2018-10-17",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Cannabis legalization",
+    "displayDescription": "Canada legalizes recreational cannabis.",
+    "modelTags": [
+      "cannabis",
+      "legalization",
+      "social-reform"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-trudeau-2015-paris",
+    "countryId": "can",
+    "termId": "ca-trudeau-2015",
+    "date": "2016-04-22",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Paris Agreement",
+    "displayDescription": "Canada signs the Paris climate agreement.",
+    "modelTags": [
+      "paris-agreement",
+      "climate",
+      "multilateralism"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-trudeau-2015-covid",
+    "countryId": "can",
+    "termId": "ca-trudeau-2015",
+    "date": "2020-03-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "COVID-19 response",
+    "displayDescription": "A national public health response begins.",
+    "modelTags": [
+      "covid",
+      "public-health",
+      "crisis"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-trudeau-2015-usmca",
+    "countryId": "can",
+    "termId": "ca-trudeau-2015",
+    "date": "2020-07-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "USMCA",
+    "displayDescription": "A revised North American trade agreement replaces NAFTA.",
+    "modelTags": [
+      "usmca",
+      "trade",
+      "north-america"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-carney-transition",
+    "countryId": "can",
+    "termId": "ca-carney-2025",
+    "date": "2025-03-14",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Leadership transition",
+    "displayDescription": "Mark Carney becomes prime minister after the Liberal leadership race.",
+    "modelTags": [
+      "carney",
+      "leadership",
+      "transition"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-carney-economy",
+    "countryId": "can",
+    "termId": "ca-carney-2025",
+    "date": "2025-04-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic policy",
+    "displayDescription": "The government announces measures to support investment and competitiveness.",
+    "modelTags": [
+      "economy",
+      "investment",
+      "competitiveness"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-carney-trade",
+    "countryId": "can",
+    "termId": "ca-carney-2025",
+    "date": "2025-06-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "US trade tensions",
+    "displayDescription": "Canada manages tariff and supply-chain pressure from the United States.",
+    "modelTags": [
+      "trade",
+      "tariffs",
+      "united-states"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "ca-carney-defence",
+    "countryId": "can",
+    "termId": "ca-carney-2025",
+    "date": "2025-06-25",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Defence spending",
+    "displayDescription": "Canada commits to higher long-term defence spending.",
+    "modelTags": [
+      "defence",
+      "nato",
+      "spending"
+    ],
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  }
+]

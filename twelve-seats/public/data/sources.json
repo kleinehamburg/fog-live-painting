@@ -1,0 +1,551 @@
+[
+  {
+    "id": "miller-center-presidents",
+    "title": "The Presidents",
+    "publisher": "Miller Center",
+    "url": "https://millercenter.org/president",
+    "accessed": "2026-12-13",
+    "type": "secondary",
+    "confidence": "high"
+  },
+  {
+    "id": "whitehouse-presidents",
+    "title": "The Presidents",
+    "publisher": "The White House",
+    "url": "https://www.whitehouse.gov/about-the-white-house/presidents/",
+    "accessed": "2026-12-13",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-nixon",
+    "title": "Richard Nixon",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Richard-Nixon",
+    "accessed": "2026-12-13",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "gov-uk-past-pms",
+    "title": "Past Prime Ministers",
+    "publisher": "GOV.UK",
+    "url": "https://www.gov.uk/government/history/past-prime-ministers",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "parliament-uk-pms",
+    "title": "Prime Ministers",
+    "publisher": "UK Parliament",
+    "url": "https://www.parliament.uk/about/mps-and-lords/prime-ministers/",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-uk-pms",
+    "title": "List of prime ministers of the United Kingdom",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-prime-ministers-of-the-United-Kingdom-2048070",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "elysee-presidents",
+    "title": "Presidents of the Republic",
+    "publisher": "Élysée Palace",
+    "url": "https://www.elysee.fr/en/french-presidency/presidents-of-the-republic",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "gouvernement-france-premiers-ministres",
+    "title": "Prime Ministers of France",
+    "publisher": "Gouvernement.fr",
+    "url": "https://www.gouvernement.fr/les-premiers-ministres",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-france-presidents",
+    "title": "List of presidents of France",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-presidents-of-France",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "kremlin-presidents",
+    "title": "Presidents of Russia",
+    "publisher": "President of Russia",
+    "url": "http://en.kremlin.ru/catalog/persons/54/biography",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-russia-leaders",
+    "title": "Russia: Leaders",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Russia/Government-and-society",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "history-soviet-union",
+    "title": "Soviet Union",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/place/Soviet-Union",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "bundeskanzler-archive",
+    "title": "Federal Chancellors",
+    "publisher": "The Federal Chancellor of Germany",
+    "url": "https://www.bundeskanzler.de/bk-en/chancellery/federal-chancellors",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "bundestag-chancellors",
+    "title": "Chancellors of the Federal Republic of Germany",
+    "publisher": "German Bundestag",
+    "url": "https://www.bundestag.de/en/parliament/history/chancellors",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-germany-chancellors",
+    "title": "List of chancellors of Germany",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-chancellors-of-Germany",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "kantei-prime-ministers",
+    "title": "Prime Ministers",
+    "publisher": "Prime Minister of Japan and His Cabinet",
+    "url": "https://japan.kantei.go.jp/100_abes/former/index.html",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "ndl-japan-pms",
+    "title": "Prime Ministers of Japan",
+    "publisher": "National Diet Library",
+    "url": "https://www.ndl.go.jp/modern/e/cha1/index.html",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-japan-pms",
+    "title": "List of prime ministers of Japan",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-prime-ministers-of-Japan-1986715",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "pmindia-prime-ministers",
+    "title": "Prime Ministers of India",
+    "publisher": "Prime Minister's Office, India",
+    "url": "https://www.pmindia.gov.in/en/former-prime-ministers/",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "lok-sabha-pms",
+    "title": "Prime Ministers of India",
+    "publisher": "Lok Sabha",
+    "url": "https://loksabha.nic.in/",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-india-pms",
+    "title": "List of prime ministers of India",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-prime-ministers-of-India",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "pm-canada-prime-ministers",
+    "title": "Prime Ministers of Canada",
+    "publisher": "Prime Minister of Canada",
+    "url": "https://www.pm.gc.ca/en/prime-ministers",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "parliament-canada-pms",
+    "title": "Prime Ministers",
+    "publisher": "Parliament of Canada",
+    "url": "https://lop.parl.ca/sites/ParlInfo/default/en_CA/People/PrimeMinisters",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-canada-pms",
+    "title": "List of prime ministers of Canada",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-prime-ministers-of-Canada",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "aph-australia-pms",
+    "title": "Prime Ministers of Australia",
+    "publisher": "Parliament of Australia",
+    "url": "https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Publications_Archive/archive/Prime_Ministers",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "naa-australia-pms",
+    "title": "Australia Prime Ministers",
+    "publisher": "National Archives of Australia",
+    "url": "https://www.naa.gov.au/explore-collection/australias-prime-ministers",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-australia-pms",
+    "title": "List of prime ministers of Australia",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-prime-ministers-of-Australia",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "dfat-australia-relations",
+    "title": "Australia international relations",
+    "publisher": "Department of Foreign Affairs and Trade",
+    "url": "https://www.dfat.gov.au/international-relations",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "italy-governo-cabinets",
+    "title": "I Governi dal 1943 ad oggi",
+    "publisher": "Presidenza del Consiglio dei Ministri",
+    "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/i-governi-nelle-legislature/192",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "italy-camera-governments",
+    "title": "I Governi della Repubblica",
+    "publisher": "Camera dei deputati",
+    "url": "https://storia.camera.it/governi",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-italy-pms",
+    "title": "List of prime ministers of Italy",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-prime-ministers-of-Italy",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "brazil-planalto-presidents",
+    "title": "Galeria de Presidentes",
+    "publisher": "Presidência da República do Brasil",
+    "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/acervo/galeria-de-presidentes",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "brazil-tse-elections",
+    "title": "Elections and democracy",
+    "publisher": "Tribunal Superior Eleitoral",
+    "url": "https://www.tse.jus.br/",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-brazil-presidents",
+    "title": "List of presidents of Brazil",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-presidents-of-Brazil",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "mexico-presidencia-expresidentes",
+    "title": "Presidencia de la República",
+    "publisher": "Gobierno de México",
+    "url": "https://www.gob.mx/presidencia",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "mexico-ine-elections",
+    "title": "Instituto Nacional Electoral",
+    "publisher": "Instituto Nacional Electoral",
+    "url": "https://www.ine.mx/",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-mexico-presidents",
+    "title": "List of presidents of Mexico",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-presidents-of-Mexico",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "argentina-casarosada",
+    "title": "Casa Rosada",
+    "publisher": "Presidencia de la Nación Argentina",
+    "url": "https://www.casarosada.gob.ar/",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "argentina-electoral",
+    "title": "Cámara Nacional Electoral",
+    "publisher": "Cámara Nacional Electoral",
+    "url": "https://www.electoral.gob.ar/",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-argentina-presidents",
+    "title": "List of presidents of Argentina",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-presidents-of-Argentina",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "south-korea-president-office",
+    "title": "Office of the President",
+    "publisher": "Republic of Korea",
+    "url": "https://www.president.go.kr/",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "south-korea-nec",
+    "title": "National Election Commission",
+    "publisher": "Republic of Korea",
+    "url": "https://www.nec.go.kr/site/nec/main.do",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-south-korea-presidents",
+    "title": "List of presidents of South Korea",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-presidents-of-South-Korea",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "indonesia-president-office",
+    "title": "Presiden Republik Indonesia",
+    "publisher": "Presiden Republik Indonesia",
+    "url": "https://www.presidenri.go.id/",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "indonesia-kpu",
+    "title": "Komisi Pemilihan Umum",
+    "publisher": "Komisi Pemilihan Umum Republik Indonesia",
+    "url": "https://www.kpu.go.id/",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-indonesia-presidents",
+    "title": "List of presidents of Indonesia",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-presidents-of-Indonesia",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "turkey-presidency",
+    "title": "Presidency of the Republic of Türkiye",
+    "publisher": "Presidency of the Republic of Türkiye",
+    "url": "https://www.tccb.gov.tr/",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "turkey-parliament",
+    "title": "Grand National Assembly of Türkiye",
+    "publisher": "Grand National Assembly of Türkiye",
+    "url": "https://www.tbmm.gov.tr/",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-turkey-pms",
+    "title": "List of prime ministers of Turkey",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-prime-ministers-of-Turkey",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "saudi-government-portal",
+    "title": "Saudi Government Portal",
+    "publisher": "Government of Saudi Arabia",
+    "url": "https://www.my.gov.sa/",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "saudi-press-agency",
+    "title": "Saudi Press Agency",
+    "publisher": "Saudi Press Agency",
+    "url": "https://www.spa.gov.sa/",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-saudi-kings",
+    "title": "List of kings of Saudi Arabia",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-kings-of-Saudi-Arabia",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "south-africa-presidency",
+    "title": "The Presidency",
+    "publisher": "Republic of South Africa",
+    "url": "https://www.presidency.gov.za/",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "south-africa-government",
+    "title": "Government of South Africa",
+    "publisher": "Republic of South Africa",
+    "url": "https://www.gov.za/",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-south-africa-leaders",
+    "title": "List of presidents of South Africa",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/list-of-presidents-of-South-Africa",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-commission-history",
+    "title": "History of the European Commission",
+    "publisher": "European Commission",
+    "url": "https://commission.europa.eu/about/organisation/history_en",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "eu-commission-about",
+    "title": "European Commission",
+    "publisher": "European Union",
+    "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-commission_en",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-european-commission",
+    "title": "European Commission",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/European-Commission",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  },
+  {
+    "id": "au-commission",
+    "title": "African Union Commission",
+    "publisher": "African Union",
+    "url": "https://au.int/en/commission",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "au-chairperson",
+    "title": "AUC Chairperson",
+    "publisher": "African Union",
+    "url": "https://au.int/en/cpauc",
+    "accessed": "2026-12-14",
+    "type": "primary",
+    "confidence": "high"
+  },
+  {
+    "id": "britannica-african-union",
+    "title": "African Union",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/topic/African-Union",
+    "accessed": "2026-12-14",
+    "type": "reference",
+    "confidence": "high"
+  }
+]

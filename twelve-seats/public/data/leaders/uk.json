@@ -1,0 +1,402 @@
+[
+  {
+    "id": "uk-churchill-1945",
+    "countryId": "gbr",
+    "name": "Winston Churchill",
+    "office": "Prime Minister",
+    "startDate": "1945-01-01",
+    "endDate": "1945-07-26",
+    "birthDate": "1874-11-30",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "Final months of the wartime coalition.",
+    "recordSummary": "The final months of the Second World War, the United Nations Charter, and the 1945 general election define the term.",
+    "counterReading": "Victory in Europe and the UN Charter coexist with the end of Churchill wartime coalition.",
+    "zodiacReading": "Dog birth sign meets Rooster term sign: a clash reading."
+  },
+  {
+    "id": "uk-attlee-1945",
+    "countryId": "gbr",
+    "name": "Clement Attlee",
+    "office": "Prime Minister",
+    "startDate": "1945-07-26",
+    "endDate": "1951-10-26",
+    "birthDate": "1883-01-03",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The NHS, Indian independence, postwar austerity, and NATO founding define a term of reconstruction and imperial retreat.",
+    "counterReading": "The NHS and NATO suggest durable construction, while austerity and decolonization produce a more conflicted reading.",
+    "zodiacReading": "Horse birth sign meets Rooster term sign: a neutral reading. Boundary case: horse under Lunar New Year; goat under Gregorian-year convention."
+  },
+  {
+    "id": "uk-churchill-1951",
+    "countryId": "gbr",
+    "name": "Winston Churchill",
+    "office": "Prime Minister",
+    "startDate": "1951-10-26",
+    "endDate": "1955-04-06",
+    "birthDate": "1874-11-30",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Rearmament, housing construction, Cold War alignment, and the decline of imperial power define the term.",
+    "counterReading": "The return to office was politically stable but strategically constrained by debt and imperial decline.",
+    "zodiacReading": "Dog birth sign meets Rabbit term sign: a harmony reading."
+  },
+  {
+    "id": "uk-eden-1955",
+    "countryId": "gbr",
+    "name": "Anthony Eden",
+    "office": "Prime Minister",
+    "startDate": "1955-04-06",
+    "endDate": "1957-01-10",
+    "birthDate": "1897-06-12",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Suez Crisis, sterling pressure, and a brief leadership collapse define the term.",
+    "counterReading": "Suez dominates the record, but the government also managed a difficult economic inheritance.",
+    "zodiacReading": "Rooster birth sign meets Goat term sign: a neutral reading."
+  },
+  {
+    "id": "uk-macmillan-1957",
+    "countryId": "gbr",
+    "name": "Harold Macmillan",
+    "office": "Prime Minister",
+    "startDate": "1957-01-10",
+    "endDate": "1963-10-18",
+    "birthDate": "1894-02-10",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Consumer prosperity, the Profumo affair, the EEC veto, and the nuclear test ban define the term.",
+    "counterReading": "The consumer boom coexists with scandal and a failed European application.",
+    "zodiacReading": "Horse birth sign meets Rooster term sign: a neutral reading."
+  },
+  {
+    "id": "uk-home-1963",
+    "countryId": "gbr",
+    "name": "Alec Douglas-Home",
+    "office": "Prime Minister",
+    "startDate": "1963-10-18",
+    "endDate": "1964-10-16",
+    "birthDate": "1903-07-02",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A short leadership transition, economic modernization, and the beginning of the Rhodesian crisis define the term.",
+    "counterReading": "The term is too short for a stable retrospective reading.",
+    "zodiacReading": "Rabbit birth sign meets Rabbit term sign: a mixed reading."
+  },
+  {
+    "id": "uk-wilson-1964",
+    "countryId": "gbr",
+    "name": "Harold Wilson",
+    "office": "Prime Minister",
+    "startDate": "1964-10-16",
+    "endDate": "1970-06-19",
+    "birthDate": "1916-03-11",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Devaluation, industrial unrest, the EEC application, and withdrawal East of Suez define the term.",
+    "counterReading": "Economic crisis and social reform coexist; the record resists a single direction.",
+    "zodiacReading": "Dragon birth sign meets Dragon term sign: a mixed reading."
+  },
+  {
+    "id": "uk-heath-1970",
+    "countryId": "gbr",
+    "name": "Edward Heath",
+    "office": "Prime Minister",
+    "startDate": "1970-06-19",
+    "endDate": "1974-03-04",
+    "birthDate": "1916-07-09",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "EEC accession, stagflation, the miners' strike, and the three-day week define the term.",
+    "counterReading": "European entry is a durable achievement, but domestic conflict dominates the end of the term.",
+    "zodiacReading": "Dragon birth sign meets Dog term sign: a clash reading."
+  },
+  {
+    "id": "uk-wilson-1974",
+    "countryId": "gbr",
+    "name": "Harold Wilson",
+    "office": "Prime Minister",
+    "startDate": "1974-03-04",
+    "endDate": "1976-04-05",
+    "birthDate": "1916-03-11",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Inflation, the IMF crisis, renegotiated EEC membership, and the social contract define the term.",
+    "counterReading": "The 1975 EEC referendum produced a clear result amid economic instability.",
+    "zodiacReading": "Dragon birth sign meets Tiger term sign: a neutral reading."
+  },
+  {
+    "id": "uk-callaghan-1976",
+    "countryId": "gbr",
+    "name": "James Callaghan",
+    "office": "Prime Minister",
+    "startDate": "1976-04-05",
+    "endDate": "1979-05-04",
+    "birthDate": "1912-03-27",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The IMF loan, austerity, devolution referendums, and the Winter of Discontent define the term.",
+    "counterReading": "The government's parliamentary weakness and economic crisis dominate the record.",
+    "zodiacReading": "Rat birth sign meets Dragon term sign: a harmony reading."
+  },
+  {
+    "id": "uk-thatcher-1979",
+    "countryId": "gbr",
+    "name": "Margaret Thatcher",
+    "office": "Prime Minister",
+    "startDate": "1979-05-04",
+    "endDate": "1990-11-28",
+    "birthDate": "1925-10-13",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Privatization, the Falklands War, the miners' strike, and the Single European Act define the term.",
+    "counterReading": "Market reform and European integration coexist with intense social conflict.",
+    "zodiacReading": "Ox birth sign meets Goat term sign: a clash reading."
+  },
+  {
+    "id": "uk-major-1990",
+    "countryId": "gbr",
+    "name": "John Major",
+    "office": "Prime Minister",
+    "startDate": "1990-11-28",
+    "endDate": "1997-05-02",
+    "birthDate": "1943-03-29",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Black Wednesday, recession, the Maastricht rebellion, and the Gulf War define the term.",
+    "counterReading": "The Northern Ireland peace process begins, but economic and party divisions dominate.",
+    "zodiacReading": "Goat birth sign meets Horse term sign: a harmony reading."
+  },
+  {
+    "id": "uk-blair-1997",
+    "countryId": "gbr",
+    "name": "Tony Blair",
+    "office": "Prime Minister",
+    "startDate": "1997-05-02",
+    "endDate": "2007-06-27",
+    "birthDate": "1953-05-06",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The minimum wage, devolution, the Good Friday Agreement, Kosovo, and the Iraq War define the term.",
+    "counterReading": "Domestic investment and peace in Northern Ireland coexist with the Iraq War's contested legacy.",
+    "zodiacReading": "Snake birth sign meets Ox term sign: a harmony reading."
+  },
+  {
+    "id": "uk-brown-2007",
+    "countryId": "gbr",
+    "name": "Gordon Brown",
+    "office": "Prime Minister",
+    "startDate": "2007-06-27",
+    "endDate": "2010-05-11",
+    "birthDate": "1951-02-20",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The 2008 financial crisis, the expenses scandal, and the London G20 summit define the term.",
+    "counterReading": "Crisis management dominates, but the G20 response was a significant multilateral achievement.",
+    "zodiacReading": "Rabbit birth sign meets Pig term sign: a harmony reading."
+  },
+  {
+    "id": "uk-cameron-2010",
+    "countryId": "gbr",
+    "name": "David Cameron",
+    "office": "Prime Minister",
+    "startDate": "2010-05-11",
+    "endDate": "2016-07-13",
+    "birthDate": "1966-10-09",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Austerity, the Scottish independence referendum, the Libya intervention, and the Brexit referendum define the term.",
+    "counterReading": "The Scottish referendum preserved the union, but the Brexit vote reshaped the term.",
+    "zodiacReading": "Horse birth sign meets Tiger term sign: a harmony reading."
+  },
+  {
+    "id": "uk-may-2016",
+    "countryId": "gbr",
+    "name": "Theresa May",
+    "office": "Prime Minister",
+    "startDate": "2016-07-13",
+    "endDate": "2019-07-24",
+    "birthDate": "1956-10-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Brexit negotiations, the Grenfell Tower fire, and the Salisbury poisoning define the term.",
+    "counterReading": "The term was defined by a negotiated exit that repeatedly failed to command a parliamentary majority.",
+    "zodiacReading": "Monkey birth sign meets Monkey term sign: a mixed reading."
+  },
+  {
+    "id": "uk-johnson-2019",
+    "countryId": "gbr",
+    "name": "Boris Johnson",
+    "office": "Prime Minister",
+    "startDate": "2019-07-24",
+    "endDate": "2022-09-06",
+    "birthDate": "1964-06-19",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Brexit completion, the COVID-19 pandemic, Partygate, and the Ukraine response define the term.",
+    "counterReading": "The 2019 election mandate and vaccine rollout coexist with a serious trust crisis.",
+    "zodiacReading": "Dragon birth sign meets Pig term sign: a neutral reading."
+  },
+  {
+    "id": "uk-truss-2022",
+    "countryId": "gbr",
+    "name": "Liz Truss",
+    "office": "Prime Minister",
+    "startDate": "2022-09-06",
+    "endDate": "2022-10-25",
+    "birthDate": "1975-07-26",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The mini-budget, market turmoil, and a rapid leadership collapse define the term.",
+    "counterReading": "The energy support package had real short-term effects, but the fiscal reaction dominated the record.",
+    "zodiacReading": "Rabbit birth sign meets Tiger term sign: a neutral reading."
+  },
+  {
+    "id": "uk-sunak-2022",
+    "countryId": "gbr",
+    "name": "Rishi Sunak",
+    "office": "Prime Minister",
+    "startDate": "2022-10-25",
+    "endDate": "2024-07-05",
+    "birthDate": "1980-05-12",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Inflation, the cost-of-living crisis, the Windsor Framework, and Ukraine support define the term.",
+    "counterReading": "The Windsor Framework improved EU relations, but domestic economic pressure dominated.",
+    "zodiacReading": "Monkey birth sign meets Tiger term sign: a clash reading."
+  },
+  {
+    "id": "uk-starmer-2024",
+    "countryId": "gbr",
+    "name": "Keir Starmer",
+    "office": "Prime Minister",
+    "startDate": "2024-07-05",
+    "endDate": null,
+    "birthDate": "1962-09-02",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "parliament-uk-pms",
+      "britannica-uk-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The 2024 election, the growth agenda, public-service reform, and a European reset define the opening of the current term.",
+    "counterReading": "The current term is in progress; its record is too recent for a stable retrospective reading.",
+    "zodiacReading": "Tiger birth sign meets Dragon term sign: a neutral reading."
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "nixon-1969",
+  "countryId": "usa",
+  "termId": "us-nixon-1969",
+  "evidence": [
+    { "label": "Opening to China", "axis": "openness" },
+    { "label": "Vietnam War", "axis": "stability" },
+    { "label": "Watergate", "axis": "stability" }
+  ],
+  "recordSummary": "A presidency of diplomatic opening, war ending, economic shock, and constitutional rupture.",
+  "zodiacReading": "A boundary case: Rat-Rooster is neutral; Ox-Rooster is harmony.",
+  "counterReading": "The archive mixes diplomatic achievement with domestic rupture; no single zodiac relation accounts for the term."
+}

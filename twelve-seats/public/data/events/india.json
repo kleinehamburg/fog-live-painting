@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "in-nehru-independence",
+    "countryId": "ind",
+    "termId": "in-nehru-1947",
+    "date": "1947-08-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Independence and partition",
+    "displayDescription": "India becomes independent amid the partition of British India.",
+    "modelTags": [
+      "independence",
+      "partition",
+      "statehood"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-nehru-constitution",
+    "countryId": "ind",
+    "termId": "in-nehru-1947",
+    "date": "1950-01-26",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Constitution",
+    "displayDescription": "India adopts a constitution establishing a democratic republic.",
+    "modelTags": [
+      "constitution",
+      "republic",
+      "democracy"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-nehru-nonaligned",
+    "countryId": "ind",
+    "termId": "in-nehru-1947",
+    "date": "1961-09-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Non-Aligned Movement",
+    "displayDescription": "India helps establish the Non-Aligned Movement.",
+    "modelTags": [
+      "non-aligned",
+      "cold-war",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-nehru-war",
+    "countryId": "ind",
+    "termId": "in-nehru-1947",
+    "date": "1962-10-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Sino-Indian War",
+    "displayDescription": "A border war with China ends in a major Indian setback.",
+    "modelTags": [
+      "china",
+      "war",
+      "border"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-nanda-1964-transition",
+    "countryId": "ind",
+    "termId": "in-nanda-1964",
+    "date": "1964-05-27",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Interim transition",
+    "displayDescription": "Nanda becomes acting prime minister after Nehru death.",
+    "modelTags": [
+      "interim",
+      "nehru",
+      "transition"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-nanda-1964-government",
+    "countryId": "ind",
+    "termId": "in-nanda-1964",
+    "date": "1964-06-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Interim government",
+    "displayDescription": "The caretaker government maintains continuity until a new leader is chosen.",
+    "modelTags": [
+      "caretaker",
+      "continuity",
+      "government"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-shastri-green",
+    "countryId": "ind",
+    "termId": "in-shastri-1964",
+    "date": "1965-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Green Revolution",
+    "displayDescription": "Agricultural modernization expands food production.",
+    "modelTags": [
+      "green-revolution",
+      "agriculture",
+      "food"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-shastri-war",
+    "countryId": "ind",
+    "termId": "in-shastri-1964",
+    "date": "1965-09-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "1965 war",
+    "displayDescription": "India and Pakistan fight a major war over Kashmir.",
+    "modelTags": [
+      "pakistan",
+      "war",
+      "kashmir"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-shastri-tashkent",
+    "countryId": "ind",
+    "termId": "in-shastri-1964",
+    "date": "1966-01-10",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Tashkent Declaration",
+    "displayDescription": "India and Pakistan agree to restore relations after the war.",
+    "modelTags": [
+      "tashkent",
+      "pakistan",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-nanda-1966-transition",
+    "countryId": "ind",
+    "termId": "in-nanda-1966",
+    "date": "1966-01-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Interim transition",
+    "displayDescription": "Nanda again becomes acting prime minister after Shastri death.",
+    "modelTags": [
+      "interim",
+      "shastri",
+      "transition"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-nanda-1966-government",
+    "countryId": "ind",
+    "termId": "in-nanda-1966",
+    "date": "1966-01-20",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Caretaker government",
+    "displayDescription": "The caretaker government manages the leadership transition.",
+    "modelTags": [
+      "caretaker",
+      "continuity",
+      "government"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-indira-green",
+    "countryId": "ind",
+    "termId": "in-indira-1966",
+    "date": "1966-06-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Green Revolution expansion",
+    "displayDescription": "The Green Revolution expands across northern India.",
+    "modelTags": [
+      "green-revolution",
+      "agriculture",
+      "growth"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-indira-banks",
+    "countryId": "ind",
+    "termId": "in-indira-1966",
+    "date": "1969-07-19",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Bank nationalization",
+    "displayDescription": "Major private banks are nationalized.",
+    "modelTags": [
+      "nationalization",
+      "banks",
+      "state"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-indira-1971",
+    "countryId": "ind",
+    "termId": "in-indira-1966",
+    "date": "1971-12-03",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "1971 war",
+    "displayDescription": "India intervenes in the Bangladesh liberation war and defeats Pakistan.",
+    "modelTags": [
+      "bangladesh",
+      "pakistan",
+      "war"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-indira-emergency",
+    "countryId": "ind",
+    "termId": "in-indira-1966",
+    "date": "1975-06-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Emergency",
+    "displayDescription": "A national emergency suspends civil liberties and centralizes power.",
+    "modelTags": [
+      "emergency",
+      "civil-liberties",
+      "authoritarianism"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-desai-emergency",
+    "countryId": "ind",
+    "termId": "in-desai-1977",
+    "date": "1977-03-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "End of Emergency",
+    "displayDescription": "The Janata government restores democratic politics after the Emergency.",
+    "modelTags": [
+      "democracy",
+      "emergency",
+      "election"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-desai-coalition",
+    "countryId": "ind",
+    "termId": "in-desai-1977",
+    "date": "1978-01-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Janata government",
+    "displayDescription": "A broad anti-Congress coalition pursues political reform.",
+    "modelTags": [
+      "coalition",
+      "janata",
+      "reform"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-desai-economy",
+    "countryId": "ind",
+    "termId": "in-desai-1977",
+    "date": "1977-06-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic policy",
+    "displayDescription": "The government shifts toward rural development and small industry.",
+    "modelTags": [
+      "rural",
+      "industry",
+      "economy"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-charan-coalition",
+    "countryId": "ind",
+    "termId": "in-charan-1979",
+    "date": "1979-07-28",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Coalition government",
+    "displayDescription": "A short-lived coalition takes office amid defections.",
+    "modelTags": [
+      "coalition",
+      "defections",
+      "instability"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-charan-economy",
+    "countryId": "ind",
+    "termId": "in-charan-1979",
+    "date": "1979-12-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic pressure",
+    "displayDescription": "Inflation and fiscal pressure constrain the government.",
+    "modelTags": [
+      "inflation",
+      "fiscal",
+      "economy"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-indira-1980-liberal",
+    "countryId": "ind",
+    "termId": "in-indira-1980",
+    "date": "1980-07-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic liberalization",
+    "displayDescription": "The government begins limited deregulation and import liberalization.",
+    "modelTags": [
+      "liberalization",
+      "deregulation",
+      "economy"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-indira-bluestar",
+    "countryId": "ind",
+    "termId": "in-indira-1980",
+    "date": "1984-06-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Operation Blue Star",
+    "displayDescription": "A military operation at the Golden Temple deepens the Punjab crisis.",
+    "modelTags": [
+      "punjab",
+      "military",
+      "crisis"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-indira-assassination",
+    "countryId": "ind",
+    "termId": "in-indira-1980",
+    "date": "1984-10-31",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Assassination",
+    "displayDescription": "Indira Gandhi is assassinated by her bodyguards.",
+    "modelTags": [
+      "assassination",
+      "punjab",
+      "transition"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-rajiv-telecom",
+    "countryId": "ind",
+    "termId": "in-rajiv-1984",
+    "date": "1986-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Telecom and computer revolution",
+    "displayDescription": "Telecommunications and computer policy expand across India.",
+    "modelTags": [
+      "telecom",
+      "computers",
+      "modernization"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-rajiv-punjab",
+    "countryId": "ind",
+    "termId": "in-rajiv-1984",
+    "date": "1985-07-24",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Punjab Accord",
+    "displayDescription": "The government and Sikh leaders reach a Punjab settlement.",
+    "modelTags": [
+      "punjab",
+      "accord",
+      "federalism"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-rajiv-bofors",
+    "countryId": "ind",
+    "termId": "in-rajiv-1984",
+    "date": "1987-04-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Bofors scandal",
+    "displayDescription": "A defence procurement scandal damages the government.",
+    "modelTags": [
+      "bofors",
+      "scandal",
+      "defence"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-vp-mandal",
+    "countryId": "ind",
+    "termId": "in-vp-singh-1989",
+    "date": "1990-08-07",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Mandal Commission",
+    "displayDescription": "The government implements reservations for socially and educationally backward classes.",
+    "modelTags": [
+      "mandal",
+      "reservations",
+      "society"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-vp-gulf",
+    "countryId": "ind",
+    "termId": "in-vp-singh-1989",
+    "date": "1990-08-02",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Gulf crisis",
+    "displayDescription": "The Gulf crisis triggers the evacuation of Indian workers from Kuwait.",
+    "modelTags": [
+      "gulf-war",
+      "kuwait",
+      "migration"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-vp-coalition",
+    "countryId": "ind",
+    "termId": "in-vp-singh-1989",
+    "date": "1990-11-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Coalition collapse",
+    "displayDescription": "The National Front government loses its parliamentary majority.",
+    "modelTags": [
+      "coalition",
+      "majority",
+      "collapse"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-chandra-gulf",
+    "countryId": "ind",
+    "termId": "in-chandra-1990",
+    "date": "1990-08-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Gulf War",
+    "displayDescription": "The government manages the Gulf War evacuation and oil shock.",
+    "modelTags": [
+      "gulf-war",
+      "oil",
+      "evacuation"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-chandra-crisis",
+    "countryId": "ind",
+    "termId": "in-chandra-1990",
+    "date": "1991-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Balance-of-payments crisis",
+    "displayDescription": "Foreign reserves fall to a critical level.",
+    "modelTags": [
+      "balance-of-payments",
+      "reserves",
+      "crisis"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-rao-liberal",
+    "countryId": "ind",
+    "termId": "in-rao-1991",
+    "date": "1991-07-24",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic liberalization",
+    "displayDescription": "India begins major market reforms and opens the economy.",
+    "modelTags": [
+      "liberalization",
+      "market",
+      "reform"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-rao-babri",
+    "countryId": "ind",
+    "termId": "in-rao-1991",
+    "date": "1992-12-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Babri Masjid demolition",
+    "displayDescription": "The demolition triggers communal violence and political crisis.",
+    "modelTags": [
+      "babri",
+      "communalism",
+      "crisis"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-rao-lookeast",
+    "countryId": "ind",
+    "termId": "in-rao-1991",
+    "date": "1992-01-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Look East policy",
+    "displayDescription": "India deepens engagement with Southeast Asia.",
+    "modelTags": [
+      "look-east",
+      "asia",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-vajpayee-1996-government",
+    "countryId": "ind",
+    "termId": "in-vajpayee-1996",
+    "date": "1996-05-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "BJP-led government",
+    "displayDescription": "A short BJP-led government takes office.",
+    "modelTags": [
+      "bjp",
+      "coalition",
+      "government"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-vajpayee-1996-exit",
+    "countryId": "ind",
+    "termId": "in-vajpayee-1996",
+    "date": "1996-06-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Government resignation",
+    "displayDescription": "The government resigns after failing to secure a parliamentary majority.",
+    "modelTags": [
+      "resignation",
+      "majority",
+      "politics"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-gowda-coalition",
+    "countryId": "ind",
+    "termId": "in-gowda-1996",
+    "date": "1996-06-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "United Front",
+    "displayDescription": "A United Front coalition forms a government.",
+    "modelTags": [
+      "coalition",
+      "united-front",
+      "politics"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-gowda-reform",
+    "countryId": "ind",
+    "termId": "in-gowda-1996",
+    "date": "1996-09-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic reform",
+    "displayDescription": "The government continues market-oriented reforms.",
+    "modelTags": [
+      "reform",
+      "market",
+      "economy"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-gujral-doctrine",
+    "countryId": "ind",
+    "termId": "in-gujral-1997",
+    "date": "1997-09-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Gujral Doctrine",
+    "displayDescription": "India pursues non-reciprocal cooperation with smaller South Asian neighbors.",
+    "modelTags": [
+      "gujral-doctrine",
+      "south-asia",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-gujral-coalition",
+    "countryId": "ind",
+    "termId": "in-gujral-1997",
+    "date": "1997-11-28",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Coalition crisis",
+    "displayDescription": "The United Front government faces a parliamentary crisis.",
+    "modelTags": [
+      "coalition",
+      "crisis",
+      "politics"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-vajpayee-nuclear",
+    "countryId": "ind",
+    "termId": "in-vajpayee-1998",
+    "date": "1998-05-11",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Nuclear tests",
+    "displayDescription": "India conducts nuclear tests and declares a nuclear weapons capability.",
+    "modelTags": [
+      "nuclear",
+      "tests",
+      "security"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-vajpayee-kargil",
+    "countryId": "ind",
+    "termId": "in-vajpayee-1998",
+    "date": "1999-05-03",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Kargil War",
+    "displayDescription": "India fights a limited war with Pakistan in Kargil.",
+    "modelTags": [
+      "kargil",
+      "pakistan",
+      "war"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-vajpayee-reform",
+    "countryId": "ind",
+    "termId": "in-vajpayee-1998",
+    "date": "1999-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic reform",
+    "displayDescription": "The government advances infrastructure and privatization reforms.",
+    "modelTags": [
+      "reform",
+      "infrastructure",
+      "economy"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-vajpayee-gujarat",
+    "countryId": "ind",
+    "termId": "in-vajpayee-1998",
+    "date": "2002-02-27",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Gujarat riots",
+    "displayDescription": "Communal violence in Gujarat becomes a national crisis.",
+    "modelTags": [
+      "gujarat",
+      "communalism",
+      "crisis"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-manmohan-growth",
+    "countryId": "ind",
+    "termId": "in-manmohan-2004",
+    "date": "2004-06-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "High growth",
+    "displayDescription": "India enters a period of rapid economic growth.",
+    "modelTags": [
+      "growth",
+      "economy",
+      "reform"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-manmohan-nuclear",
+    "countryId": "ind",
+    "termId": "in-manmohan-2004",
+    "date": "2008-10-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Nuclear deal",
+    "displayDescription": "The India-US civil nuclear agreement is implemented.",
+    "modelTags": [
+      "nuclear-deal",
+      "united-states",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-manmohan-mumbai",
+    "countryId": "ind",
+    "termId": "in-manmohan-2004",
+    "date": "2008-11-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Mumbai attacks",
+    "displayDescription": "Terrorist attacks in Mumbai trigger a security crisis.",
+    "modelTags": [
+      "mumbai",
+      "terrorism",
+      "security"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-manmohan-rights",
+    "countryId": "ind",
+    "termId": "in-manmohan-2004",
+    "date": "2005-08-25",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Right to Information",
+    "displayDescription": "A national right-to-information law expands transparency.",
+    "modelTags": [
+      "right-to-information",
+      "transparency",
+      "rights"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-modi-gst",
+    "countryId": "ind",
+    "termId": "in-modi-2014",
+    "date": "2017-07-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "GST",
+    "displayDescription": "A national goods and services tax replaces a fragmented indirect-tax system.",
+    "modelTags": [
+      "gst",
+      "tax",
+      "economy"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-modi-demonetization",
+    "countryId": "ind",
+    "termId": "in-modi-2014",
+    "date": "2016-11-08",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Demonetization",
+    "displayDescription": "High-value banknotes are withdrawn overnight.",
+    "modelTags": [
+      "demonetization",
+      "currency",
+      "economy"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-modi-kashmir",
+    "countryId": "ind",
+    "termId": "in-modi-2014",
+    "date": "2019-08-05",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Article 370",
+    "displayDescription": "The government revokes the special status of Jammu and Kashmir.",
+    "modelTags": [
+      "kashmir",
+      "article-370",
+      "federalism"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "in-modi-covid",
+    "countryId": "ind",
+    "termId": "in-modi-2014",
+    "date": "2020-03-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "COVID-19 lockdown",
+    "displayDescription": "A nationwide lockdown responds to the pandemic.",
+    "modelTags": [
+      "covid",
+      "lockdown",
+      "public-health"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "in-modi-digital",
+    "countryId": "ind",
+    "termId": "in-modi-2014",
+    "date": "2016-01-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Digital public infrastructure",
+    "displayDescription": "Aadhaar and digital payment systems expand rapidly.",
+    "modelTags": [
+      "digital",
+      "aadhaar",
+      "infrastructure"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "in-modi-g20",
+    "countryId": "ind",
+    "termId": "in-modi-2014",
+    "date": "2023-09-09",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "G20 New Delhi summit",
+    "displayDescription": "India hosts the G20 summit and projects global leadership.",
+    "modelTags": [
+      "g20",
+      "diplomacy",
+      "leadership"
+    ],
+    "sourceIds": [
+      "pmindia-prime-ministers",
+      "lok-sabha-pms",
+      "britannica-india-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  }
+]

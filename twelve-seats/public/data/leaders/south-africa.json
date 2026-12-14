@@ -1,0 +1,242 @@
+[
+  {
+    "id": "za-smuts-1945",
+    "countryId": "zaf",
+    "name": "Jan Smuts",
+    "office": "Prime Minister",
+    "startDate": "1945-01-01",
+    "endDate": "1948-06-04",
+    "birthDate": "1870-05-24",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "notes": "Final portion of the 1939-1948 premiership.",
+    "recordSummary": "The final phase of the Smuts wartime government, the end of World War II, and the 1948 election define the archive segment.",
+    "counterReading": "International alliance and domestic racial politics coexist.",
+    "zodiacReading": "Horse birth sign meets Rooster term sign: a neutral reading."
+  },
+  {
+    "id": "za-malan-1948",
+    "countryId": "zaf",
+    "name": "D. F. Malan",
+    "office": "Prime Minister",
+    "startDate": "1948-06-04",
+    "endDate": "1954-11-30",
+    "birthDate": "1874-05-22",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "notes": "",
+    "recordSummary": "The National Party victory and the construction of the apartheid legal system define the term.",
+    "counterReading": "Electoral change and systematic racial exclusion coexist.",
+    "zodiacReading": "Dog birth sign meets Rat term sign: a neutral reading."
+  },
+  {
+    "id": "za-strijdom-1954",
+    "countryId": "zaf",
+    "name": "J. G. Strijdom",
+    "office": "Prime Minister",
+    "startDate": "1954-11-30",
+    "endDate": "1958-08-24",
+    "birthDate": "1893-07-15",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "notes": "",
+    "recordSummary": "The removal of Coloured voters from the common roll and the consolidation of apartheid define the term.",
+    "counterReading": "Constitutional change and exclusion coexist.",
+    "zodiacReading": "Snake birth sign meets Horse term sign: a neutral reading."
+  },
+  {
+    "id": "za-verwoerd-1958",
+    "countryId": "zaf",
+    "name": "Hendrik Verwoerd",
+    "office": "Prime Minister",
+    "startDate": "1958-09-02",
+    "endDate": "1966-09-06",
+    "birthDate": "1901-09-08",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "notes": "Acting prime minister after Strijdom death before formal appointment.",
+    "recordSummary": "The Sharpeville massacre, the founding of the Republic, and the 1966 assassination define the term.",
+    "counterReading": "State formation and violent repression coexist.",
+    "zodiacReading": "Ox birth sign meets Dog term sign: a neutral reading."
+  },
+  {
+    "id": "za-vorster-1966",
+    "countryId": "zaf",
+    "name": "B. J. Vorster",
+    "office": "Prime Minister",
+    "startDate": "1966-09-13",
+    "endDate": "1978-10-02",
+    "birthDate": "1915-12-13",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "notes": "Acting prime minister after Verwoerd assassination before formal appointment.",
+    "recordSummary": "The Soweto uprising, regional intervention, and the Muldergate scandal define the term.",
+    "counterReading": "Authoritarian stability and social uprising coexist.",
+    "zodiacReading": "Rabbit birth sign meets Horse term sign: a neutral reading."
+  },
+  {
+    "id": "za-botha-1978",
+    "countryId": "zaf",
+    "name": "P. W. Botha",
+    "office": "Prime Minister",
+    "startDate": "1978-10-09",
+    "endDate": "1989-08-15",
+    "birthDate": "1916-01-12",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "notes": "Prime minister and later executive state president.",
+    "recordSummary": "The 1984 executive presidency, states of emergency, and the late-apartheid crisis define the term.",
+    "counterReading": "Constitutional reform and intensified repression coexist.",
+    "zodiacReading": "Rabbit birth sign meets Horse term sign: a neutral reading. Boundary case: rabbit under Lunar New Year; dragon under Gregorian-year convention."
+  },
+  {
+    "id": "za-de-klerk-1989",
+    "countryId": "zaf",
+    "name": "F. W. de Klerk",
+    "office": "Prime Minister",
+    "startDate": "1989-08-15",
+    "endDate": "1994-05-10",
+    "birthDate": "1936-03-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "notes": "",
+    "recordSummary": "The unbanning of the ANC, Mandela release, repeal of apartheid laws, and 1994 transition define the term.",
+    "counterReading": "Negotiated transition and political violence coexist.",
+    "zodiacReading": "Rat birth sign meets Snake term sign: a neutral reading."
+  },
+  {
+    "id": "za-mandela-1994",
+    "countryId": "zaf",
+    "name": "Nelson Mandela",
+    "office": "President",
+    "startDate": "1994-05-10",
+    "endDate": "1999-06-16",
+    "birthDate": "1918-07-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "notes": "",
+    "recordSummary": "The first democratic election, constitutional settlement, and Truth and Reconciliation Commission define the term.",
+    "counterReading": "National reconciliation and unresolved inequality coexist.",
+    "zodiacReading": "Horse birth sign meets Dog term sign: a harmony reading."
+  },
+  {
+    "id": "za-mbeki-1999",
+    "countryId": "zaf",
+    "name": "Thabo Mbeki",
+    "office": "President",
+    "startDate": "1999-06-16",
+    "endDate": "2008-09-24",
+    "birthDate": "1942-06-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "notes": "",
+    "recordSummary": "Economic growth, the HIV/AIDS controversy, and the 2008 leadership transition define the term.",
+    "counterReading": "Development and public-health controversy coexist.",
+    "zodiacReading": "Horse birth sign meets Rabbit term sign: a neutral reading."
+  },
+  {
+    "id": "za-motlanthe-2008",
+    "countryId": "zaf",
+    "name": "Kgalema Motlanthe",
+    "office": "Interim President",
+    "startDate": "2008-09-25",
+    "endDate": "2009-05-09",
+    "birthDate": "1949-07-19",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "notes": "Interim president.",
+    "recordSummary": "A short caretaker presidency manages the transition after Mbeki resignation.",
+    "counterReading": "The term is brief but stabilizes the democratic succession.",
+    "zodiacReading": "Ox birth sign meets Rat term sign: a harmony reading."
+  },
+  {
+    "id": "za-zuma-2009",
+    "countryId": "zaf",
+    "name": "Jacob Zuma",
+    "office": "President",
+    "startDate": "2009-05-09",
+    "endDate": "2018-02-14",
+    "birthDate": "1942-04-12",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "notes": "",
+    "recordSummary": "The 2010 World Cup, Marikana, state-capture allegations, and the 2018 resignation define the term.",
+    "counterReading": "National celebration and institutional crisis coexist.",
+    "zodiacReading": "Horse birth sign meets Ox term sign: a clash reading."
+  },
+  {
+    "id": "za-ramaphosa-2018",
+    "countryId": "zaf",
+    "name": "Cyril Ramaphosa",
+    "office": "President",
+    "startDate": "2018-02-15",
+    "endDate": null,
+    "birthDate": "1952-11-17",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "south-africa-presidency",
+      "south-africa-government",
+      "britannica-south-africa-leaders"
+    ],
+    "notes": "",
+    "recordSummary": "The transition from Zuma, the COVID-19 pandemic, the 2021 unrest, and the 2024 coalition government define the current term.",
+    "counterReading": "The current term is in progress; its record is too recent for a stable retrospective reading.",
+    "zodiacReading": "Dragon birth sign meets Dog term sign: a clash reading."
+  }
+]

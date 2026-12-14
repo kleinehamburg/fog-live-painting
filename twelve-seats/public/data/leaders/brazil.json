@@ -1,0 +1,522 @@
+[
+  {
+    "id": "br-vargas-1945",
+    "countryId": "bra",
+    "name": "Getúlio Vargas",
+    "office": "President",
+    "startDate": "1945-01-01",
+    "endDate": "1945-10-29",
+    "birthDate": "1882-04-19",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "Final months of the Estado Novo before the 1945 coup.",
+    "recordSummary": "The final months of the Estado Novo, wartime diplomacy, and the transition toward the 1946 democratic order define the archive segment.",
+    "counterReading": "The term begins as an authoritarian regime and ends with a coup, showing how a single leader can occupy sharply different political moments.",
+    "zodiacReading": "Horse birth sign meets Rooster term sign: a neutral reading."
+  },
+  {
+    "id": "br-linhares-1945",
+    "countryId": "bra",
+    "name": "José Linhares",
+    "office": "Acting President",
+    "startDate": "1945-10-29",
+    "endDate": "1946-01-31",
+    "birthDate": "1886-01-28",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "Acting president after the fall of Vargas.",
+    "recordSummary": "An acting presidency manages the 1945 transition, the constituent election, and the return to civilian rule.",
+    "counterReading": "The term is short but foundational for the democratic transition.",
+    "zodiacReading": "Rooster birth sign meets Rooster term sign: a mixed reading. Boundary case: rooster under Lunar New Year; dog under Gregorian-year convention."
+  },
+  {
+    "id": "br-dutra-1946",
+    "countryId": "bra",
+    "name": "Eurico Gaspar Dutra",
+    "office": "President",
+    "startDate": "1946-01-31",
+    "endDate": "1951-01-31",
+    "birthDate": "1883-05-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The 1946 Constitution, postwar alignment, import-substitution industrialization, and the 1950 World Cup define the term.",
+    "counterReading": "Constitutional consolidation and Cold War alignment coexist with uneven social development.",
+    "zodiacReading": "Goat birth sign meets Dog term sign: a neutral reading."
+  },
+  {
+    "id": "br-vargas-1951",
+    "countryId": "bra",
+    "name": "Getúlio Vargas",
+    "office": "President",
+    "startDate": "1951-01-31",
+    "endDate": "1954-08-24",
+    "birthDate": "1882-04-19",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Nationalist industrialization, Petrobras, labour politics, and the 1954 crisis define the elected Vargas government.",
+    "counterReading": "Economic nationalism and political polarization culminate in a presidential suicide and national shock.",
+    "zodiacReading": "Horse birth sign meets Rabbit term sign: a neutral reading."
+  },
+  {
+    "id": "br-cafe-filho-1954",
+    "countryId": "bra",
+    "name": "Café Filho",
+    "office": "President",
+    "startDate": "1954-08-24",
+    "endDate": "1955-11-08",
+    "birthDate": "1899-02-03",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The Café Filho government manages the succession after Vargas and the polarized 1955 election.",
+    "counterReading": "The term is dominated by transition and institutional uncertainty.",
+    "zodiacReading": "Dog birth sign meets Horse term sign: a harmony reading. Boundary case: dog under Lunar New Year; pig under Gregorian-year convention."
+  },
+  {
+    "id": "br-luz-1955",
+    "countryId": "bra",
+    "name": "Carlos Luz",
+    "office": "Acting President",
+    "startDate": "1955-11-08",
+    "endDate": "1955-11-11",
+    "birthDate": "1894-08-04",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "Acting president during the 1955 succession crisis.",
+    "recordSummary": "An acting presidency lasts only days during a military-backed constitutional crisis.",
+    "counterReading": "The term is too brief for a stable retrospective reading.",
+    "zodiacReading": "Horse birth sign meets Goat term sign: a harmony reading."
+  },
+  {
+    "id": "br-ramos-1955",
+    "countryId": "bra",
+    "name": "Nereu Ramos",
+    "office": "Acting President",
+    "startDate": "1955-11-11",
+    "endDate": "1956-01-31",
+    "birthDate": "1888-09-03",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "Acting president after Carlos Luz was deposed.",
+    "recordSummary": "A caretaker presidency preserves constitutional continuity until Juscelino Kubitschek takes office.",
+    "counterReading": "The term is brief but stabilizes the transfer of power.",
+    "zodiacReading": "Rat birth sign meets Goat term sign: a clash reading."
+  },
+  {
+    "id": "br-kubitschek-1956",
+    "countryId": "bra",
+    "name": "Juscelino Kubitschek",
+    "office": "President",
+    "startDate": "1956-01-31",
+    "endDate": "1961-01-31",
+    "birthDate": "1902-09-12",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Brasília, the automobile industry, and the national development plan define a period of accelerated modernization.",
+    "counterReading": "Developmentalism and public debt coexist, complicating a purely harmonious reading.",
+    "zodiacReading": "Tiger birth sign meets Monkey term sign: a clash reading."
+  },
+  {
+    "id": "br-quadros-1961",
+    "countryId": "bra",
+    "name": "Jânio Quadros",
+    "office": "President",
+    "startDate": "1961-01-31",
+    "endDate": "1961-08-25",
+    "birthDate": "1917-01-25",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "An independent foreign policy, moralizing rhetoric, and a sudden resignation define the term.",
+    "counterReading": "The short presidency creates a major institutional crisis.",
+    "zodiacReading": "Snake birth sign meets Ox term sign: a harmony reading."
+  },
+  {
+    "id": "br-mazzilli-1961",
+    "countryId": "bra",
+    "name": "Ranieri Mazzilli",
+    "office": "Acting President",
+    "startDate": "1961-08-25",
+    "endDate": "1961-09-07",
+    "birthDate": "1910-04-27",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "Acting president between Quadros and Goulart.",
+    "recordSummary": "An acting presidency manages the immediate aftermath of Jânio Quadros resignation.",
+    "counterReading": "The term is too brief for a stable retrospective reading.",
+    "zodiacReading": "Dog birth sign meets Ox term sign: a neutral reading."
+  },
+  {
+    "id": "br-goulart-1961",
+    "countryId": "bra",
+    "name": "João Goulart",
+    "office": "President",
+    "startDate": "1961-09-07",
+    "endDate": "1964-04-02",
+    "birthDate": "1919-03-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "Presidential powers were reduced under the 1961 parliamentary system and restored after the 1963 plebiscite.",
+    "recordSummary": "A parliamentary compromise, the 1963 plebiscite, social reforms, and the 1964 coup define the term.",
+    "counterReading": "Reformist ambition and institutional confrontation culminate in military intervention.",
+    "zodiacReading": "Goat birth sign meets Ox term sign: a clash reading."
+  },
+  {
+    "id": "br-mazzilli-1964",
+    "countryId": "bra",
+    "name": "Ranieri Mazzilli",
+    "office": "Acting President",
+    "startDate": "1964-04-02",
+    "endDate": "1964-04-15",
+    "birthDate": "1910-04-27",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "Acting president between Goulart and Castelo Branco.",
+    "recordSummary": "A second acting presidency bridges the 1964 coup and the installation of the military government.",
+    "counterReading": "The term is a short constitutional passage into authoritarian rule.",
+    "zodiacReading": "Dog birth sign meets Dragon term sign: a clash reading."
+  },
+  {
+    "id": "br-castelo-branco-1964",
+    "countryId": "bra",
+    "name": "Humberto Castelo Branco",
+    "office": "President",
+    "startDate": "1964-04-15",
+    "endDate": "1967-03-15",
+    "birthDate": "1897-09-20",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The first military government institutionalizes authoritarian rule through institutional acts and a new constitution.",
+    "counterReading": "Economic stabilization and political repression coexist.",
+    "zodiacReading": "Rooster birth sign meets Dragon term sign: a harmony reading."
+  },
+  {
+    "id": "br-costa-silva-1967",
+    "countryId": "bra",
+    "name": "Artur da Costa e Silva",
+    "office": "President",
+    "startDate": "1967-03-15",
+    "endDate": "1969-08-31",
+    "birthDate": "1899-10-03",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "A three-member military junta governed after Costa e Silva was incapacitated; it is documented as an institutional interregnum rather than a zodiac term.",
+    "recordSummary": "The 1967 Constitution and Institutional Act No. 5 define the hardening of the military regime.",
+    "counterReading": "Economic growth and severe political repression coexist.",
+    "zodiacReading": "Pig birth sign meets Goat term sign: a harmony reading."
+  },
+  {
+    "id": "br-medici-1969",
+    "countryId": "bra",
+    "name": "Emílio Garrastazu Médici",
+    "office": "President",
+    "startDate": "1969-10-30",
+    "endDate": "1974-03-15",
+    "birthDate": "1905-12-04",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "A military junta served between Costa e Silva and Médici.",
+    "recordSummary": "The Brazilian Miracle, the 1970 World Cup, and the most repressive phase of the military regime define the term.",
+    "counterReading": "National celebration and authoritarian repression coexist.",
+    "zodiacReading": "Snake birth sign meets Rooster term sign: a harmony reading."
+  },
+  {
+    "id": "br-geisel-1974",
+    "countryId": "bra",
+    "name": "Ernesto Geisel",
+    "office": "President",
+    "startDate": "1974-03-15",
+    "endDate": "1979-03-15",
+    "birthDate": "1907-08-03",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The oil shock, the nuclear agreement with West Germany, and the beginning of political distensão define the term.",
+    "counterReading": "Economic strain and gradual political opening coexist.",
+    "zodiacReading": "Goat birth sign meets Tiger term sign: a neutral reading."
+  },
+  {
+    "id": "br-figueiredo-1979",
+    "countryId": "bra",
+    "name": "João Figueiredo",
+    "office": "President",
+    "startDate": "1979-03-15",
+    "endDate": "1985-03-15",
+    "birthDate": "1918-01-15",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The amnesty law, the Diretas Já campaign, and the transition from military rule define the term.",
+    "counterReading": "Authoritarian continuity and democratic mobilization coexist.",
+    "zodiacReading": "Snake birth sign meets Goat term sign: a neutral reading. Boundary case: snake under Lunar New Year; horse under Gregorian-year convention."
+  },
+  {
+    "id": "br-sarney-1985",
+    "countryId": "bra",
+    "name": "José Sarney",
+    "office": "President",
+    "startDate": "1985-03-15",
+    "endDate": "1990-03-15",
+    "birthDate": "1930-04-24",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "Vice president who became acting president during Tancredo Neves's illness and president after his death.",
+    "recordSummary": "The 1988 Constitution, the Cruzado Plan, and the first direct presidential election since 1960 define the term.",
+    "counterReading": "Democratic consolidation and chronic inflation coexist.",
+    "zodiacReading": "Horse birth sign meets Ox term sign: a clash reading."
+  },
+  {
+    "id": "br-collor-1990",
+    "countryId": "bra",
+    "name": "Fernando Collor",
+    "office": "President",
+    "startDate": "1990-03-15",
+    "endDate": "1992-12-29",
+    "birthDate": "1949-08-12",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Market opening, the Plano Collor asset freeze, and impeachment define the term.",
+    "counterReading": "Modernization rhetoric and institutional rupture coexist.",
+    "zodiacReading": "Ox birth sign meets Horse term sign: a clash reading."
+  },
+  {
+    "id": "br-itamar-1992",
+    "countryId": "bra",
+    "name": "Itamar Franco",
+    "office": "President",
+    "startDate": "1992-12-29",
+    "endDate": "1995-01-01",
+    "birthDate": "1930-06-28",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The 1993 republic plebiscite and the Real Plan define the term.",
+    "counterReading": "Political stabilization and economic transformation advance together.",
+    "zodiacReading": "Horse birth sign meets Monkey term sign: a neutral reading."
+  },
+  {
+    "id": "br-fhc-1995",
+    "countryId": "bra",
+    "name": "Fernando Henrique Cardoso",
+    "office": "President",
+    "startDate": "1995-01-01",
+    "endDate": "2003-01-01",
+    "birthDate": "1931-06-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The Real Plan consolidation, privatization, social programs, and the 2002 transition define the term.",
+    "counterReading": "Macroeconomic stabilization and social inequality remain in tension.",
+    "zodiacReading": "Goat birth sign meets Pig term sign: a harmony reading."
+  },
+  {
+    "id": "br-lula-2003",
+    "countryId": "bra",
+    "name": "Luiz Inácio Lula da Silva",
+    "office": "President",
+    "startDate": "2003-01-01",
+    "endDate": "2011-01-01",
+    "birthDate": "1945-10-27",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Bolsa Família, commodity-driven growth, the pre-salt discoveries, and the 2010 transition define the term.",
+    "counterReading": "Social inclusion and global commodity dependence coexist.",
+    "zodiacReading": "Rooster birth sign meets Goat term sign: a neutral reading."
+  },
+  {
+    "id": "br-rousseff-2011",
+    "countryId": "bra",
+    "name": "Dilma Rousseff",
+    "office": "President",
+    "startDate": "2011-01-01",
+    "endDate": "2016-08-31",
+    "birthDate": "1947-12-14",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The 2013 protests, the 2014 World Cup, the Petrobras crisis, and impeachment define the term.",
+    "counterReading": "Social investment and political-economic crisis coexist.",
+    "zodiacReading": "Pig birth sign meets Rabbit term sign: a harmony reading."
+  },
+  {
+    "id": "br-temer-2016",
+    "countryId": "bra",
+    "name": "Michel Temer",
+    "office": "President",
+    "startDate": "2016-08-31",
+    "endDate": "2019-01-01",
+    "birthDate": "1940-09-23",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The labour reform, fiscal ceiling, and corruption investigations define the term.",
+    "counterReading": "Institutional continuity and legitimacy disputes coexist.",
+    "zodiacReading": "Dragon birth sign meets Monkey term sign: a harmony reading."
+  },
+  {
+    "id": "br-bolsonaro-2019",
+    "countryId": "bra",
+    "name": "Jair Bolsonaro",
+    "office": "President",
+    "startDate": "2019-01-01",
+    "endDate": "2023-01-01",
+    "birthDate": "1955-03-21",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The COVID-19 pandemic, Amazon fires, institutional conflict, and the 2022 election define the term.",
+    "counterReading": "Public-health crisis and democratic stress coexist.",
+    "zodiacReading": "Goat birth sign meets Pig term sign: a harmony reading."
+  },
+  {
+    "id": "br-lula-2023",
+    "countryId": "bra",
+    "name": "Luiz Inácio Lula da Silva",
+    "office": "President",
+    "startDate": "2023-01-01",
+    "endDate": null,
+    "birthDate": "1945-10-27",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The 8 January attacks, Amazon policy, social programs, and the 2024 G20 summit define the opening of the current term.",
+    "counterReading": "The current term is in progress; its record is too recent for a stable retrospective reading.",
+    "zodiacReading": "Rooster birth sign meets Rabbit term sign: a clash reading."
+  }
+]

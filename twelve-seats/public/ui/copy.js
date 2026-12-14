@@ -1,0 +1,23 @@
+export const COPY = Object.freeze({
+  title: 'THE TWELVE SEATS',
+  subtitle: 'A ZODIAC ARCHIVE OF WORLD LEADERS',
+  disclaimer: 'An artistic inference, not a political forecast.',
+  landingQuestion: 'Would you let the zodiac explain world politics?',
+  startBlindTest: 'BEGIN THE BLIND TEST',
+  openDossier: 'OPEN THE DOSSIER',
+  openAudit: 'OPEN THE AUDIT',
+  archivePending: 'ARCHIVE PENDING',
+  archiveUnavailable: 'ARCHIVE UNAVAILABLE',
+  viewDossier: 'VIEW DOSSIER',
+  birthSign: 'BIRTH SIGN',
+  termSign: 'TERM SIGN',
+  boundaryCase: 'BOUNDARY CASE',
+  evidence: 'EVIDENCE',
+  counterReading: 'COUNTER-READING',
+  hindsightOracle: 'HINDSIGHT ORACLE',
+  blindOracle: 'BLIND ORACLE',
+  randomBaseline: 'RANDOM BASELINE',
+  artisticForecast: 'ARTISTIC FORECAST',
+  sourceUncertain: 'SOURCE UNCERTAIN',
+  archiveOffline: 'ARCHIVE OFFLINE'
+});

@@ -1,0 +1,1306 @@
+[
+  {
+    "id": "us-truman-marshall-plan",
+    "countryId": "usa",
+    "termId": "us-truman-1945",
+    "date": "1948-04-03",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Marshall Plan",
+    "displayDescription": "Large-scale reconstruction aid shapes the postwar alliance system.",
+    "modelTags": [
+      "marshall-plan",
+      "reconstruction",
+      "alliance"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-truman-berlin-airlift",
+    "countryId": "usa",
+    "termId": "us-truman-1945",
+    "date": "1948-06-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Berlin Airlift",
+    "displayDescription": "A sustained air supply operation defines early Cold War resolve.",
+    "modelTags": [
+      "berlin-airlift",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-truman-korean-war",
+    "countryId": "usa",
+    "termId": "us-truman-1945",
+    "date": "1950-06-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Korean War",
+    "displayDescription": "A major military conflict dominates the later Truman term.",
+    "modelTags": [
+      "korean-war",
+      "conflict"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-truman-fair-deal",
+    "countryId": "usa",
+    "termId": "us-truman-1945",
+    "date": "1949-01-05",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Fair Deal",
+    "displayDescription": "Domestic reform proposals produce a mixed legislative record.",
+    "modelTags": [
+      "domestic-policy",
+      "welfare"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-eisenhower-interstate",
+    "countryId": "usa",
+    "termId": "us-eisenhower-1953",
+    "date": "1956-06-29",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Interstate Highway System",
+    "displayDescription": "A national infrastructure program reshapes mobility and growth.",
+    "modelTags": [
+      "infrastructure",
+      "mobility"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-eisenhower-suez",
+    "countryId": "usa",
+    "termId": "us-eisenhower-1953",
+    "date": "1956-10-29",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Suez Crisis",
+    "displayDescription": "A Middle East crisis tests alliance management and Cold War strategy.",
+    "modelTags": [
+      "suez",
+      "cold-war",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-eisenhower-civil-rights",
+    "countryId": "usa",
+    "termId": "us-eisenhower-1953",
+    "date": "1957-09-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Civil Rights Act of 1957",
+    "displayDescription": "Federal civil rights legislation advances amid continued resistance.",
+    "modelTags": [
+      "civil-rights",
+      "legislation"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-eisenhower-sputnik",
+    "countryId": "usa",
+    "termId": "us-eisenhower-1953",
+    "date": "1957-10-04",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Sputnik shock",
+    "displayDescription": "A Soviet satellite launch intensifies the space race.",
+    "modelTags": [
+      "space-race",
+      "technology"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-kennedy-peace-corps",
+    "countryId": "usa",
+    "termId": "us-kennedy-1961",
+    "date": "1961-03-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Peace Corps",
+    "displayDescription": "A new volunteer program expands international development engagement.",
+    "modelTags": [
+      "peace-corps",
+      "development"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-kennedy-cuban-missile",
+    "countryId": "usa",
+    "termId": "us-kennedy-1961",
+    "date": "1962-10-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Cuban Missile Crisis",
+    "displayDescription": "A nuclear confrontation brings the Cold War close to escalation.",
+    "modelTags": [
+      "cuban-missile-crisis",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-kennedy-moon",
+    "countryId": "usa",
+    "termId": "us-kennedy-1961",
+    "date": "1962-09-12",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Moon speech",
+    "displayDescription": "A public commitment to lunar exploration raises technological ambition.",
+    "modelTags": [
+      "space-race",
+      "technology"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-kennedy-civil-rights",
+    "countryId": "usa",
+    "termId": "us-kennedy-1961",
+    "date": "1963-06-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Civil rights address",
+    "displayDescription": "A presidential address reframes civil rights as a national issue.",
+    "modelTags": [
+      "civil-rights",
+      "reform"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-johnson-civil-rights",
+    "countryId": "usa",
+    "termId": "us-johnson-1963",
+    "date": "1964-07-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Civil Rights Act of 1964",
+    "displayDescription": "Landmark legislation transforms the legal landscape of American society.",
+    "modelTags": [
+      "civil-rights",
+      "legislation"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-johnson-great-society",
+    "countryId": "usa",
+    "termId": "us-johnson-1963",
+    "date": "1965-01-04",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Great Society",
+    "displayDescription": "A broad domestic reform agenda expands social programs.",
+    "modelTags": [
+      "great-society",
+      "welfare"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-johnson-vietnam",
+    "countryId": "usa",
+    "termId": "us-johnson-1963",
+    "date": "1965-03-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Vietnam escalation",
+    "displayDescription": "A major troop deployment deepens an unpopular war.",
+    "modelTags": [
+      "vietnam",
+      "war"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-johnson-medicare",
+    "countryId": "usa",
+    "termId": "us-johnson-1963",
+    "date": "1965-07-30",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Medicare",
+    "displayDescription": "A national health insurance program for older adults is established.",
+    "modelTags": [
+      "medicare",
+      "welfare"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-nixon-pre-cold-war",
+    "countryId": "usa",
+    "termId": "us-nixon-1969",
+    "date": "1968-11-05",
+    "phase": "pre-term",
+    "axis": "influence",
+    "displayTitle": "Cold War stalemate",
+    "displayDescription": "The superpower rivalry remains unresolved as the new administration begins.",
+    "modelTags": [
+      "cold-war",
+      "stalemate"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-nixon-pre-tet",
+    "countryId": "usa",
+    "termId": "us-nixon-1969",
+    "date": "1968-01-30",
+    "phase": "pre-term",
+    "axis": "stability",
+    "displayTitle": "Tet Offensive",
+    "displayDescription": "The Vietnam War intensifies public doubt and domestic unrest.",
+    "modelTags": [
+      "war",
+      "vietnam",
+      "domestic-unrest"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-nixon-pre-civil-rights",
+    "countryId": "usa",
+    "termId": "us-nixon-1969",
+    "date": "1968-04-04",
+    "phase": "pre-term",
+    "axis": "stability",
+    "displayTitle": "Civil rights unrest",
+    "displayDescription": "Urban unrest and political violence shape the incoming term.",
+    "modelTags": [
+      "civil-rights",
+      "unrest"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-nixon-moon",
+    "countryId": "usa",
+    "termId": "us-nixon-1969",
+    "date": "1969-07-20",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Moon landing",
+    "displayDescription": "The Apollo 11 landing becomes a global symbol of technological prestige.",
+    "modelTags": [
+      "space-race",
+      "technology",
+      "prestige"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-nixon-china",
+    "countryId": "usa",
+    "termId": "us-nixon-1969",
+    "date": "1972-02-21",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Opening to China",
+    "displayDescription": "A presidential visit begins a strategic opening to the People's Republic of China.",
+    "modelTags": [
+      "diplomatic-opening",
+      "china",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "britannica-nixon"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-nixon-paris",
+    "countryId": "usa",
+    "termId": "us-nixon-1969",
+    "date": "1973-01-27",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Paris Peace Accords",
+    "displayDescription": "A ceasefire agreement ends direct US combat involvement in Vietnam.",
+    "modelTags": [
+      "war-ending",
+      "vietnam",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-nixon-oil",
+    "countryId": "usa",
+    "termId": "us-nixon-1969",
+    "date": "1973-10-17",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Oil crisis",
+    "displayDescription": "An oil embargo contributes to inflation and energy insecurity.",
+    "modelTags": [
+      "energy-crisis",
+      "inflation"
+    ],
+    "sourceIds": [
+      "miller-center-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-nixon-watergate",
+    "countryId": "usa",
+    "termId": "us-nixon-1969",
+    "date": "1974-08-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Watergate resignation",
+    "displayDescription": "The constitutional crisis ends with the president's resignation.",
+    "modelTags": [
+      "constitutional-crisis",
+      "resignation"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "britannica-nixon"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-ford-recession",
+    "countryId": "usa",
+    "termId": "us-ford-1974",
+    "date": "1974-11-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Recession and inflation",
+    "displayDescription": "Stagflation and unemployment shape the transition from Nixon to Ford.",
+    "modelTags": [
+      "recession",
+      "inflation",
+      "economy"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-ford-pardon",
+    "countryId": "usa",
+    "termId": "us-ford-1974",
+    "date": "1974-09-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Nixon pardon",
+    "displayDescription": "The pardon closes one constitutional crisis while deepening public distrust.",
+    "modelTags": [
+      "pardon",
+      "constitutional-crisis",
+      "trust"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-ford-helsinki",
+    "countryId": "usa",
+    "termId": "us-ford-1974",
+    "date": "1975-08-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Helsinki Accords",
+    "displayDescription": "A multilateral agreement advances d\u00e9tente and human-rights commitments.",
+    "modelTags": [
+      "helsinki",
+      "detente",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-ford-saigon",
+    "countryId": "usa",
+    "termId": "us-ford-1974",
+    "date": "1975-04-30",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Fall of Saigon",
+    "displayDescription": "The end of the Vietnam War becomes a symbol of limits to American power.",
+    "modelTags": [
+      "vietnam",
+      "withdrawal",
+      "strategic-limit"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-carter-stagflation",
+    "countryId": "usa",
+    "termId": "us-carter-1977",
+    "date": "1979-06-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Energy shock and stagflation",
+    "displayDescription": "Oil-price shocks and inflation dominate the domestic economy.",
+    "modelTags": [
+      "energy-crisis",
+      "inflation",
+      "stagflation"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-carter-hostage",
+    "countryId": "usa",
+    "termId": "us-carter-1977",
+    "date": "1979-11-04",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Iran hostage crisis",
+    "displayDescription": "A prolonged hostage crisis consumes the final year of the term.",
+    "modelTags": [
+      "iran",
+      "hostage-crisis",
+      "foreign-policy"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-carter-camp-david",
+    "countryId": "usa",
+    "termId": "us-carter-1977",
+    "date": "1978-09-17",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Camp David Accords",
+    "displayDescription": "Brokered negotiations produce a landmark Middle East peace framework.",
+    "modelTags": [
+      "camp-david",
+      "middle-east",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-carter-panama",
+    "countryId": "usa",
+    "termId": "us-carter-1977",
+    "date": "1978-04-18",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Panama Canal treaties",
+    "displayDescription": "The Senate approves treaties transferring control of the canal over time.",
+    "modelTags": [
+      "panama",
+      "treaty",
+      "strategic-withdrawal"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-reagan-recovery",
+    "countryId": "usa",
+    "termId": "us-reagan-1981",
+    "date": "1983-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Economic recovery",
+    "displayDescription": "Tax cuts, disinflation, and a strong recovery reshape the domestic economy.",
+    "modelTags": [
+      "tax-cuts",
+      "recovery",
+      "inflation"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-reagan-iran-contra",
+    "countryId": "usa",
+    "termId": "us-reagan-1981",
+    "date": "1986-11-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Iran-Contra affair",
+    "displayDescription": "A covert arms and funding scandal tests executive accountability.",
+    "modelTags": [
+      "iran-contra",
+      "scandal",
+      "executive-power"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-reagan-inf",
+    "countryId": "usa",
+    "termId": "us-reagan-1981",
+    "date": "1987-12-08",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "INF Treaty",
+    "displayDescription": "The United States and the Soviet Union agree to eliminate an entire missile class.",
+    "modelTags": [
+      "inf-treaty",
+      "arms-control",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-reagan-cold-war",
+    "countryId": "usa",
+    "termId": "us-reagan-1981",
+    "date": "1983-03-23",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Cold War rearmament",
+    "displayDescription": "Defense spending and confrontational rhetoric intensify the superpower rivalry.",
+    "modelTags": [
+      "cold-war",
+      "rearmament",
+      "confrontation"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-bush-recession",
+    "countryId": "usa",
+    "termId": "us-bush-1989",
+    "date": "1990-07-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Recession",
+    "displayDescription": "An economic downturn and deficit pressures weaken the domestic record.",
+    "modelTags": [
+      "recession",
+      "deficit",
+      "economy"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-bush-gulf-war",
+    "countryId": "usa",
+    "termId": "us-bush-1989",
+    "date": "1991-01-17",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Gulf War",
+    "displayDescription": "A multinational coalition reverses Iraq's invasion of Kuwait.",
+    "modelTags": [
+      "gulf-war",
+      "coalition",
+      "conflict"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-bush-nafta",
+    "countryId": "usa",
+    "termId": "us-bush-1989",
+    "date": "1992-12-17",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "NAFTA signed",
+    "displayDescription": "A North American trade agreement opens a new era of regional integration.",
+    "modelTags": [
+      "nafta",
+      "trade",
+      "regional-integration"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-bush-berlin",
+    "countryId": "usa",
+    "termId": "us-bush-1989",
+    "date": "1989-11-09",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Fall of the Berlin Wall",
+    "displayDescription": "The collapse of the East German border accelerates the end of the Cold War.",
+    "modelTags": [
+      "berlin-wall",
+      "cold-war",
+      "europe"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-clinton-boom",
+    "countryId": "usa",
+    "termId": "us-clinton-1993",
+    "date": "1999-12-31",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "1990s economic boom",
+    "displayDescription": "Strong growth and a budget surplus define the domestic economy.",
+    "modelTags": [
+      "economic-boom",
+      "surplus",
+      "technology"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-clinton-impeachment",
+    "countryId": "usa",
+    "termId": "us-clinton-1993",
+    "date": "1998-12-19",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Impeachment",
+    "displayDescription": "The House impeaches the president after an independent-counsel investigation.",
+    "modelTags": [
+      "impeachment",
+      "scandal",
+      "constitutional-crisis"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-clinton-nafta",
+    "countryId": "usa",
+    "termId": "us-clinton-1993",
+    "date": "1993-12-08",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "NAFTA implemented",
+    "displayDescription": "The trade agreement enters into force amid debate over jobs and integration.",
+    "modelTags": [
+      "nafta",
+      "trade",
+      "integration"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-clinton-kosovo",
+    "countryId": "usa",
+    "termId": "us-clinton-1993",
+    "date": "1999-03-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Kosovo intervention",
+    "displayDescription": "NATO conducts an air campaign in the Balkans without a UN ground mandate.",
+    "modelTags": [
+      "kosovo",
+      "nato",
+      "intervention"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-bush-financial-crisis",
+    "countryId": "usa",
+    "termId": "us-bush-2001",
+    "date": "2008-09-15",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Financial crisis",
+    "displayDescription": "The collapse of major financial institutions triggers a global recession.",
+    "modelTags": [
+      "financial-crisis",
+      "recession",
+      "banking"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-bush-911",
+    "countryId": "usa",
+    "termId": "us-bush-2001",
+    "date": "2001-09-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "September 11 attacks",
+    "displayDescription": "The attacks reshape security policy and launch the War on Terror.",
+    "modelTags": [
+      "september-11",
+      "security",
+      "war-on-terror"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-bush-china-wto",
+    "countryId": "usa",
+    "termId": "us-bush-2001",
+    "date": "2001-12-11",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "China's WTO accession",
+    "displayDescription": "China joins the World Trade Organization, deepening global economic integration.",
+    "modelTags": [
+      "china",
+      "wto",
+      "trade"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-bush-iraq",
+    "countryId": "usa",
+    "termId": "us-bush-2001",
+    "date": "2003-03-20",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Iraq War",
+    "displayDescription": "The invasion of Iraq becomes a defining and contested projection of American power.",
+    "modelTags": [
+      "iraq-war",
+      "intervention",
+      "coalition"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-obama-recovery",
+    "countryId": "usa",
+    "termId": "us-obama-2009",
+    "date": "2010-03-23",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Recovery and Affordable Care Act",
+    "displayDescription": "Stimulus and health-care reform shape a slow recovery from the financial crisis.",
+    "modelTags": [
+      "recovery",
+      "health-care",
+      "stimulus"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-obama-polarization",
+    "countryId": "usa",
+    "termId": "us-obama-2009",
+    "date": "2010-11-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Political polarization",
+    "displayDescription": "Partisan gridlock intensifies after the midterm elections.",
+    "modelTags": [
+      "polarization",
+      "gridlock",
+      "elections"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-obama-paris",
+    "countryId": "usa",
+    "termId": "us-obama-2009",
+    "date": "2015-12-12",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Paris Agreement",
+    "displayDescription": "A global climate agreement becomes a signature multilateral achievement.",
+    "modelTags": [
+      "paris-agreement",
+      "climate",
+      "multilateralism"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-obama-iran",
+    "countryId": "usa",
+    "termId": "us-obama-2009",
+    "date": "2015-07-14",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Iran nuclear deal",
+    "displayDescription": "A multilateral agreement constrains Iran's nuclear program in exchange for sanctions relief.",
+    "modelTags": [
+      "iran",
+      "nuclear-deal",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-trump-tax-cuts",
+    "countryId": "usa",
+    "termId": "us-trump-2017",
+    "date": "2017-12-22",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Tax cuts",
+    "displayDescription": "Major tax legislation lowers corporate rates and reshapes fiscal policy.",
+    "modelTags": [
+      "tax-cuts",
+      "fiscal-policy",
+      "economy"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-trump-jan-6",
+    "countryId": "usa",
+    "termId": "us-trump-2017",
+    "date": "2021-01-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "January 6 crisis",
+    "displayDescription": "A mob attacks the Capitol as Congress certifies the presidential election.",
+    "modelTags": [
+      "january-6",
+      "election",
+      "constitutional-crisis"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-trump-usmca",
+    "countryId": "usa",
+    "termId": "us-trump-2017",
+    "date": "2020-07-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "USMCA",
+    "displayDescription": "A revised North American trade agreement replaces NAFTA.",
+    "modelTags": [
+      "usmca",
+      "trade",
+      "north-america"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-trump-china-trade",
+    "countryId": "usa",
+    "termId": "us-trump-2017",
+    "date": "2018-07-06",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "China trade war",
+    "displayDescription": "Tariffs escalate into a broad economic and strategic confrontation.",
+    "modelTags": [
+      "china",
+      "tariffs",
+      "trade-war"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-biden-inflation",
+    "countryId": "usa",
+    "termId": "us-biden-2021",
+    "date": "2022-06-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Inflation and the IRA",
+    "displayDescription": "Inflation reaches a multi-decade high before the Inflation Reduction Act passes.",
+    "modelTags": [
+      "inflation",
+      "inflation-reduction-act",
+      "economy"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-biden-afghanistan",
+    "countryId": "usa",
+    "termId": "us-biden-2021",
+    "date": "2021-08-30",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Afghanistan withdrawal",
+    "displayDescription": "The final US withdrawal ends a twenty-year war amid a chaotic evacuation.",
+    "modelTags": [
+      "afghanistan",
+      "withdrawal",
+      "security"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "us-biden-ukraine",
+    "countryId": "usa",
+    "termId": "us-biden-2021",
+    "date": "2022-02-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Ukraine support",
+    "displayDescription": "Military and economic aid supports Ukraine after Russia's full-scale invasion.",
+    "modelTags": [
+      "ukraine",
+      "russia",
+      "security-assistance"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "us-biden-nato",
+    "countryId": "usa",
+    "termId": "us-biden-2021",
+    "date": "2022-06-29",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "NATO consolidation",
+    "displayDescription": "Finland and Sweden move toward NATO membership as the alliance expands.",
+    "modelTags": [
+      "nato",
+      "alliance",
+      "europe"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "us-trump-2025-tariffs",
+    "countryId": "usa",
+    "termId": "us-trump-2025",
+    "date": "2025-04-02",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Tariff campaign",
+    "displayDescription": "A broad tariff announcement intensifies uncertainty in global trade.",
+    "modelTags": [
+      "tariffs",
+      "trade",
+      "economy"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "medium"
+  },
+  {
+    "id": "us-trump-2025-immigration",
+    "countryId": "usa",
+    "termId": "us-trump-2025",
+    "date": "2025-01-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Immigration enforcement",
+    "displayDescription": "Executive actions expand immigration enforcement and reshape asylum policy.",
+    "modelTags": [
+      "immigration",
+      "executive-action",
+      "border"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "medium"
+  },
+  {
+    "id": "us-trump-2025-nato",
+    "countryId": "usa",
+    "termId": "us-trump-2025",
+    "date": "2025-06-25",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "NATO spending pressure",
+    "displayDescription": "Allies agree to a long-term increase in defense spending after US pressure.",
+    "modelTags": [
+      "nato",
+      "defense-spending",
+      "alliance"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "medium"
+  },
+  {
+    "id": "us-trump-2025-trade",
+    "countryId": "usa",
+    "termId": "us-trump-2025",
+    "date": "2025-05-12",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Trade negotiations",
+    "displayDescription": "Tariff threats are paired with negotiations over market access and supply chains.",
+    "modelTags": [
+      "trade",
+      "negotiation",
+      "tariffs"
+    ],
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "medium"
+  }
+]

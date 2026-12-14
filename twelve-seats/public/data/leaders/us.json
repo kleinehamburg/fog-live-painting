@@ -1,0 +1,288 @@
+[
+  {
+    "id": "us-truman-1945",
+    "countryId": "usa",
+    "name": "Harry S. Truman",
+    "office": "President",
+    "startDate": "1945-04-12",
+    "endDate": "1953-01-20",
+    "birthDate": "1884-05-08",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "notes": "Took office after Franklin D. Roosevelt.",
+    "recordSummary": "Postwar reconstruction, the Marshall Plan, the Berlin Airlift, and the Korean War define a term of institutional creation and Cold War consolidation.",
+    "zodiacReading": "Monkey birth sign meets Rooster term sign: a neutral reading, with no strong classical harmony or clash.",
+    "counterReading": "The Korean War and domestic reform battles show that the term cannot be reduced to a neutral zodiac reading."
+  },
+  {
+    "id": "us-eisenhower-1953",
+    "countryId": "usa",
+    "name": "Dwight D. Eisenhower",
+    "office": "President",
+    "startDate": "1953-01-20",
+    "endDate": "1961-01-20",
+    "birthDate": "1890-10-14",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Infrastructure, Cold War containment, civil rights legislation, and the Sputnik shock define a term of managed expansion and technological anxiety.",
+    "zodiacReading": "Tiger birth sign meets Snake term sign: a clash reading, emphasizing friction between personal ambition and the national moment.",
+    "counterReading": "The Interstate Highway System and stable postwar growth contradict a purely conflictual reading."
+  },
+  {
+    "id": "us-kennedy-1961",
+    "countryId": "usa",
+    "name": "John F. Kennedy",
+    "office": "President",
+    "startDate": "1961-01-20",
+    "endDate": "1963-11-22",
+    "birthDate": "1917-05-29",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "notes": "Term ended by assassination.",
+    "recordSummary": "The Peace Corps, the Cuban Missile Crisis, the moon commitment, and civil rights define a short term of high ambition and extreme risk.",
+    "zodiacReading": "Snake birth sign meets Ox term sign: a harmony reading through the Snake-Ox-Rooster group.",
+    "counterReading": "The Cuban Missile Crisis and the assassination show that zodiac harmony did not produce a harmonious term."
+  },
+  {
+    "id": "us-johnson-1963",
+    "countryId": "usa",
+    "name": "Lyndon B. Johnson",
+    "office": "President",
+    "startDate": "1963-11-22",
+    "endDate": "1969-01-20",
+    "birthDate": "1908-08-27",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The Great Society, the Civil Rights Act, Medicare, and Vietnam escalation define a term of domestic expansion and military rupture.",
+    "zodiacReading": "Monkey birth sign meets Rabbit term sign: a neutral reading.",
+    "counterReading": "The combination of landmark domestic reform and Vietnam escalation resists a neutral label."
+  },
+  {
+    "id": "us-nixon-1969",
+    "countryId": "usa",
+    "name": "Richard Nixon",
+    "office": "President",
+    "startDate": "1969-01-20",
+    "endDate": "1974-08-09",
+    "birthDate": "1913-01-09",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents",
+      "britannica-nixon"
+    ],
+    "notes": "Birth date falls before Lunar New Year; Birth Sign is a boundary case.",
+    "recordSummary": "Diplomatic opening, war ending, economic shock, and constitutional rupture define the term.",
+    "zodiacReading": "Boundary case: Rat-Rooster is neutral; Ox-Rooster is harmony.",
+    "counterReading": "The archive mixes diplomatic achievement with domestic rupture; no single zodiac relation accounts for the term."
+  },
+  {
+    "id": "us-ford-1974",
+    "countryId": "usa",
+    "name": "Gerald Ford",
+    "office": "President",
+    "startDate": "1974-08-09",
+    "endDate": "1977-01-20",
+    "birthDate": "1913-07-14",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "notes": "Took office after Nixon's resignation.",
+    "recordSummary": "Recession, the Nixon pardon, the Helsinki Accords, and the fall of Saigon define a short transitional term.",
+    "zodiacReading": "Ox birth sign meets Tiger term sign: a neutral reading.",
+    "counterReading": "The pardon and the fall of Saigon make the term feel more ruptural than neutral."
+  },
+  {
+    "id": "us-carter-1977",
+    "countryId": "usa",
+    "name": "Jimmy Carter",
+    "office": "President",
+    "startDate": "1977-01-20",
+    "endDate": "1981-01-20",
+    "birthDate": "1924-10-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Stagflation, the Iran hostage crisis, Camp David, and the Panama Canal treaties define a term of energy crisis and diplomatic initiative.",
+    "zodiacReading": "Rat birth sign meets Snake term sign: a neutral reading.",
+    "counterReading": "Camp David and the hostage crisis pull the record in opposite directions."
+  },
+  {
+    "id": "us-reagan-1981",
+    "countryId": "usa",
+    "name": "Ronald Reagan",
+    "office": "President",
+    "startDate": "1981-01-20",
+    "endDate": "1989-01-20",
+    "birthDate": "1911-02-06",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Tax cuts, economic recovery, the Iran-Contra affair, the INF Treaty, and Cold War rearmament define the term.",
+    "zodiacReading": "Pig birth sign meets Rooster term sign: a neutral reading.",
+    "counterReading": "The Iran-Contra affair and the INF Treaty show that one term can contain both confrontation and accommodation."
+  },
+  {
+    "id": "us-bush-1989",
+    "countryId": "usa",
+    "name": "George H. W. Bush",
+    "office": "President",
+    "startDate": "1989-01-20",
+    "endDate": "1993-01-20",
+    "birthDate": "1924-06-12",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The end of the Cold War, the Gulf War, NAFTA negotiations, and a recession define the term.",
+    "zodiacReading": "Rat birth sign meets Snake term sign: a neutral reading.",
+    "counterReading": "The collapse of the Soviet bloc and the Gulf War are too consequential to fit a neutral reading."
+  },
+  {
+    "id": "us-clinton-1993",
+    "countryId": "usa",
+    "name": "Bill Clinton",
+    "office": "President",
+    "startDate": "1993-01-20",
+    "endDate": "2001-01-20",
+    "birthDate": "1946-08-19",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "The 1990s boom, NAFTA, the Kosovo intervention, and impeachment define a term of prosperity and political conflict.",
+    "zodiacReading": "Dog birth sign meets Rooster term sign: a clash reading through the Rooster-Dog harm pair.",
+    "counterReading": "The long economic expansion contradicts a purely conflictual reading."
+  },
+  {
+    "id": "us-bush-2001",
+    "countryId": "usa",
+    "name": "George W. Bush",
+    "office": "President",
+    "startDate": "2001-01-20",
+    "endDate": "2009-01-20",
+    "birthDate": "1946-07-06",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "9/11, the Iraq War, China's WTO accession, and the 2008 financial crisis define a term of security rupture and economic shock.",
+    "zodiacReading": "Dog birth sign meets Snake term sign: a neutral reading.",
+    "counterReading": "9/11 and the financial crisis make the term anything but neutral."
+  },
+  {
+    "id": "us-obama-2009",
+    "countryId": "usa",
+    "name": "Barack Obama",
+    "office": "President",
+    "startDate": "2009-01-20",
+    "endDate": "2017-01-20",
+    "birthDate": "1961-08-04",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Economic recovery, the Affordable Care Act, the Paris Agreement, the Iran nuclear deal, and political polarization define the term.",
+    "zodiacReading": "Ox birth sign meets Ox term sign: a mixed reading through the same-sign relation.",
+    "counterReading": "The same-sign reading suggests self-reinforcement, but the record combines recovery with intense opposition."
+  },
+  {
+    "id": "us-trump-2017",
+    "countryId": "usa",
+    "name": "Donald Trump",
+    "office": "President",
+    "startDate": "2017-01-20",
+    "endDate": "2021-01-20",
+    "birthDate": "1946-06-14",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "notes": "First non-consecutive term.",
+    "recordSummary": "Tax cuts, USMCA, the China trade war, and the January 6 crisis define the term.",
+    "zodiacReading": "Dog birth sign meets Rooster term sign: a clash reading through the Rooster-Dog harm pair.",
+    "counterReading": "The tax cuts and USMCA show that the term also produced conventional policy achievements."
+  },
+  {
+    "id": "us-biden-2021",
+    "countryId": "usa",
+    "name": "Joe Biden",
+    "office": "President",
+    "startDate": "2021-01-20",
+    "endDate": "2025-01-20",
+    "birthDate": "1942-11-20",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "notes": "",
+    "recordSummary": "Pandemic recovery, inflation, the Afghanistan withdrawal, Ukraine support, and NATO consolidation define the term.",
+    "zodiacReading": "Horse birth sign meets Ox term sign: a clash reading through the Ox-Horse harm pair.",
+    "counterReading": "NATO consolidation and Ukraine support show that the term also produced durable alliance gains."
+  },
+  {
+    "id": "us-trump-2025",
+    "countryId": "usa",
+    "name": "Donald Trump",
+    "office": "President",
+    "startDate": "2025-01-20",
+    "endDate": null,
+    "birthDate": "1946-06-14",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "miller-center-presidents",
+      "whitehouse-presidents"
+    ],
+    "notes": "Second non-consecutive term, in progress.",
+    "recordSummary": "Tariffs, immigration enforcement, NATO spending pressure, and trade negotiations define the opening of the current term.",
+    "zodiacReading": "Dog birth sign meets Snake term sign: a neutral reading.",
+    "counterReading": "The current term is in progress; its record is too recent for a stable retrospective reading."
+  }
+]

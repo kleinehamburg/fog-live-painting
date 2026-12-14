@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "au-curtin-1945-victory-in-europe",
+    "countryId": "aus",
+    "termId": "au-curtin-1945",
+    "date": "1945-05-08",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Victory in Europe",
+    "displayDescription": "Australia marks the end of the war in Europe after years of mobilization.",
+    "modelTags": [
+      "wwii",
+      "victory",
+      "alliance"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-curtin-1945-death-of-john-curtin",
+    "countryId": "aus",
+    "termId": "au-curtin-1945",
+    "date": "1945-07-05",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Death of John Curtin",
+    "displayDescription": "The wartime prime minister dies in office and the nation enters a leadership transition.",
+    "modelTags": [
+      "curtin",
+      "transition",
+      "wartime"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-forde-1945-caretaker-ministry",
+    "countryId": "aus",
+    "termId": "au-forde-1945",
+    "date": "1945-07-06",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Caretaker ministry",
+    "displayDescription": "Frank Forde forms a caretaker government while Labor chooses its next leader.",
+    "modelTags": [
+      "caretaker",
+      "transition",
+      "government"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-forde-1945-chifley-ministry-begins",
+    "countryId": "aus",
+    "termId": "au-forde-1945",
+    "date": "1945-07-13",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Chifley ministry begins",
+    "displayDescription": "The caretaker interlude ends as Ben Chifley forms a new government.",
+    "modelTags": [
+      "transition",
+      "chifley",
+      "government"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-chifley-1945-postwar-immigration-program",
+    "countryId": "aus",
+    "termId": "au-chifley-1945",
+    "date": "1947-01-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Postwar immigration program",
+    "displayDescription": "Australia expands planned migration to support reconstruction and national development.",
+    "modelTags": [
+      "immigration",
+      "reconstruction",
+      "population"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-chifley-1945-coal-strike",
+    "countryId": "aus",
+    "termId": "au-chifley-1945",
+    "date": "1949-06-27",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Coal strike",
+    "displayDescription": "A national coal strike tests industrial relations and emergency governance.",
+    "modelTags": [
+      "coal",
+      "strike",
+      "industry"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-chifley-1945-snowy-mountains-scheme-begins",
+    "countryId": "aus",
+    "termId": "au-chifley-1945",
+    "date": "1949-10-17",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Snowy Mountains scheme begins",
+    "displayDescription": "Construction starts on a major hydro-electric and irrigation project.",
+    "modelTags": [
+      "snowy-mountains",
+      "infrastructure",
+      "energy"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-menzies-1949-anzus-treaty",
+    "countryId": "aus",
+    "termId": "au-menzies-1949",
+    "date": "1951-09-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "ANZUS Treaty",
+    "displayDescription": "Australia, New Zealand, and the United States sign a Pacific security treaty.",
+    "modelTags": [
+      "anzus",
+      "alliance",
+      "security"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-menzies-1949-melbourne-olympics",
+    "countryId": "aus",
+    "termId": "au-menzies-1949",
+    "date": "1956-11-22",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Melbourne Olympics",
+    "displayDescription": "Melbourne hosts the first Olympic Games held in the Southern Hemisphere.",
+    "modelTags": [
+      "olympics",
+      "melbourne",
+      "international"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-menzies-1949-vietnam-commitment",
+    "countryId": "aus",
+    "termId": "au-menzies-1949",
+    "date": "1965-04-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Vietnam commitment",
+    "displayDescription": "Australia announces a combat commitment in Vietnam, deepening its alliance role in Asia.",
+    "modelTags": [
+      "vietnam",
+      "alliance",
+      "defence"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-holt-1966-indigenous-rights-referendum",
+    "countryId": "aus",
+    "termId": "au-holt-1966",
+    "date": "1967-05-27",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Indigenous rights referendum",
+    "displayDescription": "A national referendum approves constitutional changes concerning Aboriginal and Torres Strait Islander Australians.",
+    "modelTags": [
+      "referendum",
+      "indigenous-rights",
+      "constitution"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-holt-1966-disappearance-of-harold-holt",
+    "countryId": "aus",
+    "termId": "au-holt-1966",
+    "date": "1967-12-19",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Disappearance of Harold Holt",
+    "displayDescription": "The prime minister disappears at sea and Australia enters an unexpected leadership crisis.",
+    "modelTags": [
+      "holt",
+      "disappearance",
+      "transition"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-mcewen-1967-interim-coalition-government",
+    "countryId": "aus",
+    "termId": "au-mcewen-1967",
+    "date": "1967-12-19",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Interim coalition government",
+    "displayDescription": "John McEwen becomes interim prime minister to maintain government continuity.",
+    "modelTags": [
+      "caretaker",
+      "coalition",
+      "transition"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-mcewen-1967-gorton-succession",
+    "countryId": "aus",
+    "termId": "au-mcewen-1967",
+    "date": "1968-01-10",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Gorton succession",
+    "displayDescription": "The coalition transfers leadership to John Gorton after the interim period.",
+    "modelTags": [
+      "gorton",
+      "coalition",
+      "transition"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-gorton-1968-federal-policy-expansion",
+    "countryId": "aus",
+    "termId": "au-gorton-1968",
+    "date": "1968-06-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Federal policy expansion",
+    "displayDescription": "The Gorton government expands Commonwealth activity in science, education, and urban policy.",
+    "modelTags": [
+      "federalism",
+      "science",
+      "education"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-gorton-1968-apollo-11-tracking",
+    "countryId": "aus",
+    "termId": "au-gorton-1968",
+    "date": "1969-07-20",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Apollo 11 tracking",
+    "displayDescription": "Australian radio telescopes help relay television images of the first Moon landing.",
+    "modelTags": [
+      "apollo-11",
+      "science",
+      "technology"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-gorton-1968-leadership-transition",
+    "countryId": "aus",
+    "termId": "au-gorton-1968",
+    "date": "1971-03-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Leadership transition",
+    "displayDescription": "Gorton steps down after a leadership challenge and William McMahon becomes prime minister.",
+    "modelTags": [
+      "leadership",
+      "transition",
+      "politics"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-mcmahon-1971-china-seat-vote-at-the-un",
+    "countryId": "aus",
+    "termId": "au-mcmahon-1971",
+    "date": "1971-10-25",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "China seat vote at the UN",
+    "displayDescription": "Australia participates in the UN decision that recognizes the People's Republic of China.",
+    "modelTags": [
+      "united-nations",
+      "china",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-mcmahon-1971-aboriginal-tent-embassy",
+    "countryId": "aus",
+    "termId": "au-mcmahon-1971",
+    "date": "1972-01-26",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Aboriginal Tent Embassy",
+    "displayDescription": "Protesters establish the Aboriginal Tent Embassy in Canberra.",
+    "modelTags": [
+      "indigenous-rights",
+      "protest",
+      "canberra"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-mcmahon-1971-combat-role-in-vietnam-ends",
+    "countryId": "aus",
+    "termId": "au-mcmahon-1971",
+    "date": "1972-03-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Combat role in Vietnam ends",
+    "displayDescription": "Australia concludes its combat deployment in Vietnam.",
+    "modelTags": [
+      "vietnam",
+      "withdrawal",
+      "defence"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-whitlam-1972-recognition-of-the-people-republic-of-china",
+    "countryId": "aus",
+    "termId": "au-whitlam-1972",
+    "date": "1972-12-21",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Recognition of the People's Republic of China",
+    "displayDescription": "Australia establishes diplomatic relations with the People's Republic of China.",
+    "modelTags": [
+      "china",
+      "normalization",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-whitlam-1972-conscription-ends",
+    "countryId": "aus",
+    "termId": "au-whitlam-1972",
+    "date": "1972-12-22",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Conscription ends",
+    "displayDescription": "The Whitlam government ends national service and releases imprisoned draft resisters.",
+    "modelTags": [
+      "conscription",
+      "rights",
+      "reform"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-whitlam-1972-racial-discrimination-act",
+    "countryId": "aus",
+    "termId": "au-whitlam-1972",
+    "date": "1975-06-11",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Racial Discrimination Act",
+    "displayDescription": "Australia adopts national legislation against racial discrimination.",
+    "modelTags": [
+      "rights",
+      "law",
+      "equality"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-whitlam-1972-constitutional-crisis",
+    "countryId": "aus",
+    "termId": "au-whitlam-1972",
+    "date": "1975-11-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Constitutional crisis",
+    "displayDescription": "The governor-general dismisses the Whitlam government during a budget impasse.",
+    "modelTags": [
+      "constitutional-crisis",
+      "dismissal",
+      "politics"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "au-fraser-1975-aboriginal-land-rights-act",
+    "countryId": "aus",
+    "termId": "au-fraser-1975",
+    "date": "1976-12-16",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Aboriginal Land Rights Act",
+    "displayDescription": "The Northern Territory receives a national framework for Aboriginal land rights.",
+    "modelTags": [
+      "land-rights",
+      "indigenous-rights",
+      "law"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-fraser-1975-sbs-established",
+    "countryId": "aus",
+    "termId": "au-fraser-1975",
+    "date": "1978-01-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "SBS established",
+    "displayDescription": "A multicultural public broadcaster begins a permanent national service.",
+    "modelTags": [
+      "sbs",
+      "multiculturalism",
+      "media"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-fraser-1975-ash-wednesday-bushfires",
+    "countryId": "aus",
+    "termId": "au-fraser-1975",
+    "date": "1983-02-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Ash Wednesday bushfires",
+    "displayDescription": "Severe bushfires in Victoria and South Australia prompt a major national response.",
+    "modelTags": [
+      "bushfires",
+      "emergency",
+      "recovery"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-hawke-1983-national-economic-summit",
+    "countryId": "aus",
+    "termId": "au-hawke-1983",
+    "date": "1983-04-14",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "National Economic Summit",
+    "displayDescription": "Government, business, and unions meet to establish the Prices and Incomes Accord.",
+    "modelTags": [
+      "accord",
+      "economy",
+      "consensus"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-hawke-1983-uluru-handback",
+    "countryId": "aus",
+    "termId": "au-hawke-1983",
+    "date": "1985-10-26",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Uluru handback",
+    "displayDescription": "The title deeds to Uluru are returned to its traditional owners.",
+    "modelTags": [
+      "uluru",
+      "indigenous-rights",
+      "land"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-hawke-1983-bicentenary",
+    "countryId": "aus",
+    "termId": "au-hawke-1983",
+    "date": "1988-01-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Bicentenary",
+    "displayDescription": "Australia marks two centuries of European settlement amid renewed debate over national history.",
+    "modelTags": [
+      "bicentenary",
+      "history",
+      "national-identity"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-hawke-1983-apec-founded-in-canberra",
+    "countryId": "aus",
+    "termId": "au-hawke-1983",
+    "date": "1989-11-07",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "APEC founded in Canberra",
+    "displayDescription": "Asia-Pacific economies establish a new forum for regional cooperation.",
+    "modelTags": [
+      "apec",
+      "regional-cooperation",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-keating-1991-mabo-decision",
+    "countryId": "aus",
+    "termId": "au-keating-1991",
+    "date": "1992-06-03",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Mabo decision",
+    "displayDescription": "The High Court recognizes native title in Australian law.",
+    "modelTags": [
+      "mabo",
+      "native-title",
+      "law"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-keating-1991-native-title-act",
+    "countryId": "aus",
+    "termId": "au-keating-1991",
+    "date": "1993-12-22",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Native Title Act",
+    "displayDescription": "Australia creates a national framework for recognizing and protecting native title.",
+    "modelTags": [
+      "native-title",
+      "indigenous-rights",
+      "law"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-keating-1991-apec-bogor-commitments",
+    "countryId": "aus",
+    "termId": "au-keating-1991",
+    "date": "1994-11-15",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "APEC Bogor commitments",
+    "displayDescription": "Australia advances Asia-Pacific trade liberalization at the APEC summit.",
+    "modelTags": [
+      "apec",
+      "trade",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-howard-1996-national-firearms-agreement",
+    "countryId": "aus",
+    "termId": "au-howard-1996",
+    "date": "1996-05-10",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "National Firearms Agreement",
+    "displayDescription": "National gun-law reforms follow the Port Arthur tragedy.",
+    "modelTags": [
+      "gun-reform",
+      "safety",
+      "federalism"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-howard-1996-sydney-olympics",
+    "countryId": "aus",
+    "termId": "au-howard-1996",
+    "date": "2000-09-15",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Sydney Olympics",
+    "displayDescription": "Sydney hosts the Olympic Games and presents a high-profile image of modern Australia.",
+    "modelTags": [
+      "olympics",
+      "sydney",
+      "international"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-howard-1996-tampa-affair",
+    "countryId": "aus",
+    "termId": "au-howard-1996",
+    "date": "2001-08-26",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Tampa affair",
+    "displayDescription": "A maritime asylum dispute intensifies debate over border policy and national sovereignty.",
+    "modelTags": [
+      "asylum",
+      "border-policy",
+      "tampa"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-howard-1996-northern-territory-intervention",
+    "countryId": "aus",
+    "termId": "au-howard-1996",
+    "date": "2007-06-21",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Northern Territory intervention",
+    "displayDescription": "The federal government launches an emergency intervention in Northern Territory Indigenous communities.",
+    "modelTags": [
+      "intervention",
+      "indigenous-affairs",
+      "federalism"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-rudd-2007-kyoto-protocol-ratified",
+    "countryId": "aus",
+    "termId": "au-rudd-2007",
+    "date": "2007-12-03",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Kyoto Protocol ratified",
+    "displayDescription": "The new government ratifies the Kyoto Protocol on its first day in office.",
+    "modelTags": [
+      "kyoto",
+      "climate",
+      "environment"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-rudd-2007-national-apology",
+    "countryId": "aus",
+    "termId": "au-rudd-2007",
+    "date": "2008-02-13",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "National Apology",
+    "displayDescription": "Parliament formally apologizes to the Stolen Generations.",
+    "modelTags": [
+      "apology",
+      "indigenous-rights",
+      "parliament"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-rudd-2007-global-financial-crisis-response",
+    "countryId": "aus",
+    "termId": "au-rudd-2007",
+    "date": "2009-02-03",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Global financial crisis response",
+    "displayDescription": "A national stimulus package supports demand and infrastructure during the global downturn.",
+    "modelTags": [
+      "financial-crisis",
+      "stimulus",
+      "economy"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-gillard-2010-first-female-prime-minister",
+    "countryId": "aus",
+    "termId": "au-gillard-2010",
+    "date": "2010-06-24",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "First female prime minister",
+    "displayDescription": "Julia Gillard becomes the first woman to serve as Australian prime minister.",
+    "modelTags": [
+      "gillard",
+      "representation",
+      "leadership"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-gillard-2010-carbon-pricing-begins",
+    "countryId": "aus",
+    "termId": "au-gillard-2010",
+    "date": "2012-07-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Carbon pricing begins",
+    "displayDescription": "Australia introduces a carbon pricing mechanism amid intense public debate.",
+    "modelTags": [
+      "carbon-price",
+      "climate",
+      "economy"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-gillard-2010-ndis-legislation",
+    "countryId": "aus",
+    "termId": "au-gillard-2010",
+    "date": "2013-03-21",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "NDIS legislation",
+    "displayDescription": "Parliament establishes the National Disability Insurance Scheme.",
+    "modelTags": [
+      "ndis",
+      "disability",
+      "social-policy"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-rudd-2013-regional-resettlement-arrangement",
+    "countryId": "aus",
+    "termId": "au-rudd-2013",
+    "date": "2013-07-19",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Regional resettlement arrangement",
+    "displayDescription": "Australia announces a regional arrangement for asylum seekers arriving by boat.",
+    "modelTags": [
+      "asylum",
+      "regional-policy",
+      "pacific"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-rudd-2013-federal-election-transition",
+    "countryId": "aus",
+    "termId": "au-rudd-2013",
+    "date": "2013-09-07",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Federal election transition",
+    "displayDescription": "The election ends the Rudd government and begins the Abbott ministry.",
+    "modelTags": [
+      "election",
+      "transition",
+      "politics"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-abbott-2013-carbon-pricing-repealed",
+    "countryId": "aus",
+    "termId": "au-abbott-2013",
+    "date": "2014-07-17",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Carbon pricing repealed",
+    "displayDescription": "The government repeals the carbon pricing mechanism.",
+    "modelTags": [
+      "carbon-price",
+      "repeal",
+      "climate"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-abbott-2013-mh17-response",
+    "countryId": "aus",
+    "termId": "au-abbott-2013",
+    "date": "2014-07-17",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "MH17 response",
+    "displayDescription": "Australia coordinates an international response after Malaysia Airlines flight MH17 is downed over Ukraine.",
+    "modelTags": [
+      "mh17",
+      "ukraine",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-abbott-2013-china-australia-free-trade-agreement",
+    "countryId": "aus",
+    "termId": "au-abbott-2013",
+    "date": "2015-06-17",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "China-Australia Free Trade Agreement",
+    "displayDescription": "Australia and China sign a bilateral free trade agreement.",
+    "modelTags": [
+      "free-trade",
+      "china",
+      "economy"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-turnbull-2015-national-innovation-and-science-agenda",
+    "countryId": "aus",
+    "termId": "au-turnbull-2015",
+    "date": "2015-12-07",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "National Innovation and Science Agenda",
+    "displayDescription": "The government launches a national plan for research, commercialization, and digital skills.",
+    "modelTags": [
+      "innovation",
+      "science",
+      "economy"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-turnbull-2015-marriage-equality",
+    "countryId": "aus",
+    "termId": "au-turnbull-2015",
+    "date": "2017-12-07",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Marriage equality",
+    "displayDescription": "Australian law is amended to allow same-sex marriage.",
+    "modelTags": [
+      "marriage-equality",
+      "rights",
+      "social-change"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-turnbull-2015-foreign-interference-legislation",
+    "countryId": "aus",
+    "termId": "au-turnbull-2015",
+    "date": "2018-06-28",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Foreign interference legislation",
+    "displayDescription": "New national-security laws address foreign interference and political donations.",
+    "modelTags": [
+      "security",
+      "foreign-interference",
+      "law"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-morrison-2018-income-tax-reform",
+    "countryId": "aus",
+    "termId": "au-morrison-2018",
+    "date": "2019-07-04",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Income tax reform",
+    "displayDescription": "The government implements a major package of personal income tax cuts.",
+    "modelTags": [
+      "tax",
+      "economy",
+      "budget"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-morrison-2018-black-summer-bushfires",
+    "countryId": "aus",
+    "termId": "au-morrison-2018",
+    "date": "2019-12-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Black Summer bushfires",
+    "displayDescription": "A prolonged national bushfire emergency mobilizes communities, services, and defence personnel.",
+    "modelTags": [
+      "bushfires",
+      "emergency",
+      "climate"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "au-morrison-2018-jobkeeper-program",
+    "countryId": "aus",
+    "termId": "au-morrison-2018",
+    "date": "2020-03-30",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "JobKeeper program",
+    "displayDescription": "Wage support is introduced during the COVID-19 pandemic.",
+    "modelTags": [
+      "covid-19",
+      "jobkeeper",
+      "economy"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-morrison-2018-aukus-announced",
+    "countryId": "aus",
+    "termId": "au-morrison-2018",
+    "date": "2021-09-15",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "AUKUS announced",
+    "displayDescription": "Australia, the United Kingdom, and the United States announce a new security partnership.",
+    "modelTags": [
+      "aukus",
+      "alliance",
+      "security"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-albanese-2022-climate-change-act",
+    "countryId": "aus",
+    "termId": "au-albanese-2022",
+    "date": "2022-09-08",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Climate Change Act",
+    "displayDescription": "Australia adopts a national emissions-reduction framework.",
+    "modelTags": [
+      "climate",
+      "emissions",
+      "law"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "au-albanese-2022-voice-referendum",
+    "countryId": "aus",
+    "termId": "au-albanese-2022",
+    "date": "2023-10-14",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Voice referendum",
+    "displayDescription": "A national referendum on an Indigenous Voice to Parliament is held and does not pass.",
+    "modelTags": [
+      "referendum",
+      "voice",
+      "indigenous-rights"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-albanese-2022-future-made-in-australia",
+    "countryId": "aus",
+    "termId": "au-albanese-2022",
+    "date": "2024-05-14",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Future Made in Australia",
+    "displayDescription": "The government commits new support to domestic industry and clean-energy investment.",
+    "modelTags": [
+      "industry-policy",
+      "clean-energy",
+      "economy"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "au-albanese-2022-federal-election",
+    "countryId": "aus",
+    "termId": "au-albanese-2022",
+    "date": "2025-05-03",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Federal election",
+    "displayDescription": "The Albanese government is returned at the 2025 federal election.",
+    "modelTags": [
+      "election",
+      "albanese",
+      "government"
+    ],
+    "sourceIds": [
+      "aph-australia-pms",
+      "naa-australia-pms",
+      "britannica-australia-pms"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  }
+]

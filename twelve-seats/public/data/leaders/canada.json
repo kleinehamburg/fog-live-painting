@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ca-king-1945",
+    "countryId": "can",
+    "name": "William Lyon Mackenzie King",
+    "office": "Prime Minister",
+    "startDate": "1945-01-01",
+    "endDate": "1948-11-15",
+    "birthDate": "1874-12-17",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The end of the Second World War, the founding of the United Nations, and postwar reconstruction define the term.",
+    "counterReading": "Victory and reconstruction coexist with a changing international order.",
+    "zodiacReading": "Dog birth sign meets Rooster term sign: a clash reading."
+  },
+  {
+    "id": "ca-stlaurent-1948",
+    "countryId": "can",
+    "name": "Louis St. Laurent",
+    "office": "Prime Minister",
+    "startDate": "1948-11-15",
+    "endDate": "1957-06-21",
+    "birthDate": "1882-02-01",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "notes": "",
+    "recordSummary": "NATO membership, the Korean War, and postwar infrastructure define the term.",
+    "counterReading": "Alliance commitments and domestic growth coexist.",
+    "zodiacReading": "Snake birth sign meets Rat term sign: a neutral reading. Boundary case: snake under Lunar New Year; horse under Gregorian-year convention."
+  },
+  {
+    "id": "ca-diefenbaker-1957",
+    "countryId": "can",
+    "name": "John Diefenbaker",
+    "office": "Prime Minister",
+    "startDate": "1957-06-21",
+    "endDate": "1963-04-22",
+    "birthDate": "1895-09-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Canadian Bill of Rights, the Avro Arrow cancellation, and the Cuban Missile Crisis define the term.",
+    "counterReading": "Rights reform and defence controversy coexist.",
+    "zodiacReading": "Goat birth sign meets Rooster term sign: a neutral reading."
+  },
+  {
+    "id": "ca-pearson-1963",
+    "countryId": "can",
+    "name": "Lester B. Pearson",
+    "office": "Prime Minister",
+    "startDate": "1963-04-22",
+    "endDate": "1968-04-20",
+    "birthDate": "1897-04-23",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Medicare, the new national flag, and Expo 67 define the term.",
+    "counterReading": "Social policy and national symbolism advance together.",
+    "zodiacReading": "Rooster birth sign meets Rabbit term sign: a clash reading."
+  },
+  {
+    "id": "ca-trudeau-1968",
+    "countryId": "can",
+    "name": "Pierre Trudeau",
+    "office": "Prime Minister",
+    "startDate": "1968-04-20",
+    "endDate": "1979-06-04",
+    "birthDate": "1919-10-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Official bilingualism, the October Crisis, and the oil shock define the term.",
+    "counterReading": "National unity and social conflict coexist.",
+    "zodiacReading": "Goat birth sign meets Monkey term sign: a neutral reading."
+  },
+  {
+    "id": "ca-clark-1979",
+    "countryId": "can",
+    "name": "Joe Clark",
+    "office": "Prime Minister",
+    "startDate": "1979-06-04",
+    "endDate": "1980-03-03",
+    "birthDate": "1939-06-05",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A short minority government ends after a budget defeat.",
+    "counterReading": "The term is too brief for a stable retrospective reading.",
+    "zodiacReading": "Rabbit birth sign meets Goat term sign: a harmony reading."
+  },
+  {
+    "id": "ca-trudeau-1980",
+    "countryId": "can",
+    "name": "Pierre Trudeau",
+    "office": "Prime Minister",
+    "startDate": "1980-03-03",
+    "endDate": "1984-06-30",
+    "birthDate": "1919-10-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The Charter of Rights, the National Energy Program, and recession define the term.",
+    "counterReading": "Constitutional achievement and economic strain coexist.",
+    "zodiacReading": "Goat birth sign meets Monkey term sign: a neutral reading."
+  },
+  {
+    "id": "ca-turner-1984",
+    "countryId": "can",
+    "name": "John Turner",
+    "office": "Prime Minister",
+    "startDate": "1984-06-30",
+    "endDate": "1984-09-17",
+    "birthDate": "1929-06-07",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A brief leadership transition ends with a landslide election defeat.",
+    "counterReading": "The term is too brief for a stable retrospective reading.",
+    "zodiacReading": "Snake birth sign meets Rat term sign: a neutral reading."
+  },
+  {
+    "id": "ca-mulroney-1984",
+    "countryId": "can",
+    "name": "Brian Mulroney",
+    "office": "Prime Minister",
+    "startDate": "1984-09-17",
+    "endDate": "1993-06-25",
+    "birthDate": "1939-03-20",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Free trade, the GST, and the Meech Lake Accord define the term.",
+    "counterReading": "Economic integration and constitutional tension coexist.",
+    "zodiacReading": "Rabbit birth sign meets Rat term sign: a neutral reading."
+  },
+  {
+    "id": "ca-campbell-1993",
+    "countryId": "can",
+    "name": "Kim Campbell",
+    "office": "Prime Minister",
+    "startDate": "1993-06-25",
+    "endDate": "1993-11-04",
+    "birthDate": "1947-03-10",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "notes": "",
+    "recordSummary": "A short leadership term ends with a major electoral defeat.",
+    "counterReading": "The term is too brief for a stable retrospective reading.",
+    "zodiacReading": "Pig birth sign meets Rooster term sign: a neutral reading."
+  },
+  {
+    "id": "ca-chretien-1993",
+    "countryId": "can",
+    "name": "Jean Chrétien",
+    "office": "Prime Minister",
+    "startDate": "1993-11-04",
+    "endDate": "2003-12-12",
+    "birthDate": "1934-01-11",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Deficit elimination, NAFTA, and the Kosovo intervention define the term.",
+    "counterReading": "Fiscal consolidation and international engagement coexist.",
+    "zodiacReading": "Rooster birth sign meets Rooster term sign: a mixed reading. Boundary case: rooster under Lunar New Year; dog under Gregorian-year convention."
+  },
+  {
+    "id": "ca-martin-2003",
+    "countryId": "can",
+    "name": "Paul Martin",
+    "office": "Prime Minister",
+    "startDate": "2003-12-12",
+    "endDate": "2006-02-06",
+    "birthDate": "1938-08-28",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Same-sex marriage, the sponsorship scandal, and minority government define the term.",
+    "counterReading": "Social reform and accountability crisis coexist.",
+    "zodiacReading": "Tiger birth sign meets Goat term sign: a neutral reading."
+  },
+  {
+    "id": "ca-harper-2006",
+    "countryId": "can",
+    "name": "Stephen Harper",
+    "office": "Prime Minister",
+    "startDate": "2006-02-06",
+    "endDate": "2015-11-04",
+    "birthDate": "1959-04-30",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The financial crisis, Afghanistan, and resource development define the term.",
+    "counterReading": "Economic stability and environmental debate coexist.",
+    "zodiacReading": "Pig birth sign meets Dog term sign: a neutral reading."
+  },
+  {
+    "id": "ca-trudeau-2015",
+    "countryId": "can",
+    "name": "Justin Trudeau",
+    "office": "Prime Minister",
+    "startDate": "2015-11-04",
+    "endDate": "2025-03-14",
+    "birthDate": "1971-12-25",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "notes": "",
+    "recordSummary": "Cannabis legalization, the Paris Agreement, COVID-19, and USMCA define the term.",
+    "counterReading": "Social change and crisis management coexist.",
+    "zodiacReading": "Pig birth sign meets Goat term sign: a harmony reading."
+  },
+  {
+    "id": "ca-carney-2025",
+    "countryId": "can",
+    "name": "Mark Carney",
+    "office": "Prime Minister",
+    "startDate": "2025-03-14",
+    "endDate": null,
+    "birthDate": "1965-03-16",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "pm-canada-prime-ministers",
+      "parliament-canada-pms",
+      "britannica-canada-pms"
+    ],
+    "notes": "",
+    "recordSummary": "The leadership transition, economic policy, US trade tensions, and defence spending define the opening of the current term.",
+    "counterReading": "The current term is in progress; its record is too recent for a stable retrospective reading.",
+    "zodiacReading": "Snake birth sign meets Snake term sign: a mixed reading."
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "eu-hallstein-1958",
+    "countryId": "eu",
+    "name": "Walter Hallstein",
+    "office": "President of the European Commission",
+    "startDate": "1958-01-07",
+    "endDate": "1967-06-30",
+    "birthDate": "1901-11-17",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "notes": "",
+    "recordSummary": "The founding Commission, the common market, and the first legal and institutional architecture of the EEC define the term.",
+    "counterReading": "Integration and national resistance coexist.",
+    "zodiacReading": "Ox birth sign meets Dog term sign: a neutral reading."
+  },
+  {
+    "id": "eu-rey-1967",
+    "countryId": "eu",
+    "name": "Jean Rey",
+    "office": "President of the European Commission",
+    "startDate": "1967-07-02",
+    "endDate": "1970-06-30",
+    "birthDate": "1902-07-15",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "notes": "",
+    "recordSummary": "The merger of the European executives and the completion of the customs union define the term.",
+    "counterReading": "Institutional consolidation and political turbulence coexist.",
+    "zodiacReading": "Tiger birth sign meets Goat term sign: a neutral reading."
+  },
+  {
+    "id": "eu-malfatti-1970",
+    "countryId": "eu",
+    "name": "Franco Maria Malfatti",
+    "office": "President of the European Commission",
+    "startDate": "1970-07-01",
+    "endDate": "1972-03-21",
+    "birthDate": "1927-06-13",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "notes": "",
+    "recordSummary": "The first enlargement negotiations, monetary cooperation, and the Paris summit era define the term.",
+    "counterReading": "Expansion and monetary instability coexist.",
+    "zodiacReading": "Rabbit birth sign meets Dog term sign: a harmony reading."
+  },
+  {
+    "id": "eu-mansholt-1972",
+    "countryId": "eu",
+    "name": "Sicco Mansholt",
+    "office": "President of the European Commission",
+    "startDate": "1972-03-22",
+    "endDate": "1973-01-05",
+    "birthDate": "1908-09-13",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "notes": "",
+    "recordSummary": "A short Commission manages the transition to the first enlargement and the oil shock.",
+    "counterReading": "The term is brief but marks a change in European economic policy.",
+    "zodiacReading": "Monkey birth sign meets Rat term sign: a harmony reading."
+  },
+  {
+    "id": "eu-ortoli-1973",
+    "countryId": "eu",
+    "name": "François-Xavier Ortoli",
+    "office": "President of the European Commission",
+    "startDate": "1973-01-06",
+    "endDate": "1977-01-05",
+    "birthDate": "1925-02-07",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "notes": "",
+    "recordSummary": "The first enlargement, regional policy, and the response to the oil crisis define the term.",
+    "counterReading": "Institutional growth and economic stagnation coexist.",
+    "zodiacReading": "Ox birth sign meets Ox term sign: a mixed reading."
+  },
+  {
+    "id": "eu-jenkins-1977",
+    "countryId": "eu",
+    "name": "Roy Jenkins",
+    "office": "President of the European Commission",
+    "startDate": "1977-01-06",
+    "endDate": "1981-01-05",
+    "birthDate": "1920-11-11",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "notes": "",
+    "recordSummary": "The first direct European Parliament election and the Greek accession define the term.",
+    "counterReading": "Democratic legitimacy and enlargement advance together.",
+    "zodiacReading": "Monkey birth sign meets Snake term sign: a harmony reading."
+  },
+  {
+    "id": "eu-thorn-1981",
+    "countryId": "eu",
+    "name": "Gaston Thorn",
+    "office": "President of the European Commission",
+    "startDate": "1981-01-06",
+    "endDate": "1985-01-05",
+    "birthDate": "1928-09-03",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "notes": "",
+    "recordSummary": "The Genscher-Colombo initiative and the debate over European union define the term.",
+    "counterReading": "Institutional ambition and budgetary conflict coexist.",
+    "zodiacReading": "Dragon birth sign meets Rooster term sign: a harmony reading."
+  },
+  {
+    "id": "eu-delors-1985",
+    "countryId": "eu",
+    "name": "Jacques Delors",
+    "office": "President of the European Commission",
+    "startDate": "1985-01-06",
+    "endDate": "1995-01-22",
+    "birthDate": "1925-07-20",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "notes": "",
+    "recordSummary": "The Single Market, the Delors Report, the Maastricht Treaty, and the creation of the European Union define the term.",
+    "counterReading": "Deep integration and national contestation coexist.",
+    "zodiacReading": "Ox birth sign meets Ox term sign: a mixed reading."
+  },
+  {
+    "id": "eu-santer-1995",
+    "countryId": "eu",
+    "name": "Jacques Santer",
+    "office": "President of the European Commission",
+    "startDate": "1995-01-23",
+    "endDate": "1999-03-15",
+    "birthDate": "1937-05-18",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "notes": "",
+    "recordSummary": "The 1995 enlargement, the euro transition, and the Commission resignation crisis define the term.",
+    "counterReading": "Integration and institutional accountability coexist.",
+    "zodiacReading": "Ox birth sign meets Pig term sign: a neutral reading."
+  },
+  {
+    "id": "eu-marin-1999",
+    "countryId": "eu",
+    "name": "Manuel Marín",
+    "office": "Interim President",
+    "startDate": "1999-03-16",
+    "endDate": "1999-09-15",
+    "birthDate": "1949-10-21",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "notes": "Interim president.",
+    "recordSummary": "An interim Commission manages the institution through the resignation crisis.",
+    "counterReading": "The term is brief and dominated by transition.",
+    "zodiacReading": "Ox birth sign meets Rabbit term sign: a neutral reading."
+  },
+  {
+    "id": "eu-prodi-1999",
+    "countryId": "eu",
+    "name": "Romano Prodi",
+    "office": "President of the European Commission",
+    "startDate": "1999-09-16",
+    "endDate": "2004-11-21",
+    "birthDate": "1939-08-09",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "notes": "",
+    "recordSummary": "The euro enters circulation, the Lisbon Strategy is launched, and the 2004 enlargement transforms the Union.",
+    "counterReading": "Monetary integration and institutional reform coexist.",
+    "zodiacReading": "Rabbit birth sign meets Rabbit term sign: a mixed reading."
+  },
+  {
+    "id": "eu-barroso-2004",
+    "countryId": "eu",
+    "name": "José Manuel Barroso",
+    "office": "President of the European Commission",
+    "startDate": "2004-11-22",
+    "endDate": "2014-10-31",
+    "birthDate": "1956-03-23",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "notes": "",
+    "recordSummary": "The Lisbon Treaty, the euro crisis, and two eastern enlargements define the term.",
+    "counterReading": "Institutional reform and financial crisis coexist.",
+    "zodiacReading": "Monkey birth sign meets Monkey term sign: a mixed reading."
+  },
+  {
+    "id": "eu-juncker-2014",
+    "countryId": "eu",
+    "name": "Jean-Claude Juncker",
+    "office": "President of the European Commission",
+    "startDate": "2014-11-01",
+    "endDate": "2019-11-30",
+    "birthDate": "1954-12-09",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "notes": "",
+    "recordSummary": "The migration crisis, Brexit referendum, and investment plan define the term.",
+    "counterReading": "Emergency management and political fragmentation coexist.",
+    "zodiacReading": "Horse birth sign meets Horse term sign: a mixed reading."
+  },
+  {
+    "id": "eu-von-der-leyen-2019",
+    "countryId": "eu",
+    "name": "Ursula von der Leyen",
+    "office": "President of the European Commission",
+    "startDate": "2019-12-01",
+    "endDate": null,
+    "birthDate": "1958-10-08",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "eu-commission-history",
+      "eu-commission-about",
+      "britannica-european-commission"
+    ],
+    "notes": "",
+    "recordSummary": "The COVID-19 recovery fund, the Green Deal, and the response to the Ukraine war define the current term.",
+    "counterReading": "The current term is in progress; its record is too recent for a stable retrospective reading.",
+    "zodiacReading": "Dog birth sign meets Pig term sign: a neutral reading."
+  }
+]

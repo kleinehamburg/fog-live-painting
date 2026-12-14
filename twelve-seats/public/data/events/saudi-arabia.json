@@ -1,0 +1,838 @@
+[
+  {
+    "id": "sa-ibn-saud-1945-quincy-meeting",
+    "countryId": "sau",
+    "termId": "sa-ibn-saud-1945",
+    "date": "1945-02-14",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Quincy meeting",
+    "displayDescription": "King Abdulaziz meets US President Franklin Roosevelt aboard the USS Quincy.",
+    "modelTags": [
+      "united-states",
+      "oil",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-ibn-saud-1945-saudi-arabia-joins-the-allies",
+    "countryId": "sau",
+    "termId": "sa-ibn-saud-1945",
+    "date": "1945-03-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Saudi Arabia joins the Allies",
+    "displayDescription": "Saudi Arabia declares war on Germany and Japan.",
+    "modelTags": [
+      "wwii",
+      "allies",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-ibn-saud-1945-united-nations-founding",
+    "countryId": "sau",
+    "termId": "sa-ibn-saud-1945",
+    "date": "1945-10-24",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "United Nations founding",
+    "displayDescription": "Saudi Arabia participates in the founding of the United Nations.",
+    "modelTags": [
+      "united-nations",
+      "multilateralism",
+      "postwar"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-ibn-saud-1945-first-arab-israeli-war",
+    "countryId": "sau",
+    "termId": "sa-ibn-saud-1945",
+    "date": "1948-05-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "First Arab-Israeli War",
+    "displayDescription": "Saudi forces participate in the regional war following the end of the British Mandate.",
+    "modelTags": [
+      "arab-israeli-war",
+      "regional-conflict",
+      "military"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-saud-1953-saud-takes-the-throne",
+    "countryId": "sau",
+    "termId": "sa-saud-1953",
+    "date": "1953-11-09",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Saud takes the throne",
+    "displayDescription": "Saud bin Abdulaziz becomes king after the death of Ibn Saud.",
+    "modelTags": [
+      "succession",
+      "monarchy",
+      "government"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-saud-1953-suez-crisis",
+    "countryId": "sau",
+    "termId": "sa-saud-1953",
+    "date": "1956-11-05",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Suez crisis",
+    "displayDescription": "Saudi Arabia supports Egypt during the Suez crisis.",
+    "modelTags": [
+      "suez",
+      "egypt",
+      "regional-politics"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-saud-1953-abolition-of-slavery",
+    "countryId": "sau",
+    "termId": "sa-saud-1953",
+    "date": "1962-11-07",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Abolition of slavery",
+    "displayDescription": "Saudi Arabia formally abolishes slavery.",
+    "modelTags": [
+      "slavery",
+      "reform",
+      "rights"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-saud-1953-saud-deposed",
+    "countryId": "sau",
+    "termId": "sa-saud-1953",
+    "date": "1964-11-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Saud deposed",
+    "displayDescription": "The royal family removes Saud from the throne and places Faisal in power.",
+    "modelTags": [
+      "deposition",
+      "monarchy",
+      "crisis"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-faisal-1964-faisal-takes-the-throne",
+    "countryId": "sau",
+    "termId": "sa-faisal-1964",
+    "date": "1964-11-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Faisal takes the throne",
+    "displayDescription": "Faisal bin Abdulaziz becomes king after the deposition of Saud.",
+    "modelTags": [
+      "faisal",
+      "succession",
+      "reform"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-faisal-1964-six-day-war",
+    "countryId": "sau",
+    "termId": "sa-faisal-1964",
+    "date": "1967-06-05",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Six-Day War",
+    "displayDescription": "The June 1967 war transforms the regional balance and Saudi foreign policy.",
+    "modelTags": [
+      "six-day-war",
+      "regional-conflict",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-faisal-1964-oil-embargo",
+    "countryId": "sau",
+    "termId": "sa-faisal-1964",
+    "date": "1973-10-17",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Oil embargo",
+    "displayDescription": "Saudi Arabia leads the oil embargo during the October War.",
+    "modelTags": [
+      "oil-embargo",
+      "energy",
+      "regional-conflict"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-faisal-1964-faisal-assassinated",
+    "countryId": "sau",
+    "termId": "sa-faisal-1964",
+    "date": "1975-03-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Faisal assassinated",
+    "displayDescription": "King Faisal is assassinated by a member of the royal family.",
+    "modelTags": [
+      "assassination",
+      "faisal",
+      "crisis"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-khalid-1975-khalid-takes-the-throne",
+    "countryId": "sau",
+    "termId": "sa-khalid-1975",
+    "date": "1975-03-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Khalid takes the throne",
+    "displayDescription": "Khalid bin Abdulaziz becomes king after Faisal assassination.",
+    "modelTags": [
+      "khalid",
+      "succession",
+      "monarchy"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-khalid-1975-grand-mosque-seizure",
+    "countryId": "sau",
+    "termId": "sa-khalid-1975",
+    "date": "1979-11-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Grand Mosque seizure",
+    "displayDescription": "Militants seize the Grand Mosque in Mecca and the crisis is suppressed after a long siege.",
+    "modelTags": [
+      "mecca",
+      "mosque-seizure",
+      "security"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-khalid-1975-oil-boom-investment",
+    "countryId": "sau",
+    "termId": "sa-khalid-1975",
+    "date": "1980-06-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Oil boom investment",
+    "displayDescription": "Oil revenues fund infrastructure, education, and state expansion.",
+    "modelTags": [
+      "oil-boom",
+      "development",
+      "infrastructure"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-khalid-1975-khalid-dies",
+    "countryId": "sau",
+    "termId": "sa-khalid-1975",
+    "date": "1982-06-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Khalid dies",
+    "displayDescription": "King Khalid dies and Fahd succeeds him.",
+    "modelTags": [
+      "death",
+      "succession",
+      "monarchy"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-fahd-1982-fahd-takes-the-throne",
+    "countryId": "sau",
+    "termId": "sa-fahd-1982",
+    "date": "1982-06-13",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Fahd takes the throne",
+    "displayDescription": "Fahd bin Abdulaziz becomes king and prime minister.",
+    "modelTags": [
+      "fahd",
+      "succession",
+      "monarchy"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-fahd-1982-mecca-clashes",
+    "countryId": "sau",
+    "termId": "sa-fahd-1982",
+    "date": "1987-07-31",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Mecca clashes",
+    "displayDescription": "Security forces confront Iranian pilgrims in Mecca, worsening regional tensions.",
+    "modelTags": [
+      "mecca",
+      "iran",
+      "security"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-fahd-1982-gulf-war",
+    "countryId": "sau",
+    "termId": "sa-fahd-1982",
+    "date": "1990-08-02",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Gulf War",
+    "displayDescription": "Iraq invades Kuwait and Saudi Arabia hosts the international coalition.",
+    "modelTags": [
+      "gulf-war",
+      "kuwait",
+      "coalition"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-fahd-1982-riyadh-bombings",
+    "countryId": "sau",
+    "termId": "sa-fahd-1982",
+    "date": "2003-05-12",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Riyadh bombings",
+    "displayDescription": "Suicide bombings in Riyadh target residential compounds.",
+    "modelTags": [
+      "riyadh",
+      "bombings",
+      "security"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-fahd-1982-fahd-dies",
+    "countryId": "sau",
+    "termId": "sa-fahd-1982",
+    "date": "2005-08-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Fahd dies",
+    "displayDescription": "King Fahd dies and Abdullah succeeds him.",
+    "modelTags": [
+      "death",
+      "succession",
+      "monarchy"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-abdullah-2005-abdullah-takes-the-throne",
+    "countryId": "sau",
+    "termId": "sa-abdullah-2005",
+    "date": "2005-08-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Abdullah takes the throne",
+    "displayDescription": "Abdullah bin Abdulaziz becomes king and begins incremental reform.",
+    "modelTags": [
+      "abdullah",
+      "succession",
+      "reform"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-abdullah-2005-interfaith-dialogue",
+    "countryId": "sau",
+    "termId": "sa-abdullah-2005",
+    "date": "2008-07-16",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Interfaith dialogue",
+    "displayDescription": "Saudi Arabia supports an international interfaith conference in Madrid.",
+    "modelTags": [
+      "interfaith",
+      "dialogue",
+      "international"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-abdullah-2005-bahrain-intervention",
+    "countryId": "sau",
+    "termId": "sa-abdullah-2005",
+    "date": "2011-03-14",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Bahrain intervention",
+    "displayDescription": "Saudi-led Gulf forces enter Bahrain during the Arab Spring.",
+    "modelTags": [
+      "bahrain",
+      "arab-spring",
+      "intervention"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-abdullah-2005-women-join-the-shura-council",
+    "countryId": "sau",
+    "termId": "sa-abdullah-2005",
+    "date": "2013-01-11",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Women join the Shura Council",
+    "displayDescription": "Women are appointed to the Shura Council for the first time.",
+    "modelTags": [
+      "women",
+      "shura-council",
+      "representation"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-abdullah-2005-abdullah-dies",
+    "countryId": "sau",
+    "termId": "sa-abdullah-2005",
+    "date": "2015-01-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Abdullah dies",
+    "displayDescription": "King Abdullah dies and Salman succeeds him.",
+    "modelTags": [
+      "death",
+      "succession",
+      "monarchy"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-salman-2015-salman-takes-the-throne",
+    "countryId": "sau",
+    "termId": "sa-salman-2015",
+    "date": "2015-01-23",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Salman takes the throne",
+    "displayDescription": "Salman bin Abdulaziz becomes king and prime minister.",
+    "modelTags": [
+      "salman",
+      "succession",
+      "monarchy"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-salman-2015-yemen-intervention",
+    "countryId": "sau",
+    "termId": "sa-salman-2015",
+    "date": "2015-03-26",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Yemen intervention",
+    "displayDescription": "Saudi Arabia launches a military intervention in Yemen.",
+    "modelTags": [
+      "yemen",
+      "war",
+      "coalition"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-salman-2015-mohammed-bin-salman-named-crown-prince",
+    "countryId": "sau",
+    "termId": "sa-salman-2015",
+    "date": "2017-06-21",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Mohammed bin Salman named crown prince",
+    "displayDescription": "Mohammed bin Salman becomes crown prince and consolidates executive influence.",
+    "modelTags": [
+      "mbs",
+      "succession",
+      "power"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-salman-2015-anti-corruption-purge",
+    "countryId": "sau",
+    "termId": "sa-salman-2015",
+    "date": "2017-11-04",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Anti-corruption purge",
+    "displayDescription": "A royal anti-corruption campaign detains princes, officials, and business leaders.",
+    "modelTags": [
+      "anti-corruption",
+      "purge",
+      "institutions"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-salman-2015-khashoggi-murder",
+    "countryId": "sau",
+    "termId": "sa-salman-2015",
+    "date": "2018-10-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Khashoggi murder",
+    "displayDescription": "Journalist Jamal Khashoggi is killed at the Saudi consulate in Istanbul.",
+    "modelTags": [
+      "khashoggi",
+      "human-rights",
+      "crisis"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-salman-2015-covid-19-pandemic",
+    "countryId": "sau",
+    "termId": "sa-salman-2015",
+    "date": "2020-03-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "COVID-19 pandemic",
+    "displayDescription": "Saudi Arabia confirms its first COVID-19 case and introduces emergency measures.",
+    "modelTags": [
+      "covid-19",
+      "pandemic",
+      "public-health"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-salman-2015-mohammed-bin-salman-becomes-prime-minister",
+    "countryId": "sau",
+    "termId": "sa-salman-2015",
+    "date": "2022-09-27",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Mohammed bin Salman becomes prime minister",
+    "displayDescription": "The crown prince is appointed prime minister while King Salman remains head of state.",
+    "modelTags": [
+      "mbs",
+      "prime-minister",
+      "executive"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-mbs-2022-mbs-becomes-prime-minister",
+    "countryId": "sau",
+    "termId": "sa-mbs-2022",
+    "date": "2022-09-27",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "MBS becomes prime minister",
+    "displayDescription": "Mohammed bin Salman formally assumes the premiership and effective executive role.",
+    "modelTags": [
+      "mbs",
+      "premiership",
+      "executive"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-mbs-2022-saudi-iran-normalization",
+    "countryId": "sau",
+    "termId": "sa-mbs-2022",
+    "date": "2023-03-10",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Saudi-Iran normalization",
+    "displayDescription": "Saudi Arabia and Iran agree to restore diplomatic relations in a China-brokered deal.",
+    "modelTags": [
+      "iran",
+      "normalization",
+      "china"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-mbs-2022-riyadh-expo-2030",
+    "countryId": "sau",
+    "termId": "sa-mbs-2022",
+    "date": "2023-11-28",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Riyadh Expo 2030",
+    "displayDescription": "Riyadh is selected to host Expo 2030.",
+    "modelTags": [
+      "expo",
+      "riyadh",
+      "international"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-mbs-2022-2034-world-cup-awarded",
+    "countryId": "sau",
+    "termId": "sa-mbs-2022",
+    "date": "2024-12-11",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "2034 World Cup awarded",
+    "displayDescription": "Saudi Arabia is awarded the 2034 FIFA World Cup.",
+    "modelTags": [
+      "world-cup",
+      "football",
+      "international"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "sa-mbs-2022-us-investment-agreements",
+    "countryId": "sau",
+    "termId": "sa-mbs-2022",
+    "date": "2025-05-13",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "US investment agreements",
+    "displayDescription": "Saudi Arabia and the United States announce a large package of investment and defence agreements.",
+    "modelTags": [
+      "united-states",
+      "investment",
+      "defence"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "saudi-press-agency",
+      "britannica-saudi-kings"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  }
+]

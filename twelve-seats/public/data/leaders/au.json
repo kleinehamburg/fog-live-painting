@@ -1,0 +1,122 @@
+[
+  {
+    "id": "au-essy-2002",
+    "countryId": "au",
+    "name": "Amara Essy",
+    "office": "Acting Chairperson",
+    "startDate": "2002-07-09",
+    "endDate": "2003-09-16",
+    "birthDate": "1944-12-20",
+    "isActing": true,
+    "isCurrent": false,
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "notes": "Acting chairperson during the AU transition.",
+    "recordSummary": "The transition from the OAU to the African Union and the creation of the AU Commission define the term.",
+    "counterReading": "Institutional continuity and a newly launched Union coexist.",
+    "zodiacReading": "Monkey birth sign meets Horse term sign: a neutral reading."
+  },
+  {
+    "id": "au-konare-2003",
+    "countryId": "au",
+    "name": "Alpha Oumar Konaré",
+    "office": "Chairperson of the African Union Commission",
+    "startDate": "2003-09-16",
+    "endDate": "2008-04-28",
+    "birthDate": "1946-02-02",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "notes": "",
+    "recordSummary": "The establishment of the Peace and Security Council, the African Peace Facility, and institutional reform define the term.",
+    "counterReading": "Peacekeeping ambition and limited resources coexist.",
+    "zodiacReading": "Dog birth sign meets Goat term sign: a neutral reading."
+  },
+  {
+    "id": "au-ping-2008",
+    "countryId": "au",
+    "name": "Jean Ping",
+    "office": "Chairperson of the African Union Commission",
+    "startDate": "2008-04-28",
+    "endDate": "2012-10-15",
+    "birthDate": "1942-11-24",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "notes": "",
+    "recordSummary": "The Libya and Côte d’Ivoire crises, African peacekeeping, and the South Sudan transition define the term.",
+    "counterReading": "Conflict management and institutional limits coexist.",
+    "zodiacReading": "Horse birth sign meets Rat term sign: a clash reading."
+  },
+  {
+    "id": "au-dlamini-zuma-2012",
+    "countryId": "au",
+    "name": "Nkosazana Dlamini-Zuma",
+    "office": "Chairperson of the African Union Commission",
+    "startDate": "2012-10-15",
+    "endDate": "2017-03-14",
+    "birthDate": "1949-01-27",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "notes": "",
+    "recordSummary": "Agenda 2063, the African Standby Force, and the first woman chairperson define the term.",
+    "counterReading": "Long-term planning and operational constraints coexist.",
+    "zodiacReading": "Rat birth sign meets Dragon term sign: a harmony reading. Boundary case: rat under Lunar New Year; ox under Gregorian-year convention."
+  },
+  {
+    "id": "au-faki-2017",
+    "countryId": "au",
+    "name": "Moussa Faki",
+    "office": "Chairperson of the African Union Commission",
+    "startDate": "2017-03-14",
+    "endDate": "2025-03-13",
+    "birthDate": "1960-06-21",
+    "isActing": false,
+    "isCurrent": false,
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "notes": "",
+    "recordSummary": "The African Continental Free Trade Area, COVID-19 response, and multiple coups define the term.",
+    "counterReading": "Integration and political instability coexist.",
+    "zodiacReading": "Rat birth sign meets Rooster term sign: a neutral reading."
+  },
+  {
+    "id": "au-youssouf-2025",
+    "countryId": "au",
+    "name": "Mahamoud Ali Youssouf",
+    "office": "Chairperson of the African Union Commission",
+    "startDate": "2025-03-13",
+    "endDate": null,
+    "birthDate": "1965-09-02",
+    "isActing": false,
+    "isCurrent": true,
+    "sourceIds": [
+      "au-commission",
+      "au-chairperson",
+      "britannica-african-union"
+    ],
+    "notes": "",
+    "recordSummary": "Institutional reform, peace operations, and the current AU agenda define the opening of the term.",
+    "counterReading": "The current term is in progress; its record is too recent for a stable retrospective reading.",
+    "zodiacReading": "Snake birth sign meets Snake term sign: a mixed reading."
+  }
+]

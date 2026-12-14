@@ -1,0 +1,2576 @@
+[
+  {
+    "id": "dip-usa-gbr-un",
+    "countryA": "usa",
+    "countryB": "gbr",
+    "date": "1945-06-26",
+    "title": "United Nations Charter",
+    "description": "The United States and Britain help establish the postwar United Nations framework.",
+    "tone": "positive",
+    "tags": [
+      "united-nations",
+      "charter",
+      "postwar"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-usa-gbr-falklands",
+    "countryA": "usa",
+    "countryB": "gbr",
+    "date": "1982-04-02",
+    "title": "Falklands support",
+    "description": "The United States backs Britain diplomatically during the Falklands conflict.",
+    "tone": "positive",
+    "tags": [
+      "falklands",
+      "alliance",
+      "security"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-usa-gbr-iraq",
+    "countryA": "usa",
+    "countryB": "gbr",
+    "date": "2003-03-20",
+    "title": "Iraq War coalition",
+    "description": "Britain joins the US-led invasion of Iraq amid major domestic opposition.",
+    "tone": "mixed",
+    "tags": [
+      "iraq-war",
+      "coalition",
+      "controversy"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-usa-fra-nato",
+    "countryA": "usa",
+    "countryB": "fra",
+    "date": "1949-04-04",
+    "title": "NATO founding",
+    "description": "Both countries become founding members of the Atlantic alliance.",
+    "tone": "positive",
+    "tags": [
+      "nato",
+      "alliance",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-usa-fra-1966",
+    "countryA": "usa",
+    "countryB": "fra",
+    "date": "1966-03-07",
+    "title": "France leaves NATO command",
+    "description": "France withdraws from NATO integrated military command while remaining in the alliance.",
+    "tone": "negative",
+    "tags": [
+      "nato",
+      "france",
+      "security"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-usa-fra-iraq",
+    "countryA": "usa",
+    "countryB": "fra",
+    "date": "2003-03-20",
+    "title": "Iraq War split",
+    "description": "France opposes the US-led invasion of Iraq, deepening transatlantic disagreement.",
+    "tone": "negative",
+    "tags": [
+      "iraq-war",
+      "transatlantic",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-usa-rus-salt",
+    "countryA": "usa",
+    "countryB": "rus",
+    "date": "1972-05-26",
+    "title": "SALT I",
+    "description": "The United States and the Soviet Union sign the first strategic arms limitation treaty.",
+    "tone": "positive",
+    "tags": [
+      "salt",
+      "arms-control",
+      "detente"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-usa-rus-inf",
+    "countryA": "usa",
+    "countryB": "rus",
+    "date": "1987-12-08",
+    "title": "INF Treaty",
+    "description": "The two superpowers agree to eliminate an entire class of missiles.",
+    "tone": "positive",
+    "tags": [
+      "inf",
+      "arms-control",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-usa-rus-ussr-end",
+    "countryA": "usa",
+    "countryB": "rus",
+    "date": "1991-12-25",
+    "title": "Soviet dissolution",
+    "description": "The Soviet Union dissolves and the Russian Federation assumes its UN seat.",
+    "tone": "mixed",
+    "tags": [
+      "soviet-union",
+      "dissolution",
+      "russia"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-usa-rus-ukraine",
+    "countryA": "usa",
+    "countryB": "rus",
+    "date": "2022-02-24",
+    "title": "Ukraine invasion",
+    "description": "Russia launches a full-scale invasion of Ukraine; the United States leads sanctions and military aid.",
+    "tone": "negative",
+    "tags": [
+      "ukraine",
+      "war",
+      "sanctions"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-gbr-fra-dunkirk",
+    "countryA": "gbr",
+    "countryB": "fra",
+    "date": "1947-03-04",
+    "title": "Dunkirk Treaty",
+    "description": "Britain and France sign a postwar mutual defense treaty.",
+    "tone": "positive",
+    "tags": [
+      "dunkirk",
+      "defence",
+      "treaty"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-gbr-fra-suez",
+    "countryA": "gbr",
+    "countryB": "fra",
+    "date": "1956-10-29",
+    "title": "Suez intervention",
+    "description": "Britain and France intervene in Egypt and face a major diplomatic setback.",
+    "tone": "negative",
+    "tags": [
+      "suez",
+      "intervention",
+      "crisis"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-gbr-fra-channel",
+    "countryA": "gbr",
+    "countryB": "fra",
+    "date": "1986-01-20",
+    "title": "Channel Tunnel Treaty",
+    "description": "The two countries agree to build a fixed link across the Channel.",
+    "tone": "positive",
+    "tags": [
+      "channel-tunnel",
+      "infrastructure",
+      "cooperation"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-gbr-fra-saint-malo",
+    "countryA": "gbr",
+    "countryB": "fra",
+    "date": "1998-12-04",
+    "title": "Saint-Malo Declaration",
+    "description": "Britain and France launch a new European defense initiative.",
+    "tone": "positive",
+    "tags": [
+      "defence",
+      "europe",
+      "cooperation"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-gbr-rus-potsdam",
+    "countryA": "gbr",
+    "countryB": "rus",
+    "date": "1945-07-17",
+    "title": "Potsdam Conference",
+    "description": "Britain, the Soviet Union, and the United States shape the postwar settlement.",
+    "tone": "mixed",
+    "tags": [
+      "potsdam",
+      "postwar",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-gbr-rus-expulsions",
+    "countryA": "gbr",
+    "countryB": "rus",
+    "date": "1971-09-24",
+    "title": "Diplomatic expulsions",
+    "description": "Britain expels Soviet diplomats in a major Cold War intelligence dispute.",
+    "tone": "negative",
+    "tags": [
+      "cold-war",
+      "intelligence",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-gbr-rus-salisbury",
+    "countryA": "gbr",
+    "countryB": "rus",
+    "date": "2018-03-04",
+    "title": "Salisbury poisoning",
+    "description": "A nerve-agent attack triggers a major diplomatic confrontation with Russia.",
+    "tone": "negative",
+    "tags": [
+      "salisbury",
+      "russia",
+      "security"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-fra-rus-treaty",
+    "countryA": "fra",
+    "countryB": "rus",
+    "date": "1944-12-10",
+    "title": "Franco-Soviet treaty",
+    "description": "France and the Soviet Union sign a wartime alliance treaty.",
+    "tone": "positive",
+    "tags": [
+      "treaty",
+      "alliance",
+      "wwii"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-fra-rus-detente",
+    "countryA": "fra",
+    "countryB": "rus",
+    "date": "1966-06-20",
+    "title": "De Gaulle in Moscow",
+    "description": "De Gaulle visits Moscow and advances an independent French policy toward the Soviet bloc.",
+    "tone": "positive",
+    "tags": [
+      "detente",
+      "gaulle",
+      "soviet-union"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-fra-rus-nato",
+    "countryA": "fra",
+    "countryB": "rus",
+    "date": "1997-05-27",
+    "title": "NATO-Russia Founding Act",
+    "description": "NATO and Russia establish a consultative security framework.",
+    "tone": "positive",
+    "tags": [
+      "nato",
+      "russia",
+      "security"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-fra-rus-ukraine",
+    "countryA": "fra",
+    "countryB": "rus",
+    "date": "2022-02-24",
+    "title": "Ukraine invasion",
+    "description": "France joins Western sanctions and military support after Russia invades Ukraine.",
+    "tone": "negative",
+    "tags": [
+      "ukraine",
+      "war",
+      "sanctions"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-usa-deu-nato",
+    "countryA": "usa",
+    "countryB": "deu",
+    "date": "1955-05-09",
+    "title": "NATO accession",
+    "description": "West Germany joins NATO and becomes a central European ally of the United States.",
+    "tone": "positive",
+    "tags": [
+      "nato",
+      "alliance",
+      "germany"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "bundeskanzler-archive"
+    ]
+  },
+  {
+    "id": "dip-usa-deu-wall",
+    "countryA": "usa",
+    "countryB": "deu",
+    "date": "1989-11-09",
+    "title": "Berlin Wall opens",
+    "description": "The United States welcomes the opening of the Berlin Wall and German unification.",
+    "tone": "positive",
+    "tags": [
+      "berlin-wall",
+      "unification",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "bundeskanzler-archive"
+    ]
+  },
+  {
+    "id": "dip-usa-deu-ukraine",
+    "countryA": "usa",
+    "countryB": "deu",
+    "date": "2022-02-24",
+    "title": "Ukraine support",
+    "description": "The United States and Germany coordinate sanctions and military aid after Russia invades Ukraine.",
+    "tone": "mixed",
+    "tags": [
+      "ukraine",
+      "sanctions",
+      "security"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "bundeskanzler-archive"
+    ]
+  },
+  {
+    "id": "dip-gbr-deu-nato",
+    "countryA": "gbr",
+    "countryB": "deu",
+    "date": "1955-05-09",
+    "title": "NATO accession",
+    "description": "Britain supports West Germany accession to NATO.",
+    "tone": "positive",
+    "tags": [
+      "nato",
+      "alliance",
+      "germany"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "bundeskanzler-archive"
+    ]
+  },
+  {
+    "id": "dip-gbr-deu-unity",
+    "countryA": "gbr",
+    "countryB": "deu",
+    "date": "1990-10-03",
+    "title": "German reunification",
+    "description": "Britain supports German reunification within NATO and the European framework.",
+    "tone": "positive",
+    "tags": [
+      "unification",
+      "nato",
+      "europe"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "bundeskanzler-archive"
+    ]
+  },
+  {
+    "id": "dip-fra-deu-elysee",
+    "countryA": "fra",
+    "countryB": "deu",
+    "date": "1963-01-22",
+    "title": "Elysee Treaty",
+    "description": "France and West Germany establish a framework for regular consultation and cooperation.",
+    "tone": "positive",
+    "tags": [
+      "elysee-treaty",
+      "franco-german",
+      "cooperation"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "bundeskanzler-archive"
+    ]
+  },
+  {
+    "id": "dip-fra-deu-unity",
+    "countryA": "fra",
+    "countryB": "deu",
+    "date": "1990-10-03",
+    "title": "German reunification",
+    "description": "France supports German reunification within the European Community.",
+    "tone": "positive",
+    "tags": [
+      "unification",
+      "europe",
+      "germany"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "bundeskanzler-archive"
+    ]
+  },
+  {
+    "id": "dip-rus-deu-moscow",
+    "countryA": "rus",
+    "countryB": "deu",
+    "date": "1970-08-12",
+    "title": "Moscow Treaty",
+    "description": "West Germany and the Soviet Union recognize postwar borders and advance detente.",
+    "tone": "positive",
+    "tags": [
+      "moscow-treaty",
+      "detente",
+      "ostpolitik"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "bundeskanzler-archive"
+    ]
+  },
+  {
+    "id": "dip-rus-deu-ukraine",
+    "countryA": "rus",
+    "countryB": "deu",
+    "date": "2022-02-24",
+    "title": "Ukraine invasion",
+    "description": "Germany joins Western sanctions and military support after Russia invades Ukraine.",
+    "tone": "negative",
+    "tags": [
+      "ukraine",
+      "sanctions",
+      "security"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "bundeskanzler-archive"
+    ]
+  },
+  {
+    "id": "dip-usa-jpn-peace",
+    "countryA": "usa",
+    "countryB": "jpn",
+    "date": "1951-09-08",
+    "title": "San Francisco Peace Treaty",
+    "description": "The United States and Japan sign the peace treaty that ends the occupation.",
+    "tone": "positive",
+    "tags": [
+      "peace-treaty",
+      "san-francisco",
+      "occupation"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "kantei-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-usa-jpn-security",
+    "countryA": "usa",
+    "countryB": "jpn",
+    "date": "1960-01-19",
+    "title": "Security treaty revision",
+    "description": "The United States and Japan revise their security treaty amid major protests.",
+    "tone": "mixed",
+    "tags": [
+      "security-treaty",
+      "alliance",
+      "protests"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "kantei-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-gbr-jpn-peace",
+    "countryA": "gbr",
+    "countryB": "jpn",
+    "date": "1951-09-08",
+    "title": "San Francisco Peace Treaty",
+    "description": "Britain signs the San Francisco peace treaty with Japan.",
+    "tone": "positive",
+    "tags": [
+      "peace-treaty",
+      "san-francisco",
+      "postwar"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "kantei-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-gbr-jpn-g7",
+    "countryA": "gbr",
+    "countryB": "jpn",
+    "date": "2023-05-19",
+    "title": "Hiroshima G7 summit",
+    "description": "Japan hosts the G7 summit in Hiroshima with Britain participating.",
+    "tone": "positive",
+    "tags": [
+      "g7",
+      "hiroshima",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "kantei-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-fra-jpn-peace",
+    "countryA": "fra",
+    "countryB": "jpn",
+    "date": "1951-09-08",
+    "title": "San Francisco Peace Treaty",
+    "description": "France signs the San Francisco peace treaty with Japan.",
+    "tone": "positive",
+    "tags": [
+      "peace-treaty",
+      "san-francisco",
+      "postwar"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "kantei-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-fra-jpn-g7",
+    "countryA": "fra",
+    "countryB": "jpn",
+    "date": "2019-08-24",
+    "title": "Biarritz G7",
+    "description": "France and Japan coordinate at the G7 summit in Biarritz.",
+    "tone": "positive",
+    "tags": [
+      "g7",
+      "biarritz",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "kantei-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-rus-jpn-declaration",
+    "countryA": "rus",
+    "countryB": "jpn",
+    "date": "1956-10-19",
+    "title": "Japan-Soviet Joint Declaration",
+    "description": "Japan and the Soviet Union restore diplomatic relations and end the state of war.",
+    "tone": "positive",
+    "tags": [
+      "soviet-union",
+      "normalization",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "kantei-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-rus-jpn-sanctions",
+    "countryA": "rus",
+    "countryB": "jpn",
+    "date": "2022-02-24",
+    "title": "Ukraine sanctions",
+    "description": "Japan joins Western sanctions against Russia after the invasion of Ukraine.",
+    "tone": "negative",
+    "tags": [
+      "ukraine",
+      "sanctions",
+      "russia"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "kantei-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-usa-ind-nuclear",
+    "countryA": "usa",
+    "countryB": "ind",
+    "date": "2008-10-01",
+    "title": "Civil nuclear agreement",
+    "description": "The United States and India implement a civil nuclear cooperation agreement.",
+    "tone": "positive",
+    "tags": [
+      "nuclear",
+      "agreement",
+      "united-states"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "pmindia-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-usa-ind-quad",
+    "countryA": "usa",
+    "countryB": "ind",
+    "date": "2021-09-24",
+    "title": "Quad summit",
+    "description": "The United States, India, Japan, and Australia deepen the Quad partnership.",
+    "tone": "positive",
+    "tags": [
+      "quad",
+      "indo-pacific",
+      "security"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "pmindia-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-gbr-ind-independence",
+    "countryA": "gbr",
+    "countryB": "ind",
+    "date": "1947-08-15",
+    "title": "Indian independence",
+    "description": "India becomes independent from British rule.",
+    "tone": "mixed",
+    "tags": [
+      "independence",
+      "partition",
+      "decolonization"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "pmindia-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-gbr-ind-roadmap",
+    "countryA": "gbr",
+    "countryB": "ind",
+    "date": "2021-05-04",
+    "title": "Roadmap 2030",
+    "description": "Britain and India agree a roadmap for closer trade and technology ties.",
+    "tone": "positive",
+    "tags": [
+      "roadmap",
+      "trade",
+      "technology"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "pmindia-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-fra-ind-partnership",
+    "countryA": "fra",
+    "countryB": "ind",
+    "date": "1998-01-26",
+    "title": "Strategic partnership",
+    "description": "France and India establish a strategic partnership.",
+    "tone": "positive",
+    "tags": [
+      "partnership",
+      "strategic",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "pmindia-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-fra-ind-rafale",
+    "countryA": "fra",
+    "countryB": "ind",
+    "date": "2016-09-23",
+    "title": "Rafale agreement",
+    "description": "India agrees to buy French Rafale fighter aircraft.",
+    "tone": "mixed",
+    "tags": [
+      "rafale",
+      "defence",
+      "procurement"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "pmindia-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-rus-ind-treaty",
+    "countryA": "rus",
+    "countryB": "ind",
+    "date": "1971-08-09",
+    "title": "Treaty of Peace and Friendship",
+    "description": "India and the Soviet Union sign a treaty of peace and friendship.",
+    "tone": "positive",
+    "tags": [
+      "soviet-union",
+      "treaty",
+      "security"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "pmindia-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-rus-ind-strategic",
+    "countryA": "rus",
+    "countryB": "ind",
+    "date": "2000-10-03",
+    "title": "Strategic partnership",
+    "description": "Russia and India declare a strategic partnership.",
+    "tone": "positive",
+    "tags": [
+      "russia",
+      "partnership",
+      "defence"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "pmindia-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-usa-can-freetrade",
+    "countryA": "usa",
+    "countryB": "can",
+    "date": "1988-12-31",
+    "title": "Canada-US Free Trade Agreement",
+    "description": "Canada and the United States implement a bilateral free trade agreement.",
+    "tone": "positive",
+    "tags": [
+      "free-trade",
+      "trade",
+      "united-states"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "pm-canada-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-usa-can-usmca",
+    "countryA": "usa",
+    "countryB": "can",
+    "date": "2020-07-01",
+    "title": "USMCA",
+    "description": "The United States, Canada, and Mexico implement the USMCA.",
+    "tone": "positive",
+    "tags": [
+      "usmca",
+      "trade",
+      "north-america"
+    ],
+    "sourceIds": [
+      "whitehouse-presidents",
+      "pm-canada-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-gbr-can-wwii",
+    "countryA": "gbr",
+    "countryB": "can",
+    "date": "1945-05-08",
+    "title": "Victory in Europe",
+    "description": "Britain and Canada mark the end of the war in Europe.",
+    "tone": "positive",
+    "tags": [
+      "wwii",
+      "victory",
+      "alliance"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "pm-canada-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-gbr-can-canada-act",
+    "countryA": "gbr",
+    "countryB": "can",
+    "date": "1982-04-17",
+    "title": "Canada Act",
+    "description": "Britain and Canada complete the constitutional patriation process.",
+    "tone": "positive",
+    "tags": [
+      "constitution",
+      "patriation",
+      "sovereignty"
+    ],
+    "sourceIds": [
+      "gov-uk-past-pms",
+      "pm-canada-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-fra-can-un",
+    "countryA": "fra",
+    "countryB": "can",
+    "date": "1945-06-26",
+    "title": "United Nations Charter",
+    "description": "France and Canada become founding participants in the United Nations.",
+    "tone": "positive",
+    "tags": [
+      "united-nations",
+      "charter",
+      "postwar"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "pm-canada-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-fra-can-g7",
+    "countryA": "fra",
+    "countryB": "can",
+    "date": "2018-06-08",
+    "title": "Charlevoix G7",
+    "description": "France and Canada coordinate at the G7 summit in Charlevoix.",
+    "tone": "mixed",
+    "tags": [
+      "g7",
+      "summit",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "elysee-presidents",
+      "pm-canada-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-rus-can-un",
+    "countryA": "rus",
+    "countryB": "can",
+    "date": "1945-06-26",
+    "title": "United Nations Charter",
+    "description": "The Soviet Union and Canada become founding participants in the United Nations.",
+    "tone": "positive",
+    "tags": [
+      "united-nations",
+      "charter",
+      "postwar"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "pm-canada-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-rus-can-sanctions",
+    "countryA": "rus",
+    "countryB": "can",
+    "date": "2022-02-24",
+    "title": "Ukraine sanctions",
+    "description": "Canada joins Western sanctions against Russia after the invasion of Ukraine.",
+    "tone": "negative",
+    "tags": [
+      "ukraine",
+      "sanctions",
+      "russia"
+    ],
+    "sourceIds": [
+      "kremlin-presidents",
+      "pm-canada-prime-ministers"
+    ]
+  },
+  {
+    "id": "dip-aus-usa-anzus",
+    "countryA": "aus",
+    "countryB": "usa",
+    "date": "1951-09-01",
+    "title": "ANZUS Treaty",
+    "description": "Australia, New Zealand, and the United States establish a Pacific security alliance.",
+    "tone": "positive",
+    "tags": [
+      "anzus",
+      "alliance",
+      "security"
+    ],
+    "sourceIds": [
+      "dfat-australia-relations",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-aus-usa-aukus",
+    "countryA": "aus",
+    "countryB": "usa",
+    "date": "2021-09-15",
+    "title": "AUKUS partnership",
+    "description": "Australia and the United States join the United Kingdom in a new security and technology partnership.",
+    "tone": "positive",
+    "tags": [
+      "aukus",
+      "alliance",
+      "submarines"
+    ],
+    "sourceIds": [
+      "dfat-australia-relations",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-aus-gbr-vj",
+    "countryA": "aus",
+    "countryB": "gbr",
+    "date": "1945-08-15",
+    "title": "Victory over Japan",
+    "description": "Australia and Britain mark the end of the Pacific War and begin postwar reconstruction.",
+    "tone": "positive",
+    "tags": [
+      "wwii",
+      "victory",
+      "alliance"
+    ],
+    "sourceIds": [
+      "dfat-australia-relations",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-aus-gbr-aukus",
+    "countryA": "aus",
+    "countryB": "gbr",
+    "date": "2021-09-15",
+    "title": "AUKUS partnership",
+    "description": "Australia and the United Kingdom join the United States in a new security partnership.",
+    "tone": "positive",
+    "tags": [
+      "aukus",
+      "alliance",
+      "submarines"
+    ],
+    "sourceIds": [
+      "dfat-australia-relations",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-aus-fra-submarines",
+    "countryA": "aus",
+    "countryB": "fra",
+    "date": "2016-04-26",
+    "title": "Attack-class submarine contract",
+    "description": "Australia selects a French design for its next generation of submarines.",
+    "tone": "positive",
+    "tags": [
+      "submarines",
+      "defence",
+      "contract"
+    ],
+    "sourceIds": [
+      "dfat-australia-relations",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-aus-fra-cancellation",
+    "countryA": "aus",
+    "countryB": "fra",
+    "date": "2021-09-15",
+    "title": "Submarine contract cancelled",
+    "description": "Australia cancels the French submarine contract while announcing AUKUS, creating a diplomatic rupture.",
+    "tone": "negative",
+    "tags": [
+      "submarines",
+      "aukus",
+      "rupture"
+    ],
+    "sourceIds": [
+      "dfat-australia-relations",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-aus-rus-un",
+    "countryA": "aus",
+    "countryB": "rus",
+    "date": "1945-06-26",
+    "title": "United Nations Charter",
+    "description": "Australia and the Soviet Union become founding participants in the United Nations.",
+    "tone": "positive",
+    "tags": [
+      "united-nations",
+      "charter",
+      "postwar"
+    ],
+    "sourceIds": [
+      "dfat-australia-relations",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-aus-rus-mh17",
+    "countryA": "aus",
+    "countryB": "rus",
+    "date": "2014-07-17",
+    "title": "MH17 downing",
+    "description": "Australia and Russia enter a severe diplomatic dispute after Malaysia Airlines flight MH17 is downed over Ukraine.",
+    "tone": "negative",
+    "tags": [
+      "mh17",
+      "ukraine",
+      "sanctions"
+    ],
+    "sourceIds": [
+      "dfat-australia-relations",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-ita-usa-nato",
+    "countryA": "ita",
+    "countryB": "usa",
+    "date": "1949-04-04",
+    "title": "NATO founding",
+    "description": "Italy and the United States become founding members of NATO.",
+    "tone": "positive",
+    "tags": [
+      "nato",
+      "alliance",
+      "cold-war"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-ita-usa-iraq",
+    "countryA": "ita",
+    "countryB": "usa",
+    "date": "2003-03-20",
+    "title": "Iraq war support",
+    "description": "Italy supports the US-led intervention in Iraq amid domestic opposition.",
+    "tone": "mixed",
+    "tags": [
+      "iraq",
+      "war",
+      "united-states"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-ita-gbr-postwar",
+    "countryA": "ita",
+    "countryB": "gbr",
+    "date": "1945-07-26",
+    "title": "Postwar cooperation",
+    "description": "Italy and Britain begin rebuilding diplomatic cooperation after the war.",
+    "tone": "positive",
+    "tags": [
+      "postwar",
+      "diplomacy",
+      "reconstruction"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-ita-gbr-migration",
+    "countryA": "ita",
+    "countryB": "gbr",
+    "date": "2023-04-27",
+    "title": "Migration cooperation",
+    "description": "Italy and Britain announce closer cooperation on migration and border policy.",
+    "tone": "mixed",
+    "tags": [
+      "migration",
+      "border-policy",
+      "cooperation"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-ita-fra-rome-treaty",
+    "countryA": "ita",
+    "countryB": "fra",
+    "date": "1957-03-25",
+    "title": "Treaty of Rome",
+    "description": "Italy and France join the founding treaty of the European Economic Community.",
+    "tone": "positive",
+    "tags": [
+      "rome-treaty",
+      "europe",
+      "integration"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-ita-fra-quirinal",
+    "countryA": "ita",
+    "countryB": "fra",
+    "date": "2021-11-26",
+    "title": "Quirinal Treaty",
+    "description": "Italy and France sign a bilateral treaty strengthening cooperation.",
+    "tone": "positive",
+    "tags": [
+      "quirinal-treaty",
+      "bilateral",
+      "europe"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-ita-rus-energy",
+    "countryA": "ita",
+    "countryB": "rus",
+    "date": "2006-03-14",
+    "title": "Energy cooperation",
+    "description": "Italian and Russian energy companies sign a major long-term cooperation agreement.",
+    "tone": "mixed",
+    "tags": [
+      "energy",
+      "gas",
+      "russia"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-ita-rus-ukraine",
+    "countryA": "ita",
+    "countryB": "rus",
+    "date": "2022-02-24",
+    "title": "Ukraine sanctions",
+    "description": "Italy joins European sanctions against Russia after the invasion of Ukraine.",
+    "tone": "negative",
+    "tags": [
+      "ukraine",
+      "sanctions",
+      "russia"
+    ],
+    "sourceIds": [
+      "italy-governo-cabinets",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-bra-usa-rio-treaty",
+    "countryA": "bra",
+    "countryB": "usa",
+    "date": "1947-09-02",
+    "title": "Rio Treaty",
+    "description": "Brazil and the United States sign the Inter-American Treaty of Reciprocal Assistance.",
+    "tone": "positive",
+    "tags": [
+      "rio-treaty",
+      "alliance",
+      "hemisphere"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-bra-usa-cold-war",
+    "countryA": "bra",
+    "countryB": "usa",
+    "date": "1964-04-02",
+    "title": "Post-coup recognition",
+    "description": "The United States quickly recognizes the military government installed in Brazil.",
+    "tone": "negative",
+    "tags": [
+      "cold-war",
+      "military",
+      "recognition"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-bra-gbr-vj",
+    "countryA": "bra",
+    "countryB": "gbr",
+    "date": "1945-05-08",
+    "title": "Victory in Europe",
+    "description": "Brazil and Britain mark the Allied victory after Brazil sends troops to the Italian campaign.",
+    "tone": "positive",
+    "tags": [
+      "wwii",
+      "victory",
+      "alliance"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-bra-gbr-cop26",
+    "countryA": "bra",
+    "countryB": "gbr",
+    "date": "2021-11-01",
+    "title": "COP26 climate cooperation",
+    "description": "Brazil and Britain engage in climate negotiations at the Glasgow summit.",
+    "tone": "mixed",
+    "tags": [
+      "cop26",
+      "climate",
+      "cooperation"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-bra-fra-partnership",
+    "countryA": "bra",
+    "countryB": "fra",
+    "date": "2006-05-25",
+    "title": "Brazil-France strategic partnership",
+    "description": "Brazil and France establish a strategic partnership covering defence, trade, and technology.",
+    "tone": "positive",
+    "tags": [
+      "strategic-partnership",
+      "defence",
+      "trade"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-bra-fra-amazon",
+    "countryA": "bra",
+    "countryB": "fra",
+    "date": "2019-08-26",
+    "title": "Amazon fires dispute",
+    "description": "France and Brazil clash over international responses to Amazon fires.",
+    "tone": "negative",
+    "tags": [
+      "amazon",
+      "environment",
+      "dispute"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-bra-rus-brics",
+    "countryA": "bra",
+    "countryB": "rus",
+    "date": "2009-06-16",
+    "title": "BRICS summit",
+    "description": "Brazil and Russia join the first BRICS summit in Yekaterinburg.",
+    "tone": "positive",
+    "tags": [
+      "brics",
+      "multipolarity",
+      "summit"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-bra-rus-ukraine",
+    "countryA": "bra",
+    "countryB": "rus",
+    "date": "2022-02-24",
+    "title": "Ukraine war diplomacy",
+    "description": "Brazil seeks a negotiated position after Russia invades Ukraine.",
+    "tone": "mixed",
+    "tags": [
+      "ukraine",
+      "diplomacy",
+      "neutrality"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-mex-usa-victory",
+    "countryA": "mex",
+    "countryB": "usa",
+    "date": "1945-05-08",
+    "title": "Allied victory in Europe",
+    "description": "Mexico and the United States mark the Allied victory after wartime cooperation.",
+    "tone": "positive",
+    "tags": [
+      "wwii",
+      "alliance",
+      "victory"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-mex-usa-nafta",
+    "countryA": "mex",
+    "countryB": "usa",
+    "date": "1992-12-17",
+    "title": "NAFTA signed",
+    "description": "Mexico and the United States sign the North American Free Trade Agreement with Canada.",
+    "tone": "positive",
+    "tags": [
+      "nafta",
+      "trade",
+      "north-america"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-mex-usa-migration",
+    "countryA": "mex",
+    "countryB": "usa",
+    "date": "2019-06-07",
+    "title": "Migration agreement",
+    "description": "Mexico and the United States reach an agreement on migration enforcement after tariff threats.",
+    "tone": "mixed",
+    "tags": [
+      "migration",
+      "tariffs",
+      "border"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-mex-gbr-un",
+    "countryA": "mex",
+    "countryB": "gbr",
+    "date": "1945-10-24",
+    "title": "United Nations founding",
+    "description": "Mexico and Britain participate in the founding of the United Nations.",
+    "tone": "positive",
+    "tags": [
+      "united-nations",
+      "multilateralism",
+      "postwar"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-mex-fra-unesco",
+    "countryA": "mex",
+    "countryB": "fra",
+    "date": "1946-11-04",
+    "title": "UNESCO Constitution",
+    "description": "Mexico and France join the new United Nations cultural and educational framework.",
+    "tone": "positive",
+    "tags": [
+      "unesco",
+      "culture",
+      "multilateralism"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-mex-rus-un",
+    "countryA": "mex",
+    "countryB": "rus",
+    "date": "1945-06-26",
+    "title": "United Nations Charter",
+    "description": "Mexico and the Soviet Union participate in the founding of the United Nations.",
+    "tone": "positive",
+    "tags": [
+      "united-nations",
+      "charter",
+      "postwar"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-mex-rus-ukraine",
+    "countryA": "mex",
+    "countryB": "rus",
+    "date": "2022-02-24",
+    "title": "Ukraine war diplomacy",
+    "description": "Mexico seeks a diplomatic position after Russia invades Ukraine.",
+    "tone": "mixed",
+    "tags": [
+      "ukraine",
+      "diplomacy",
+      "neutrality"
+    ],
+    "sourceIds": [
+      "mexico-presidencia-expresidentes",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-arg-usa-rio-treaty",
+    "countryA": "arg",
+    "countryB": "usa",
+    "date": "1947-09-02",
+    "title": "Rio Treaty",
+    "description": "Argentina and the United States sign the Inter-American Treaty of Reciprocal Assistance.",
+    "tone": "positive",
+    "tags": [
+      "rio-treaty",
+      "alliance",
+      "hemisphere"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-arg-usa-imf",
+    "countryA": "arg",
+    "countryB": "usa",
+    "date": "2018-06-20",
+    "title": "IMF financial support",
+    "description": "Argentina secures a major IMF credit line during a currency crisis.",
+    "tone": "mixed",
+    "tags": [
+      "imf",
+      "currency",
+      "economy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-arg-gbr-falklands",
+    "countryA": "arg",
+    "countryB": "gbr",
+    "date": "1982-04-02",
+    "title": "Falklands War",
+    "description": "Argentina invades the Falkland Islands and enters a war with the United Kingdom.",
+    "tone": "negative",
+    "tags": [
+      "falklands",
+      "war",
+      "sovereignty"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-arg-gbr-relations",
+    "countryA": "arg",
+    "countryB": "gbr",
+    "date": "1990-02-15",
+    "title": "Diplomatic relations restored",
+    "description": "Argentina and Britain restore diplomatic relations after the Falklands conflict.",
+    "tone": "positive",
+    "tags": [
+      "falklands",
+      "diplomacy",
+      "reconciliation"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-arg-fra-falklands",
+    "countryA": "arg",
+    "countryB": "fra",
+    "date": "1982-04-02",
+    "title": "Falklands alignment",
+    "description": "France supports Britain during the Falklands conflict, straining relations with Argentina.",
+    "tone": "negative",
+    "tags": [
+      "falklands",
+      "sanctions",
+      "alliance"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-arg-fra-g20",
+    "countryA": "arg",
+    "countryB": "fra",
+    "date": "2018-11-30",
+    "title": "Buenos Aires G20",
+    "description": "Argentina hosts the G20 summit in Buenos Aires with French participation.",
+    "tone": "positive",
+    "tags": [
+      "g20",
+      "buenos-aires",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-arg-rus-energy",
+    "countryA": "arg",
+    "countryB": "rus",
+    "date": "2015-04-23",
+    "title": "Energy cooperation",
+    "description": "Argentina and Russia expand energy and investment cooperation.",
+    "tone": "mixed",
+    "tags": [
+      "energy",
+      "investment",
+      "russia"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-arg-rus-ukraine",
+    "countryA": "arg",
+    "countryB": "rus",
+    "date": "2022-02-24",
+    "title": "Ukraine war diplomacy",
+    "description": "Argentina seeks a diplomatic position after Russia invades Ukraine.",
+    "tone": "mixed",
+    "tags": [
+      "ukraine",
+      "diplomacy",
+      "neutrality"
+    ],
+    "sourceIds": [
+      "argentina-casarosada",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-kor-usa-mutual-defense",
+    "countryA": "kor",
+    "countryB": "usa",
+    "date": "1953-10-01",
+    "title": "Mutual Defense Treaty",
+    "description": "South Korea and the United States sign a mutual defense treaty.",
+    "tone": "positive",
+    "tags": [
+      "alliance",
+      "security",
+      "mutual-defense"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-kor-usa-singapore",
+    "countryA": "kor",
+    "countryB": "usa",
+    "date": "2018-06-12",
+    "title": "Singapore summit support",
+    "description": "South Korea welcomes the US-North Korea summit in Singapore.",
+    "tone": "positive",
+    "tags": [
+      "north-korea",
+      "summit",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-kor-usa-washington",
+    "countryA": "kor",
+    "countryB": "usa",
+    "date": "2023-04-26",
+    "title": "Washington Declaration",
+    "description": "South Korea and the United States deepen nuclear and security coordination.",
+    "tone": "positive",
+    "tags": [
+      "alliance",
+      "nuclear",
+      "security"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-kor-gbr-korean-war",
+    "countryA": "kor",
+    "countryB": "gbr",
+    "date": "1950-07-01",
+    "title": "British participation in Korean War",
+    "description": "Britain joins the UN coalition defending South Korea.",
+    "tone": "mixed",
+    "tags": [
+      "korean-war",
+      "united-nations",
+      "alliance"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-kor-gbr-downing",
+    "countryA": "kor",
+    "countryB": "gbr",
+    "date": "2023-11-22",
+    "title": "Downing Street Accord",
+    "description": "South Korea and Britain announce a new strategic partnership.",
+    "tone": "positive",
+    "tags": [
+      "strategic-partnership",
+      "trade",
+      "defence"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-kor-fra-korean-war",
+    "countryA": "kor",
+    "countryB": "fra",
+    "date": "1950-10-01",
+    "title": "French battalion in Korea",
+    "description": "France sends a battalion to support the UN defense of South Korea.",
+    "tone": "mixed",
+    "tags": [
+      "korean-war",
+      "united-nations",
+      "alliance"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-kor-rus-normalization",
+    "countryA": "kor",
+    "countryB": "rus",
+    "date": "1990-09-30",
+    "title": "Seoul-Moscow normalization",
+    "description": "South Korea and the Soviet Union establish diplomatic relations.",
+    "tone": "positive",
+    "tags": [
+      "normalization",
+      "diplomacy",
+      "post-cold-war"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-kor-rus-ukraine",
+    "countryA": "kor",
+    "countryB": "rus",
+    "date": "2022-02-24",
+    "title": "Ukraine sanctions",
+    "description": "South Korea joins international sanctions after Russia invades Ukraine.",
+    "tone": "negative",
+    "tags": [
+      "ukraine",
+      "sanctions",
+      "russia"
+    ],
+    "sourceIds": [
+      "south-korea-president-office",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-idn-usa-partnership",
+    "countryA": "idn",
+    "countryB": "usa",
+    "date": "2015-10-26",
+    "title": "Strategic partnership",
+    "description": "Indonesia and the United States elevate their bilateral relationship to a strategic partnership.",
+    "tone": "positive",
+    "tags": [
+      "strategic-partnership",
+      "diplomacy",
+      "united-states"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-idn-usa-prabowo",
+    "countryA": "idn",
+    "countryB": "usa",
+    "date": "2024-11-12",
+    "title": "Prabowo visits Washington",
+    "description": "President Prabowo Subianto meets US leaders to discuss trade, security, and regional cooperation.",
+    "tone": "positive",
+    "tags": [
+      "state-visit",
+      "trade",
+      "security"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-idn-gbr-1945",
+    "countryA": "idn",
+    "countryB": "gbr",
+    "date": "1945-10-01",
+    "title": "British troops in Java",
+    "description": "British forces arrive in Java during the Indonesian National Revolution, creating tension with republican authorities.",
+    "tone": "negative",
+    "tags": [
+      "revolution",
+      "britain",
+      "military"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-idn-fra-partnership",
+    "countryA": "idn",
+    "countryB": "fra",
+    "date": "2011-07-01",
+    "title": "Indonesia-France partnership",
+    "description": "Indonesia and France establish a strategic partnership covering defence, energy, and culture.",
+    "tone": "positive",
+    "tags": [
+      "strategic-partnership",
+      "defence",
+      "culture"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-idn-rus-defence",
+    "countryA": "idn",
+    "countryB": "rus",
+    "date": "2006-12-01",
+    "title": "Defence cooperation",
+    "description": "Indonesia and Russia expand defence and technical cooperation.",
+    "tone": "mixed",
+    "tags": [
+      "defence",
+      "russia",
+      "cooperation"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-idn-rus-g20",
+    "countryA": "idn",
+    "countryB": "rus",
+    "date": "2022-11-15",
+    "title": "G20 Bali diplomacy",
+    "description": "Indonesia hosts the G20 summit amid disagreement over Russia's war in Ukraine.",
+    "tone": "mixed",
+    "tags": [
+      "g20",
+      "bali",
+      "russia"
+    ],
+    "sourceIds": [
+      "indonesia-president-office",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-tur-usa-truman",
+    "countryA": "tur",
+    "countryB": "usa",
+    "date": "1947-07-12",
+    "title": "Truman Doctrine agreement",
+    "description": "Turkey and the United States sign an aid agreement under the Truman Doctrine.",
+    "tone": "positive",
+    "tags": [
+      "truman-doctrine",
+      "cold-war",
+      "aid"
+    ],
+    "sourceIds": [
+      "turkey-presidency",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-tur-usa-nato",
+    "countryA": "tur",
+    "countryB": "usa",
+    "date": "1952-02-18",
+    "title": "NATO membership",
+    "description": "Turkey joins NATO together with Greece.",
+    "tone": "positive",
+    "tags": [
+      "nato",
+      "alliance",
+      "security"
+    ],
+    "sourceIds": [
+      "turkey-presidency",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-tur-usa-iraq",
+    "countryA": "tur",
+    "countryB": "usa",
+    "date": "2003-03-01",
+    "title": "Iraq deployment rejected",
+    "description": "Parliament rejects a motion allowing US forces to use Turkey for the Iraq invasion.",
+    "tone": "mixed",
+    "tags": [
+      "iraq",
+      "parliament",
+      "united-states"
+    ],
+    "sourceIds": [
+      "turkey-parliament",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-tur-gbr-nato",
+    "countryA": "tur",
+    "countryB": "gbr",
+    "date": "1952-02-18",
+    "title": "NATO accession",
+    "description": "Turkey and Britain become NATO allies.",
+    "tone": "positive",
+    "tags": [
+      "nato",
+      "alliance",
+      "security"
+    ],
+    "sourceIds": [
+      "turkey-presidency",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-tur-gbr-partnership",
+    "countryA": "tur",
+    "countryB": "gbr",
+    "date": "2010-07-27",
+    "title": "Strategic partnership",
+    "description": "Turkey and Britain announce a strategic partnership covering trade and defence.",
+    "tone": "positive",
+    "tags": [
+      "strategic-partnership",
+      "trade",
+      "defence"
+    ],
+    "sourceIds": [
+      "turkey-presidency",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-tur-fra-eu",
+    "countryA": "tur",
+    "countryB": "fra",
+    "date": "2005-10-03",
+    "title": "EU accession talks",
+    "description": "The European Union opens accession negotiations with Turkey.",
+    "tone": "mixed",
+    "tags": [
+      "european-union",
+      "accession",
+      "france"
+    ],
+    "sourceIds": [
+      "turkey-presidency",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-tur-fra-mediterranean",
+    "countryA": "tur",
+    "countryB": "fra",
+    "date": "2020-08-13",
+    "title": "Mediterranean tensions",
+    "description": "Turkey and France clash over maritime boundaries and energy exploration in the eastern Mediterranean.",
+    "tone": "negative",
+    "tags": [
+      "mediterranean",
+      "maritime",
+      "dispute"
+    ],
+    "sourceIds": [
+      "turkey-presidency",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-tur-rus-akkuyu",
+    "countryA": "tur",
+    "countryB": "rus",
+    "date": "2010-05-12",
+    "title": "Akkuyu nuclear agreement",
+    "description": "Turkey and Russia sign an agreement to build the Akkuyu nuclear power plant.",
+    "tone": "positive",
+    "tags": [
+      "nuclear",
+      "energy",
+      "russia"
+    ],
+    "sourceIds": [
+      "turkey-presidency",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-tur-rus-jet",
+    "countryA": "tur",
+    "countryB": "rus",
+    "date": "2015-11-24",
+    "title": "Russian jet shootdown",
+    "description": "Turkey shoots down a Russian jet near the Syrian border, triggering a diplomatic crisis.",
+    "tone": "negative",
+    "tags": [
+      "russia",
+      "jet",
+      "syria"
+    ],
+    "sourceIds": [
+      "turkey-presidency",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-sau-usa-quincy",
+    "countryA": "sau",
+    "countryB": "usa",
+    "date": "1945-02-14",
+    "title": "Quincy meeting",
+    "description": "King Abdulaziz meets Franklin Roosevelt aboard the USS Quincy.",
+    "tone": "positive",
+    "tags": [
+      "oil",
+      "united-states",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-sau-usa-embargo",
+    "countryA": "sau",
+    "countryB": "usa",
+    "date": "1973-10-17",
+    "title": "Oil embargo",
+    "description": "Saudi Arabia leads the oil embargo during the October War.",
+    "tone": "negative",
+    "tags": [
+      "oil-embargo",
+      "energy",
+      "regional-conflict"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-sau-usa-trump",
+    "countryA": "sau",
+    "countryB": "usa",
+    "date": "2017-05-20",
+    "title": "Riyadh summit",
+    "description": "Saudi Arabia and the United States announce major arms and investment agreements.",
+    "tone": "positive",
+    "tags": [
+      "riyadh",
+      "arms",
+      "investment"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-sau-gbr-un",
+    "countryA": "sau",
+    "countryB": "gbr",
+    "date": "1945-10-24",
+    "title": "United Nations founding",
+    "description": "Saudi Arabia and Britain participate in the founding of the United Nations.",
+    "tone": "positive",
+    "tags": [
+      "united-nations",
+      "multilateralism",
+      "postwar"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-sau-gbr-yamamah",
+    "countryA": "sau",
+    "countryB": "gbr",
+    "date": "1985-09-26",
+    "title": "Al Yamamah agreement",
+    "description": "Saudi Arabia and Britain announce a major defence procurement agreement.",
+    "tone": "mixed",
+    "tags": [
+      "defence",
+      "arms",
+      "trade"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-sau-fra-dialogue",
+    "countryA": "sau",
+    "countryB": "fra",
+    "date": "2018-04-10",
+    "title": "Saudi-France strategic dialogue",
+    "description": "Saudi Arabia and France expand cultural, economic, and strategic cooperation.",
+    "tone": "positive",
+    "tags": [
+      "strategic-dialogue",
+      "culture",
+      "investment"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-sau-rus-opec",
+    "countryA": "sau",
+    "countryB": "rus",
+    "date": "2016-11-30",
+    "title": "OPEC production agreement",
+    "description": "Saudi Arabia and Russia coordinate oil production limits.",
+    "tone": "mixed",
+    "tags": [
+      "opec",
+      "oil",
+      "russia"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-sau-rus-ukraine",
+    "countryA": "sau",
+    "countryB": "rus",
+    "date": "2022-02-24",
+    "title": "Ukraine war diplomacy",
+    "description": "Saudi Arabia seeks a balancing role after Russia invades Ukraine.",
+    "tone": "mixed",
+    "tags": [
+      "ukraine",
+      "diplomacy",
+      "neutrality"
+    ],
+    "sourceIds": [
+      "saudi-government-portal",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-zaf-usa-sanctions",
+    "countryA": "zaf",
+    "countryB": "usa",
+    "date": "1986-10-02",
+    "title": "Anti-apartheid sanctions",
+    "description": "The United States enacts comprehensive sanctions against apartheid South Africa.",
+    "tone": "mixed",
+    "tags": [
+      "apartheid",
+      "sanctions",
+      "united-states"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-zaf-usa-mandela",
+    "countryA": "zaf",
+    "countryB": "usa",
+    "date": "1994-10-04",
+    "title": "Mandela visit to Washington",
+    "description": "President Mandela visits Washington after South Africa democratic transition.",
+    "tone": "positive",
+    "tags": [
+      "mandela",
+      "state-visit",
+      "democracy"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-zaf-gbr-commonwealth",
+    "countryA": "zaf",
+    "countryB": "gbr",
+    "date": "1961-05-31",
+    "title": "Republic leaves the Commonwealth",
+    "description": "South Africa becomes a republic and withdraws from the Commonwealth.",
+    "tone": "negative",
+    "tags": [
+      "republic",
+      "commonwealth",
+      "apartheid"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-zaf-gbr-transition",
+    "countryA": "zaf",
+    "countryB": "gbr",
+    "date": "1994-05-11",
+    "title": "Democratic transition",
+    "description": "Britain welcomes the first democratic South African government.",
+    "tone": "positive",
+    "tags": [
+      "democracy",
+      "mandela",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-zaf-fra-sanctions",
+    "countryA": "zaf",
+    "countryB": "fra",
+    "date": "1985-07-01",
+    "title": "French sanctions",
+    "description": "France restricts economic and cultural relations with apartheid South Africa.",
+    "tone": "negative",
+    "tags": [
+      "apartheid",
+      "sanctions",
+      "france"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-zaf-fra-mandela",
+    "countryA": "zaf",
+    "countryB": "fra",
+    "date": "1996-07-11",
+    "title": "Mandela state visit",
+    "description": "President Mandela visits France to expand democratic and economic cooperation.",
+    "tone": "positive",
+    "tags": [
+      "mandela",
+      "state-visit",
+      "cooperation"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-zaf-rus-relations",
+    "countryA": "zaf",
+    "countryB": "rus",
+    "date": "1992-02-28",
+    "title": "Post-Soviet relations",
+    "description": "South Africa establishes diplomatic relations with the Russian Federation.",
+    "tone": "positive",
+    "tags": [
+      "russia",
+      "diplomacy",
+      "post-cold-war"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-zaf-rus-ukraine",
+    "countryA": "zaf",
+    "countryB": "rus",
+    "date": "2022-02-24",
+    "title": "Ukraine war diplomacy",
+    "description": "South Africa adopts a non-aligned position after Russia invades Ukraine.",
+    "tone": "mixed",
+    "tags": [
+      "ukraine",
+      "diplomacy",
+      "non-alignment"
+    ],
+    "sourceIds": [
+      "south-africa-presidency",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-eu-usa-transatlantic",
+    "countryA": "eu",
+    "countryB": "usa",
+    "date": "1990-11-23",
+    "title": "Transatlantic Declaration",
+    "description": "The European Community and the United States issue a formal transatlantic declaration.",
+    "tone": "positive",
+    "tags": [
+      "transatlantic",
+      "cooperation",
+      "united-states"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-eu-usa-trade",
+    "countryA": "eu",
+    "countryB": "usa",
+    "date": "2013-07-08",
+    "title": "Transatlantic trade talks",
+    "description": "The EU and the United States launch negotiations for a transatlantic trade and investment partnership.",
+    "tone": "mixed",
+    "tags": [
+      "trade",
+      "negotiation",
+      "transatlantic"
+    ],
+    "sourceIds": [
+      "eu-commission-about",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-eu-gbr-brexit",
+    "countryA": "eu",
+    "countryB": "gbr",
+    "date": "2016-06-23",
+    "title": "Brexit referendum",
+    "description": "The United Kingdom votes to leave the European Union.",
+    "tone": "negative",
+    "tags": [
+      "brexit",
+      "referendum",
+      "disintegration"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-eu-fra-maastricht",
+    "countryA": "eu",
+    "countryB": "fra",
+    "date": "1992-02-07",
+    "title": "Maastricht Treaty",
+    "description": "France and its European partners sign the Treaty on European Union.",
+    "tone": "positive",
+    "tags": [
+      "maastricht",
+      "european-union",
+      "integration"
+    ],
+    "sourceIds": [
+      "eu-commission-history",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-eu-rus-partnership",
+    "countryA": "eu",
+    "countryB": "rus",
+    "date": "1997-12-01",
+    "title": "Partnership and Cooperation Agreement",
+    "description": "The EU and Russia bring a partnership and cooperation agreement into force.",
+    "tone": "positive",
+    "tags": [
+      "partnership",
+      "russia",
+      "cooperation"
+    ],
+    "sourceIds": [
+      "eu-commission-about",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-eu-rus-sanctions",
+    "countryA": "eu",
+    "countryB": "rus",
+    "date": "2022-02-24",
+    "title": "Ukraine sanctions",
+    "description": "The EU imposes sanctions after Russia invades Ukraine.",
+    "tone": "negative",
+    "tags": [
+      "ukraine",
+      "sanctions",
+      "security"
+    ],
+    "sourceIds": [
+      "eu-commission-about",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-au-usa-launch",
+    "countryA": "au",
+    "countryB": "usa",
+    "date": "2002-07-09",
+    "title": "African Union launch",
+    "description": "The United States welcomes the launch of the African Union.",
+    "tone": "positive",
+    "tags": [
+      "african-union",
+      "launch",
+      "united-states"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "whitehouse-presidents"
+    ]
+  },
+  {
+    "id": "dip-au-gbr-launch",
+    "countryA": "au",
+    "countryB": "gbr",
+    "date": "2002-07-09",
+    "title": "African Union launch",
+    "description": "Britain welcomes the African Union transition and offers support.",
+    "tone": "positive",
+    "tags": [
+      "african-union",
+      "launch",
+      "britain"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "gov-uk-past-pms"
+    ]
+  },
+  {
+    "id": "dip-au-fra-mali",
+    "countryA": "au",
+    "countryB": "fra",
+    "date": "2013-01-11",
+    "title": "Mali intervention",
+    "description": "France intervenes in Mali with African and international support.",
+    "tone": "mixed",
+    "tags": [
+      "mali",
+      "security",
+      "france"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "elysee-presidents"
+    ]
+  },
+  {
+    "id": "dip-au-rus-summit",
+    "countryA": "au",
+    "countryB": "rus",
+    "date": "2023-07-28",
+    "title": "Russia-Africa summit",
+    "description": "African and Russian leaders meet at the Russia-Africa summit.",
+    "tone": "mixed",
+    "tags": [
+      "russia",
+      "africa",
+      "summit"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "kremlin-presidents"
+    ]
+  },
+  {
+    "id": "dip-au-eu-strategy",
+    "countryA": "au",
+    "countryB": "eu",
+    "date": "2007-12-09",
+    "title": "AU-EU joint strategy",
+    "description": "African and European leaders adopt a joint Africa-EU strategy.",
+    "tone": "positive",
+    "tags": [
+      "africa",
+      "europe",
+      "partnership"
+    ],
+    "sourceIds": [
+      "au-commission",
+      "eu-commission-about"
+    ]
+  }
+]

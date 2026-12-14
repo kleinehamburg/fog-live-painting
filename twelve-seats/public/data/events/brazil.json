@@ -1,0 +1,1938 @@
+[
+  {
+    "id": "br-vargas-1945-victory-in-europe",
+    "countryId": "bra",
+    "termId": "br-vargas-1945",
+    "date": "1945-05-08",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Victory in Europe",
+    "displayDescription": "Brazil marks the Allied victory in Europe after sending troops to the Italian campaign.",
+    "modelTags": [
+      "wwii",
+      "victory",
+      "alliance"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-vargas-1945-fall-of-the-estado-novo",
+    "countryId": "bra",
+    "termId": "br-vargas-1945",
+    "date": "1945-10-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Fall of the Estado Novo",
+    "displayDescription": "A military coup removes Getúlio Vargas and opens a democratic transition.",
+    "modelTags": [
+      "coup",
+      "estado-novo",
+      "transition"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-linhares-1945-constituent-election",
+    "countryId": "bra",
+    "termId": "br-linhares-1945",
+    "date": "1945-12-02",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Constituent election",
+    "displayDescription": "Brazil holds elections for a constituent assembly and a new president.",
+    "modelTags": [
+      "election",
+      "constituent-assembly",
+      "democracy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-linhares-1945-civilian-transition",
+    "countryId": "bra",
+    "termId": "br-linhares-1945",
+    "date": "1946-01-31",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Civilian transition",
+    "displayDescription": "The acting presidency hands power to elected president Eurico Gaspar Dutra.",
+    "modelTags": [
+      "transition",
+      "civilian-rule",
+      "democracy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-dutra-1946-1946-constitution",
+    "countryId": "bra",
+    "termId": "br-dutra-1946",
+    "date": "1946-09-18",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "1946 Constitution",
+    "displayDescription": "A new democratic Constitution enters into force.",
+    "modelTags": [
+      "constitution",
+      "democracy",
+      "law"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-dutra-1946-relations-with-the-ussr-severed",
+    "countryId": "bra",
+    "termId": "br-dutra-1946",
+    "date": "1947-05-07",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Relations with the USSR severed",
+    "displayDescription": "Brazil breaks diplomatic relations with the Soviet Union during the early Cold War.",
+    "modelTags": [
+      "cold-war",
+      "soviet-union",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-dutra-1946-world-cup-final-at-maracanã",
+    "countryId": "bra",
+    "termId": "br-dutra-1946",
+    "date": "1950-07-16",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "World Cup final at Maracanã",
+    "displayDescription": "Brazil hosts the World Cup and loses the decisive match before a national audience.",
+    "modelTags": [
+      "world-cup",
+      "maracana",
+      "sport"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-dutra-1946-salte-development-plan",
+    "countryId": "bra",
+    "termId": "br-dutra-1946",
+    "date": "1950-08-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "SALTE development plan",
+    "displayDescription": "The government promotes coordinated health, food, transport, and energy investment.",
+    "modelTags": [
+      "development",
+      "infrastructure",
+      "public-health"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-vargas-1951-vargas-returns-to-office",
+    "countryId": "bra",
+    "termId": "br-vargas-1951",
+    "date": "1951-01-31",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Vargas returns to office",
+    "displayDescription": "Getúlio Vargas begins an elected presidency after the democratic transition.",
+    "modelTags": [
+      "vargas",
+      "election",
+      "democracy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-vargas-1951-petrobras-established",
+    "countryId": "bra",
+    "termId": "br-vargas-1951",
+    "date": "1953-10-03",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Petrobras established",
+    "displayDescription": "A national oil company is created as a symbol of state-led industrialization.",
+    "modelTags": [
+      "petrobras",
+      "oil",
+      "nationalism"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-vargas-1951-minimum-wage-increase",
+    "countryId": "bra",
+    "termId": "br-vargas-1951",
+    "date": "1954-05-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Minimum wage increase",
+    "displayDescription": "The government raises the minimum wage amid rising labour and political tension.",
+    "modelTags": [
+      "labour",
+      "minimum-wage",
+      "social-policy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-vargas-1951-vargas-suicide",
+    "countryId": "bra",
+    "termId": "br-vargas-1951",
+    "date": "1954-08-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Vargas suicide",
+    "displayDescription": "Getúlio Vargas takes his own life during a political crisis, producing a national shock.",
+    "modelTags": [
+      "vargas",
+      "crisis",
+      "suicide"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-cafe-filho-1954-café-filho-takes-office",
+    "countryId": "bra",
+    "termId": "br-cafe-filho-1954",
+    "date": "1954-08-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Café Filho takes office",
+    "displayDescription": "The vice president assumes the presidency after Vargas dies.",
+    "modelTags": [
+      "succession",
+      "vice-president",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-cafe-filho-1954-1955-general-election",
+    "countryId": "bra",
+    "termId": "br-cafe-filho-1954",
+    "date": "1955-10-03",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1955 general election",
+    "displayDescription": "Juscelino Kubitschek wins a closely contested presidential election.",
+    "modelTags": [
+      "election",
+      "kubitschek",
+      "democracy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-cafe-filho-1954-café-filho-leaves-office",
+    "countryId": "bra",
+    "termId": "br-cafe-filho-1954",
+    "date": "1955-11-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Café Filho leaves office",
+    "displayDescription": "Illness and political conflict remove the president from office during the succession crisis.",
+    "modelTags": [
+      "illness",
+      "succession",
+      "crisis"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-luz-1955-acting-presidency-begins",
+    "countryId": "bra",
+    "termId": "br-luz-1955",
+    "date": "1955-11-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Acting presidency begins",
+    "displayDescription": "Carlos Luz assumes the acting presidency during the 1955 crisis.",
+    "modelTags": [
+      "acting-president",
+      "succession",
+      "crisis"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-luz-1955-luz-deposed",
+    "countryId": "bra",
+    "termId": "br-luz-1955",
+    "date": "1955-11-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Luz deposed",
+    "displayDescription": "The military removes Carlos Luz after a dispute over the presidential succession.",
+    "modelTags": [
+      "coup",
+      "military",
+      "succession"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-ramos-1955-caretaker-presidency",
+    "countryId": "bra",
+    "termId": "br-ramos-1955",
+    "date": "1955-11-11",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Caretaker presidency",
+    "displayDescription": "Nereu Ramos takes office as acting president to protect the constitutional transition.",
+    "modelTags": [
+      "acting-president",
+      "caretaker",
+      "constitution"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-ramos-1955-kubitschek-inaugurated",
+    "countryId": "bra",
+    "termId": "br-ramos-1955",
+    "date": "1956-01-31",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Kubitschek inaugurated",
+    "displayDescription": "The caretaker period ends with the inauguration of Juscelino Kubitschek.",
+    "modelTags": [
+      "inauguration",
+      "kubitschek",
+      "democracy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-kubitschek-1956-kubitschek-government-begins",
+    "countryId": "bra",
+    "termId": "br-kubitschek-1956",
+    "date": "1956-01-31",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Kubitschek government begins",
+    "displayDescription": "Juscelino Kubitschek launches a development program organized around rapid industrialization.",
+    "modelTags": [
+      "kubitschek",
+      "development",
+      "industry"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-kubitschek-1956-brasília-inaugurated",
+    "countryId": "bra",
+    "termId": "br-kubitschek-1956",
+    "date": "1960-04-21",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Brasília inaugurated",
+    "displayDescription": "The new capital is inaugurated in the interior, symbolizing national modernization.",
+    "modelTags": [
+      "brasilia",
+      "capital",
+      "modernization"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-kubitschek-1956-industrial-expansion",
+    "countryId": "bra",
+    "termId": "br-kubitschek-1956",
+    "date": "1960-01-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Industrial expansion",
+    "displayDescription": "Automobile production and infrastructure investment accelerate during the Plano de Metas.",
+    "modelTags": [
+      "industry",
+      "infrastructure",
+      "development"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-kubitschek-1956-presidential-transition",
+    "countryId": "bra",
+    "termId": "br-kubitschek-1956",
+    "date": "1961-01-31",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Presidential transition",
+    "displayDescription": "The Kubitschek government hands power to Jânio Quadros after a period of rapid change.",
+    "modelTags": [
+      "transition",
+      "election",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-quadros-1961-quadros-takes-office",
+    "countryId": "bra",
+    "termId": "br-quadros-1961",
+    "date": "1961-01-31",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Quadros takes office",
+    "displayDescription": "Jânio Quadros begins a presidency marked by moralizing rhetoric and independent diplomacy.",
+    "modelTags": [
+      "quadros",
+      "election",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-quadros-1961-independent-foreign-policy",
+    "countryId": "bra",
+    "termId": "br-quadros-1961",
+    "date": "1961-03-01",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Independent foreign policy",
+    "displayDescription": "The government expands relations with non-aligned countries and seeks a more autonomous diplomatic role.",
+    "modelTags": [
+      "foreign-policy",
+      "non-alignment",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-quadros-1961-quadros-resigns",
+    "countryId": "bra",
+    "termId": "br-quadros-1961",
+    "date": "1961-08-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Quadros resigns",
+    "displayDescription": "Jânio Quadros resigns abruptly, triggering a constitutional crisis.",
+    "modelTags": [
+      "resignation",
+      "crisis",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-mazzilli-1961-acting-presidency",
+    "countryId": "bra",
+    "termId": "br-mazzilli-1961",
+    "date": "1961-08-25",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Acting presidency",
+    "displayDescription": "Ranieri Mazzilli takes office while Congress negotiates the succession.",
+    "modelTags": [
+      "acting-president",
+      "succession",
+      "congress"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-mazzilli-1961-goulart-takes-office",
+    "countryId": "bra",
+    "termId": "br-mazzilli-1961",
+    "date": "1961-09-07",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Goulart takes office",
+    "displayDescription": "João Goulart becomes president under a parliamentary compromise.",
+    "modelTags": [
+      "goulart",
+      "inauguration",
+      "compromise"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-goulart-1961-parliamentary-compromise",
+    "countryId": "bra",
+    "termId": "br-goulart-1961",
+    "date": "1961-09-07",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Parliamentary compromise",
+    "displayDescription": "Goulart assumes the presidency with reduced powers under a parliamentary system.",
+    "modelTags": [
+      "parliamentary-system",
+      "goulart",
+      "compromise"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-goulart-1961-plebiscite-restores-presidentialism",
+    "countryId": "bra",
+    "termId": "br-goulart-1961",
+    "date": "1963-01-06",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Plebiscite restores presidentialism",
+    "displayDescription": "Voters restore full presidential powers in a national plebiscite.",
+    "modelTags": [
+      "plebiscite",
+      "presidentialism",
+      "democracy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-goulart-1961-military-coup",
+    "countryId": "bra",
+    "termId": "br-goulart-1961",
+    "date": "1964-03-31",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Military coup",
+    "displayDescription": "The armed forces overthrow João Goulart and begin a long military regime.",
+    "modelTags": [
+      "coup",
+      "military",
+      "democracy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-mazzilli-1964-second-acting-presidency",
+    "countryId": "bra",
+    "termId": "br-mazzilli-1964",
+    "date": "1964-04-02",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Second acting presidency",
+    "displayDescription": "Ranieri Mazzilli returns as acting president after the coup.",
+    "modelTags": [
+      "acting-president",
+      "coup",
+      "transition"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-mazzilli-1964-military-government-installed",
+    "countryId": "bra",
+    "termId": "br-mazzilli-1964",
+    "date": "1964-04-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Military government installed",
+    "displayDescription": "Humberto Castelo Branco takes office as the first military president.",
+    "modelTags": [
+      "military",
+      "authoritarianism",
+      "transition"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-castelo-branco-1964-military-government-begins",
+    "countryId": "bra",
+    "termId": "br-castelo-branco-1964",
+    "date": "1964-04-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Military government begins",
+    "displayDescription": "The new government begins institutional restructuring under military control.",
+    "modelTags": [
+      "military",
+      "authoritarianism",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-castelo-branco-1964-institutional-act-no-2",
+    "countryId": "bra",
+    "termId": "br-castelo-branco-1964",
+    "date": "1965-10-27",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Institutional Act No. 2",
+    "displayDescription": "The military government tightens political control and reduces civil liberties.",
+    "modelTags": [
+      "institutional-act",
+      "repression",
+      "authoritarianism"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-castelo-branco-1964-1967-constitution",
+    "countryId": "bra",
+    "termId": "br-castelo-branco-1964",
+    "date": "1967-01-24",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "1967 Constitution",
+    "displayDescription": "A new constitution formalizes the military regime's institutional framework.",
+    "modelTags": [
+      "constitution",
+      "military",
+      "authoritarianism"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-costa-silva-1967-costa-e-silva-takes-office",
+    "countryId": "bra",
+    "termId": "br-costa-silva-1967",
+    "date": "1967-03-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Costa e Silva takes office",
+    "displayDescription": "Artur da Costa e Silva becomes president during the hardening of military rule.",
+    "modelTags": [
+      "costa-e-silva",
+      "military",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-costa-silva-1967-institutional-act-no-5",
+    "countryId": "bra",
+    "termId": "br-costa-silva-1967",
+    "date": "1968-12-13",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Institutional Act No. 5",
+    "displayDescription": "AI-5 suspends political rights and intensifies repression.",
+    "modelTags": [
+      "ai-5",
+      "repression",
+      "authoritarianism"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-costa-silva-1967-costa-e-silva-incapacitated",
+    "countryId": "bra",
+    "termId": "br-costa-silva-1967",
+    "date": "1969-08-31",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Costa e Silva incapacitated",
+    "displayDescription": "The president is incapacitated and a military junta takes over the transition.",
+    "modelTags": [
+      "incapacity",
+      "junta",
+      "transition"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-medici-1969-médici-takes-office",
+    "countryId": "bra",
+    "termId": "br-medici-1969",
+    "date": "1969-10-30",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Médici takes office",
+    "displayDescription": "Emílio Garrastazu Médici begins the most repressive phase of the military regime.",
+    "modelTags": [
+      "medici",
+      "military",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-medici-1969-world-cup-victory",
+    "countryId": "bra",
+    "termId": "br-medici-1969",
+    "date": "1970-06-21",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "World Cup victory",
+    "displayDescription": "Brazil wins the World Cup in Mexico, producing a major national celebration.",
+    "modelTags": [
+      "world-cup",
+      "sport",
+      "national-mood"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-medici-1969-national-integration-plan",
+    "countryId": "bra",
+    "termId": "br-medici-1969",
+    "date": "1971-06-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "National Integration Plan",
+    "displayDescription": "The government expands roads and development programs in the Amazon and Northeast.",
+    "modelTags": [
+      "amazon",
+      "development",
+      "infrastructure"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-medici-1969-oil-crisis-reaches-brazil",
+    "countryId": "bra",
+    "termId": "br-medici-1969",
+    "date": "1973-10-17",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Oil crisis reaches Brazil",
+    "displayDescription": "The international oil shock exposes the limits of the Brazilian Miracle.",
+    "modelTags": [
+      "oil-crisis",
+      "economy",
+      "imports"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-geisel-1974-geisel-takes-office",
+    "countryId": "bra",
+    "termId": "br-geisel-1974",
+    "date": "1974-03-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Geisel takes office",
+    "displayDescription": "Ernesto Geisel begins a gradual political opening amid economic pressure.",
+    "modelTags": [
+      "geisel",
+      "distensao",
+      "military"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-geisel-1974-nuclear-agreement-with-west-germany",
+    "countryId": "bra",
+    "termId": "br-geisel-1974",
+    "date": "1975-06-27",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "Nuclear agreement with West Germany",
+    "displayDescription": "Brazil signs a major nuclear cooperation agreement with West Germany.",
+    "modelTags": [
+      "nuclear",
+      "west-germany",
+      "technology"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-geisel-1974-political-opening-advances",
+    "countryId": "bra",
+    "termId": "br-geisel-1974",
+    "date": "1978-01-01",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Political opening advances",
+    "displayDescription": "The government begins to relax some authoritarian controls and allows greater political debate.",
+    "modelTags": [
+      "distensao",
+      "political-opening",
+      "rights"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-geisel-1974-presidential-transition",
+    "countryId": "bra",
+    "termId": "br-geisel-1974",
+    "date": "1979-03-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Presidential transition",
+    "displayDescription": "The military regime prepares a controlled transition to the Figueiredo government.",
+    "modelTags": [
+      "transition",
+      "military",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-figueiredo-1979-figueiredo-takes-office",
+    "countryId": "bra",
+    "termId": "br-figueiredo-1979",
+    "date": "1979-03-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Figueiredo takes office",
+    "displayDescription": "João Figueiredo continues the military regime while promising gradual liberalization.",
+    "modelTags": [
+      "figueiredo",
+      "military",
+      "opening"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-figueiredo-1979-amnesty-law",
+    "countryId": "bra",
+    "termId": "br-figueiredo-1979",
+    "date": "1979-08-28",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Amnesty law",
+    "displayDescription": "A broad amnesty opens space for the return of exiled political figures.",
+    "modelTags": [
+      "amnesty",
+      "rights",
+      "transition"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-figueiredo-1979-diretas-já-campaign",
+    "countryId": "bra",
+    "termId": "br-figueiredo-1979",
+    "date": "1984-04-25",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Diretas Já campaign",
+    "displayDescription": "Mass demonstrations demand direct presidential elections.",
+    "modelTags": [
+      "diretas-ja",
+      "democracy",
+      "protest"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-figueiredo-1979-tancredo-neves-elected",
+    "countryId": "bra",
+    "termId": "br-figueiredo-1979",
+    "date": "1985-01-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Tancredo Neves elected",
+    "displayDescription": "The electoral college elects Tancredo Neves as the first civilian president after military rule.",
+    "modelTags": [
+      "election",
+      "civilian-rule",
+      "transition"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-sarney-1985-sarney-becomes-acting-president",
+    "countryId": "bra",
+    "termId": "br-sarney-1985",
+    "date": "1985-03-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Sarney becomes acting president",
+    "displayDescription": "José Sarney assumes the presidency during Tancredo Neves's illness.",
+    "modelTags": [
+      "sarney",
+      "acting-president",
+      "transition"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-sarney-1985-tancredo-neves-dies",
+    "countryId": "bra",
+    "termId": "br-sarney-1985",
+    "date": "1985-04-21",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Tancredo Neves dies",
+    "displayDescription": "The president-elect dies before taking office and Sarney becomes president.",
+    "modelTags": [
+      "tancredo-neves",
+      "death",
+      "transition"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-sarney-1985-cruzado-plan",
+    "countryId": "bra",
+    "termId": "br-sarney-1985",
+    "date": "1986-02-28",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Cruzado Plan",
+    "displayDescription": "A price freeze and currency reform attempt to control hyperinflation.",
+    "modelTags": [
+      "cruzado-plan",
+      "inflation",
+      "economy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-sarney-1985-1988-constitution",
+    "countryId": "bra",
+    "termId": "br-sarney-1985",
+    "date": "1988-10-05",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "1988 Constitution",
+    "displayDescription": "A new Constitution expands social rights and democratic institutions.",
+    "modelTags": [
+      "constitution",
+      "rights",
+      "democracy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-sarney-1985-direct-presidential-election",
+    "countryId": "bra",
+    "termId": "br-sarney-1985",
+    "date": "1989-11-15",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Direct presidential election",
+    "displayDescription": "Brazil holds its first direct presidential election since 1960.",
+    "modelTags": [
+      "election",
+      "democracy",
+      "direct-vote"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-collor-1990-collor-takes-office",
+    "countryId": "bra",
+    "termId": "br-collor-1990",
+    "date": "1990-03-15",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Collor takes office",
+    "displayDescription": "Fernando Collor begins a presidency focused on market opening and anti-corruption rhetoric.",
+    "modelTags": [
+      "collor",
+      "market-reform",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-collor-1990-plano-collor",
+    "countryId": "bra",
+    "termId": "br-collor-1990",
+    "date": "1990-03-16",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Plano Collor",
+    "displayDescription": "A surprise asset freeze and currency change shock the economy.",
+    "modelTags": [
+      "plano-collor",
+      "inflation",
+      "assets"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-collor-1990-impeachment-opens",
+    "countryId": "bra",
+    "termId": "br-collor-1990",
+    "date": "1992-09-29",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Impeachment opens",
+    "displayDescription": "Congress opens impeachment proceedings against Fernando Collor.",
+    "modelTags": [
+      "impeachment",
+      "corruption",
+      "congress"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-collor-1990-collor-resigns",
+    "countryId": "bra",
+    "termId": "br-collor-1990",
+    "date": "1992-12-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Collor resigns",
+    "displayDescription": "Fernando Collor resigns as impeachment proceedings reach their conclusion.",
+    "modelTags": [
+      "resignation",
+      "impeachment",
+      "crisis"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-itamar-1992-itamar-takes-office",
+    "countryId": "bra",
+    "termId": "br-itamar-1992",
+    "date": "1992-12-29",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Itamar takes office",
+    "displayDescription": "Itamar Franco assumes the presidency after Collor resigns.",
+    "modelTags": [
+      "itamar",
+      "succession",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-itamar-1992-republic-plebiscite",
+    "countryId": "bra",
+    "termId": "br-itamar-1992",
+    "date": "1993-04-21",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Republic plebiscite",
+    "displayDescription": "Voters reaffirm the republican system and presidential government.",
+    "modelTags": [
+      "plebiscite",
+      "republic",
+      "democracy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-itamar-1992-real-plan",
+    "countryId": "bra",
+    "termId": "br-itamar-1992",
+    "date": "1994-07-01",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Real Plan",
+    "displayDescription": "A new currency and stabilization program begin to bring inflation under control.",
+    "modelTags": [
+      "real-plan",
+      "currency",
+      "economy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-fhc-1995-cardoso-takes-office",
+    "countryId": "bra",
+    "termId": "br-fhc-1995",
+    "date": "1995-01-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Cardoso takes office",
+    "displayDescription": "Fernando Henrique Cardoso begins a presidency built on monetary stabilization and reform.",
+    "modelTags": [
+      "cardoso",
+      "reform",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-fhc-1995-re-election-amendment",
+    "countryId": "bra",
+    "termId": "br-fhc-1995",
+    "date": "1997-06-04",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Re-election amendment",
+    "displayDescription": "Congress approves a constitutional amendment allowing consecutive presidential re-election.",
+    "modelTags": [
+      "constitution",
+      "re-election",
+      "congress"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-fhc-1995-currency-devaluation",
+    "countryId": "bra",
+    "termId": "br-fhc-1995",
+    "date": "1999-01-13",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Currency devaluation",
+    "displayDescription": "The real is devalued after a period of international financial pressure.",
+    "modelTags": [
+      "currency",
+      "devaluation",
+      "economy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-fhc-1995-lula-elected",
+    "countryId": "bra",
+    "termId": "br-fhc-1995",
+    "date": "2002-10-27",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Lula elected",
+    "displayDescription": "Luiz Inácio Lula da Silva wins the presidency and marks a historic political transition.",
+    "modelTags": [
+      "election",
+      "lula",
+      "democracy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-lula-2003-lula-takes-office",
+    "countryId": "bra",
+    "termId": "br-lula-2003",
+    "date": "2003-01-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Lula takes office",
+    "displayDescription": "Luiz Inácio Lula da Silva begins his first presidency.",
+    "modelTags": [
+      "lula",
+      "inauguration",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-lula-2003-bolsa-família-created",
+    "countryId": "bra",
+    "termId": "br-lula-2003",
+    "date": "2003-10-20",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Bolsa Família created",
+    "displayDescription": "A national conditional cash-transfer program consolidates social assistance.",
+    "modelTags": [
+      "bolsa-familia",
+      "social-policy",
+      "poverty"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-lula-2003-growth-acceleration-program",
+    "countryId": "bra",
+    "termId": "br-lula-2003",
+    "date": "2007-01-22",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Growth Acceleration Program",
+    "displayDescription": "The government launches a major infrastructure investment program.",
+    "modelTags": [
+      "pac",
+      "infrastructure",
+      "development"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-lula-2003-global-financial-crisis",
+    "countryId": "bra",
+    "termId": "br-lula-2003",
+    "date": "2008-09-15",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Global financial crisis",
+    "displayDescription": "The global financial crisis reaches Brazil and tests the country's economic resilience.",
+    "modelTags": [
+      "financial-crisis",
+      "economy",
+      "global"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-rousseff-2011-rousseff-takes-office",
+    "countryId": "bra",
+    "termId": "br-rousseff-2011",
+    "date": "2011-01-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Rousseff takes office",
+    "displayDescription": "Dilma Rousseff becomes Brazil's first female president.",
+    "modelTags": [
+      "rousseff",
+      "representation",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-rousseff-2011-2013-protests",
+    "countryId": "bra",
+    "termId": "br-rousseff-2011",
+    "date": "2013-06-17",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "2013 protests",
+    "displayDescription": "Large demonstrations challenge public services, corruption, and political representation.",
+    "modelTags": [
+      "protest",
+      "public-services",
+      "politics"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-rousseff-2011-world-cup-in-brazil",
+    "countryId": "bra",
+    "termId": "br-rousseff-2011",
+    "date": "2014-07-13",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "World Cup in Brazil",
+    "displayDescription": "Brazil hosts the FIFA World Cup amid national celebration and protest.",
+    "modelTags": [
+      "world-cup",
+      "sport",
+      "protest"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-rousseff-2011-impeachment",
+    "countryId": "bra",
+    "termId": "br-rousseff-2011",
+    "date": "2016-08-31",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Impeachment",
+    "displayDescription": "The Senate removes Dilma Rousseff from office.",
+    "modelTags": [
+      "impeachment",
+      "crisis",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-temer-2016-temer-takes-office",
+    "countryId": "bra",
+    "termId": "br-temer-2016",
+    "date": "2016-08-31",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Temer takes office",
+    "displayDescription": "Michel Temer assumes the presidency after Rousseff impeachment.",
+    "modelTags": [
+      "temer",
+      "succession",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-temer-2016-labour-reform",
+    "countryId": "bra",
+    "termId": "br-temer-2016",
+    "date": "2017-07-13",
+    "phase": "term",
+    "axis": "prosperity",
+    "displayTitle": "Labour reform",
+    "displayDescription": "Congress approves a major labour-market reform.",
+    "modelTags": [
+      "labour-reform",
+      "economy",
+      "congress"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-temer-2016-truckers-strike",
+    "countryId": "bra",
+    "termId": "br-temer-2016",
+    "date": "2018-05-21",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Truckers strike",
+    "displayDescription": "A national truckers strike disrupts supply chains and exposes economic tensions.",
+    "modelTags": [
+      "strike",
+      "transport",
+      "economy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-bolsonaro-2019-bolsonaro-takes-office",
+    "countryId": "bra",
+    "termId": "br-bolsonaro-2019",
+    "date": "2019-01-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Bolsonaro takes office",
+    "displayDescription": "Jair Bolsonaro begins a presidency marked by institutional confrontation.",
+    "modelTags": [
+      "bolsonaro",
+      "inauguration",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-bolsonaro-2019-amazon-fires",
+    "countryId": "bra",
+    "termId": "br-bolsonaro-2019",
+    "date": "2019-08-22",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Amazon fires",
+    "displayDescription": "International concern grows over fires and deforestation in the Amazon.",
+    "modelTags": [
+      "amazon",
+      "fires",
+      "environment"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-bolsonaro-2019-covid-19-emergency",
+    "countryId": "bra",
+    "termId": "br-bolsonaro-2019",
+    "date": "2020-03-20",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "COVID-19 emergency",
+    "displayDescription": "Brazil enters a national public-health emergency during the pandemic.",
+    "modelTags": [
+      "covid-19",
+      "public-health",
+      "emergency"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-bolsonaro-2019-manaus-oxygen-crisis",
+    "countryId": "bra",
+    "termId": "br-bolsonaro-2019",
+    "date": "2021-01-14",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Manaus oxygen crisis",
+    "displayDescription": "Hospitals in Manaus run out of oxygen during a severe COVID-19 wave.",
+    "modelTags": [
+      "manaus",
+      "covid-19",
+      "public-health"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-bolsonaro-2019-2022-presidential-election",
+    "countryId": "bra",
+    "termId": "br-bolsonaro-2019",
+    "date": "2022-10-30",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "2022 presidential election",
+    "displayDescription": "Lula defeats Bolsonaro in a deeply polarized election.",
+    "modelTags": [
+      "election",
+      "lula",
+      "democracy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "mixed",
+    "confidence": "high"
+  },
+  {
+    "id": "br-lula-2023-lula-returns-to-office",
+    "countryId": "bra",
+    "termId": "br-lula-2023",
+    "date": "2023-01-01",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Lula returns to office",
+    "displayDescription": "Luiz Inácio Lula da Silva begins his third presidency.",
+    "modelTags": [
+      "lula",
+      "inauguration",
+      "government"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-lula-2023-brasília-attacks",
+    "countryId": "bra",
+    "termId": "br-lula-2023",
+    "date": "2023-01-08",
+    "phase": "term",
+    "axis": "stability",
+    "displayTitle": "Brasília attacks",
+    "displayDescription": "Supporters of the former president attack government buildings in Brasília.",
+    "modelTags": [
+      "brasilia",
+      "democracy",
+      "attack"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "negative",
+    "confidence": "high"
+  },
+  {
+    "id": "br-lula-2023-amazon-deforestation-declines",
+    "countryId": "bra",
+    "termId": "br-lula-2023",
+    "date": "2023-08-03",
+    "phase": "term",
+    "axis": "openness",
+    "displayTitle": "Amazon deforestation declines",
+    "displayDescription": "Official data shows a reduction in Amazon deforestation during the new government.",
+    "modelTags": [
+      "amazon",
+      "deforestation",
+      "environment"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-lula-2023-g20-summit-in-rio",
+    "countryId": "bra",
+    "termId": "br-lula-2023",
+    "date": "2024-11-18",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "G20 summit in Rio",
+    "displayDescription": "Brazil hosts the G20 summit in Rio de Janeiro.",
+    "modelTags": [
+      "g20",
+      "rio",
+      "diplomacy"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  },
+  {
+    "id": "br-lula-2023-cop30-in-belém",
+    "countryId": "bra",
+    "termId": "br-lula-2023",
+    "date": "2025-11-10",
+    "phase": "term",
+    "axis": "influence",
+    "displayTitle": "COP30 in Belém",
+    "displayDescription": "Brazil hosts the UN climate conference in Belém.",
+    "modelTags": [
+      "cop30",
+      "belem",
+      "climate"
+    ],
+    "sourceIds": [
+      "brazil-planalto-presidents",
+      "brazil-tse-elections",
+      "britannica-brazil-presidents"
+    ],
+    "tone": "positive",
+    "confidence": "high"
+  }
+]
