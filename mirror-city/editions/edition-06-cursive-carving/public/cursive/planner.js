@@ -27,13 +27,14 @@ function arcPoints(cx, cy, rx, ry, start, end, segments = 12) {
 
 export function planCursiveScene(snapshot) {
   const seed = Number(snapshot.seed) >>> 0;
-  const rng = createRng(hashString(`cursive:${seed}`));
   const theme = snapshot.theme || {};
+  // News keywords shift the brushwork through a deterministic salt, but are never drawn as readable characters.
+  const keywordSalt = Array.isArray(theme.glyphs) ? theme.glyphs.join('|') : '';
+  const rng = createRng(hashString(`cursive:${seed}:${keywordSalt}`));
   const palette = Array.isArray(theme.palette) && theme.palette.length >= 5 ? theme.palette.slice(0, 5) : DEFAULT_PALETTE;
   const motif = MOTIFS.has(theme.motif) ? theme.motif : 'savanna-acacia';
   const dryBrush = clamp(Number(theme.dryBrush) || 0.68, 0.35, 0.95);
   const targetStrokes = clamp(Number(theme.strokeCount) || 42, 30, 72);
-  const glyphWords = Array.isArray(theme.glyphs) && theme.glyphs.length >= 2 ? theme.glyphs.slice(0, 4) : ['非洲', '合作', '远方', '共生'];
   const side = seed % 2 ? 1 : -1;
   const shift = side > 0 ? -110 : 110;
   const strokes = [];
@@ -248,6 +249,41 @@ export function planCursiveScene(snapshot) {
   add([[860, 188], [1060, 150], [1290, 230], [1510, 158]], 28, { alpha: 0.52, dry: 0.88 });
   add([[side > 0 ? 760 : 1160, 930], [side > 0 ? 1040 : 880, 880], [side > 0 ? 1320 : 620, 922]], 20, { alpha: 0.5, dry: 0.85 });
 
+  // Abstract wild-cursive gesture clusters: open loops and ribbons, never readable characters.
+  const gestureColumnX = side > 0 ? 1580 : 340;
+  for (let cluster = 0; cluster < 3; cluster += 1) {
+    const cx = gestureColumnX + rng.int(-48, 48);
+    const cy = 208 + cluster * 232 + rng.int(-24, 24);
+    const rx = 94 - cluster * 8 + rng.int(-16, 16);
+    const ry = 72 + rng.int(-12, 12);
+    const turn = 0.4 + rng.next() * 0.8;
+    add(arcPoints(cx, cy, rx, ry, turn, turn + 4.7 + rng.next() * 0.5, 16), 24 - cluster * 3, {
+      alpha: 0.78 - cluster * 0.05,
+      dry: 0.86,
+      cap: 0.58
+    });
+    add([
+      [cx - rx * 0.85, cy + ry * 0.62],
+      [cx - rx * 0.12, cy + ry * 1.04],
+      [cx + rx * 0.86, cy - ry * 0.28]
+    ], 14 + rng.int(0, 5), { color: palette[1], alpha: 0.56, dry: 0.82 });
+    add([
+      [cx + rx * 0.48, cy - ry * 0.82],
+      [cx + rx * 0.24, cy + ry * 0.1],
+      [cx + rx * 0.48, cy + ry * 0.84]
+    ], 8 + rng.int(0, 4), { color: palette[0], alpha: 0.46, dry: 0.78 });
+    addDot(cx - rx * 0.78, cy - ry * 0.36, 6 + rng.int(0, 4), { alpha: 0.56 + rng.next() * 0.2 });
+    addDot(cx + rx * 0.72, cy + ry * 0.46, 4 + rng.int(0, 4), { alpha: 0.46 + rng.next() * 0.2 });
+  }
+  const lowerGestureX = side > 0 ? 286 : 1644;
+  add(arcPoints(lowerGestureX, 868, 82, 58, 0.8, 5.4, 12), 18, { color: palette[1], alpha: 0.58, dry: 0.84 });
+  add([
+    [lowerGestureX - 68, 902],
+    [lowerGestureX + 12, 812],
+    [lowerGestureX + 76, 886]
+  ], 12, { alpha: 0.52, dry: 0.82 });
+  addDot(lowerGestureX + 68, 842, 6, { alpha: 0.6 });
+
   let filler = 0;
   while (strokes.length < targetStrokes && filler < 96) {
     filler += 1;
@@ -266,32 +302,9 @@ export function planCursiveScene(snapshot) {
     addDot(140 + rng.next() * 1640, 140 + rng.next() * 800, 2 + rng.next() * 7, { alpha: 0.34 + rng.next() * 0.45 });
   }
 
-  const glyphSideX = side > 0 ? 1575 : 345;
-  const glyphLayout = glyphWords.map((text, index) => {
-    if (index < 3) {
-      return {
-        text,
-        x: glyphSideX + rng.int(-42, 42),
-        y: 182 + index * 192 + rng.int(-18, 18),
-        size: 150 - index * 12 + rng.int(-9, 9),
-        rotation: (rng.next() - 0.5) * 12,
-        alpha: 0.9 - index * 0.06
-      };
-    }
-    return {
-      text,
-      x: (side > 0 ? 272 : 1648) + rng.int(-28, 28),
-      y: 872 + rng.int(-20, 20),
-      size: 104 + rng.int(-8, 8),
-      rotation: (rng.next() - 0.5) * 10,
-      alpha: 0.62
-    };
-  });
-
-  const sealWord = String(theme.sealWord || '镜城').slice(0, 2);
   const seals = [
-    { x: side > 0 ? 230 : 1690, y: 886, size: 96, text: sealWord, rotation: -3 + rng.int(-3, 3), alpha: 0.88 },
-    { x: side > 0 ? 1684 : 236, y: 792, size: 68, text: '六', rotation: 3 + rng.int(-3, 3), alpha: 0.68 }
+    { x: side > 0 ? 230 : 1690, y: 886, size: 96, rotation: -3 + rng.int(-3, 3), alpha: 0.88, pattern: (seed + 1) % 5 },
+    { x: side > 0 ? 1684 : 236, y: 792, size: 68, rotation: 3 + rng.int(-3, 3), alpha: 0.68, pattern: (seed + 3) % 5 }
   ];
 
   if (motif === 'baobab-river' || motif === 'port-market') {
@@ -313,7 +326,6 @@ export function planCursiveScene(snapshot) {
     strokes: strokes.slice(0, 98),
     dots,
     washes,
-    glyphs: glyphLayout,
     seals,
     sun
   };

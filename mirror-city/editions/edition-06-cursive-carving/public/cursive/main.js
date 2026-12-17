@@ -33,9 +33,9 @@ function updateDetails() {
   if (!scene) return;
   $('items').innerHTML = [
     `MOTIF ${scene.motif.replaceAll('-', ' ')}`,
-    `GLYPHS ${scene.glyphs.map((glyph) => glyph.text).join(' ')}`,
     `STROKES ${scene.strokes.length}`,
-    `SEALS ${scene.seals.length}`
+    `SPLASHES ${scene.dots.length}`,
+    `SEAL MARKS ${scene.seals.length}`
   ].map((item) => `<span>${item}</span>`).join('');
 }
 
@@ -59,7 +59,7 @@ function apply(next) {
   $('detailSource').textContent = `Source · ${next.source.name}`;
   $('date').textContent = next.day;
   $('themeDetail').textContent = next.theme.label;
-  $('reasoning').textContent = `Matched terms: ${next.reasoning.matchedTerms.join(', ') || 'structural fallback'}. Brush rhythm, dry-brush density, calligraphic glyphs and seal placement are derived from this report.`;
+  $('reasoning').textContent = `Matched terms: ${next.reasoning.matchedTerms.join(', ') || 'structural fallback'}. Brush rhythm, dry-brush density, ink washes and abstract seal marks are derived from this report.`;
   updateDetails();
   const link = $('articleLink');
   if (/^https?:\/\//.test(next.article.url)) {

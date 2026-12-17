@@ -152,37 +152,6 @@ function drawDot(ctx, dot, index, scene) {
   ctx.restore();
 }
 
-function drawGlyph(ctx, glyph, index, scene) {
-  const fontStack = '"STKaiti","Kaiti SC","KaiTi","FangSong","Songti SC","Noto Serif CJK SC",serif';
-  ctx.save();
-  ctx.translate(glyph.x, glyph.y);
-  ctx.rotate(glyph.rotation * Math.PI / 180);
-  ctx.transform(1, 0, -0.085 - (index % 2) * 0.02, 1.04, 0, 0);
-  ctx.font = `${glyph.size}px ${fontStack}`;
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'middle';
-  ctx.fillStyle = scene.ink;
-  ctx.globalAlpha = glyph.alpha * 0.16;
-  ctx.fillText(glyph.text, 5, 5);
-  ctx.globalAlpha = glyph.alpha;
-  ctx.fillText(glyph.text, 0, 0);
-
-  const seed = hashString(`${scene.seed}:glyph:${index}`);
-  ctx.globalAlpha = glyph.alpha * 0.28;
-  ctx.strokeStyle = scene.paper;
-  ctx.lineCap = 'round';
-  for (let i = 0; i < 5; i += 1) {
-    const y = -glyph.size * 0.36 + ((seed + i * 37) % 100) / 100 * glyph.size * 0.72;
-    const x0 = -glyph.size * 0.44 + ((seed + i * 53) % 100) / 100 * glyph.size * 0.3;
-    ctx.lineWidth = 17 + (i % 3) * 6;
-    ctx.beginPath();
-    ctx.moveTo(x0, y);
-    ctx.lineTo(x0 + glyph.size * (0.32 + (i % 3) * 0.06), y + 4);
-    ctx.stroke();
-  }
-  ctx.restore();
-}
-
 function drawSeal(ctx, seal, index, scene) {
   const seed = hashString(`${scene.seed}:seal:${index}`);
   const size = seal.size;
@@ -208,19 +177,59 @@ function drawSeal(ctx, seal, index, scene) {
   ctx.lineWidth = Math.max(3, size * 0.045);
   ctx.strokeRect(-size * 0.39, -size * 0.39, size * 0.78, size * 0.78);
 
+  // Non-readable incised marks: open ribbons, arcs and broken bars, never typographic characters.
+  ctx.strokeStyle = scene.paper;
   ctx.fillStyle = scene.paper;
-  ctx.globalAlpha = seal.alpha * 0.94;
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'middle';
-  const fontStack = '"STKaiti","Kaiti SC","KaiTi","Songti SC",serif';
-  if (seal.text.length >= 2) {
-    ctx.font = `${Math.round(size * 0.34)}px ${fontStack}`;
-    ctx.fillText(seal.text[0], 0, -size * 0.18);
-    ctx.fillText(seal.text[1], 0, size * 0.2);
+  ctx.globalAlpha = seal.alpha * 0.92;
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  const variant = Math.abs(Number(seal.pattern) || 0) % 5;
+  ctx.save();
+  ctx.scale(size, size);
+  ctx.lineWidth = 0.055;
+  ctx.beginPath();
+  if (variant === 0) {
+    ctx.moveTo(-0.28, -0.2);
+    ctx.quadraticCurveTo(-0.08, -0.34, 0.12, -0.12);
+    ctx.quadraticCurveTo(0.28, 0.06, 0.08, 0.26);
+    ctx.moveTo(-0.22, 0.18);
+    ctx.lineTo(0.24, 0.06);
+  } else if (variant === 1) {
+    ctx.arc(-0.04, 0.02, 0.19, 0.3, 4.9);
+    ctx.moveTo(0.18, -0.26);
+    ctx.lineTo(-0.2, 0.24);
+    ctx.moveTo(-0.24, -0.16);
+    ctx.quadraticCurveTo(0.0, 0.02, 0.23, -0.2);
+  } else if (variant === 2) {
+    ctx.moveTo(-0.26, -0.22);
+    ctx.quadraticCurveTo(0.02, -0.02, 0.24, 0.24);
+    ctx.moveTo(-0.22, 0.22);
+    ctx.quadraticCurveTo(0.03, 0.04, 0.22, -0.22);
+    ctx.moveTo(-0.2, 0.02);
+    ctx.lineTo(0.2, 0.02);
+  } else if (variant === 3) {
+    ctx.arc(0, 0, 0.16, 0.5, 4.6);
+    ctx.moveTo(-0.26, -0.22);
+    ctx.lineTo(0.26, 0.22);
+    ctx.moveTo(-0.26, 0.22);
+    ctx.lineTo(0.26, -0.22);
   } else {
-    ctx.font = `${Math.round(size * 0.48)}px ${fontStack}`;
-    ctx.fillText(seal.text, 0, 2);
+    ctx.moveTo(-0.26, 0.18);
+    ctx.bezierCurveTo(-0.08, -0.28, 0.08, 0.28, 0.26, -0.16);
+    ctx.moveTo(-0.22, -0.2);
+    ctx.lineTo(0.02, -0.04);
+    ctx.moveTo(0.0, 0.06);
+    ctx.lineTo(0.22, 0.22);
   }
+  ctx.stroke();
+  for (let i = 0; i < 3; i += 1) {
+    const px = -0.28 + (((seed + i * 37) % 100) / 100) * 0.56;
+    const py = -0.28 + (((seed + i * 53) % 100) / 100) * 0.56;
+    ctx.beginPath();
+    ctx.arc(px, py, 0.028 + (i % 2) * 0.012, 0, TAU);
+    ctx.fill();
+  }
+  ctx.restore();
 
   ctx.globalAlpha = seal.alpha * 0.35;
   ctx.fillStyle = scene.paper;
@@ -280,7 +289,6 @@ function getPaintingLayer(scene) {
   scene.washes.forEach((wash) => drawWash(ctx, wash));
   scene.strokes.forEach((stroke) => drawBrush(ctx, stroke, scene));
   scene.dots.forEach((dot, index) => drawDot(ctx, dot, index, scene));
-  scene.glyphs.forEach((glyph, index) => drawGlyph(ctx, glyph, index, scene));
   scene.seals.forEach((seal, index) => drawSeal(ctx, seal, index, scene));
   const rng = createRng(hashString(`speck:${scene.seed}`));
   for (let i = 0; i < 42; i += 1) {

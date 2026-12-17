@@ -17,8 +17,9 @@ test('cursive scene is deterministic and calligraphic', () => {
   assert.deepEqual(a, b);
   assert.equal(a.motif, 'railway-bridge');
   assert.ok(a.strokes.length >= 30);
-  assert.ok(a.glyphs.length >= 3);
+  assert.equal('glyphs' in a, false);
   assert.equal(a.seals.length, 2);
+  assert.ok(a.seals.every((seal) => !('text' in seal)));
   assert.ok(a.dots.length >= 10);
 });
 
@@ -28,6 +29,14 @@ test('different motifs and seeds produce different ink compositions', () => {
   assert.notEqual(a.motif, b.motif);
   assert.notDeepEqual(a.strokes.map((s) => s.points), b.strokes.map((s) => s.points));
   assert.ok(b.strokes.some((s) => s.points.length >= 3));
+});
+
+test('news keywords alter the brushwork without becoming readable characters', () => {
+  const a = planCursiveScene(snapshot);
+  const b = planCursiveScene({ ...snapshot, theme: { ...snapshot.theme, glyphs: ['铁路', '港口', '贸易', '合作'] } });
+  assert.notDeepEqual(a.strokes.map((stroke) => stroke.points), b.strokes.map((stroke) => stroke.points));
+  assert.ok(a.seals.every((seal) => !('text' in seal)));
+  assert.ok(b.seals.every((seal) => !('text' in seal)));
 });
 
 test('xuan paper crumple folds, gathers into a ball and clears', () => {
@@ -53,6 +62,7 @@ test('crumple triangles are deterministic and collapse toward the paper ball', (
 
 test('cursive page keeps Chinese evidence and avoids expensive filters', async () => {
   const html = await readFile(new URL('../public/cursive/index.html', import.meta.url), 'utf8');
+  const planner = await readFile(new URL('../public/cursive/planner.js', import.meta.url), 'utf8');
   const renderer = await readFile(new URL('../public/cursive/renderer.js', import.meta.url), 'utf8');
   const crumple = await readFile(new URL('../public/cursive/crumple.js', import.meta.url), 'utf8');
   const main = await readFile(new URL('../public/cursive/main.js', import.meta.url), 'utf8');
@@ -61,6 +71,9 @@ test('cursive page keeps Chinese evidence and avoids expensive filters', async (
   assert.match(html, /Crumple into xuan paper/);
   assert.match(renderer, /WeakMap/);
   assert.doesNotMatch(`${renderer}\n${crumple}`, /ctx\.filter\s*=/);
+  assert.doesNotMatch(renderer, /fillText|STKaiti|KaiTi|Songti|Noto Serif CJK/);
+  assert.doesNotMatch(planner, /glyphLayout|glyphWords/);
+  assert.doesNotMatch(main, /GLYPHS/);
   assert.match(main, /if \(!dissolving && paused\(\)\)/);
   assert.match(main, /FRAME_INTERVAL/);
 });
