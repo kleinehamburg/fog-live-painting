@@ -23,7 +23,9 @@ const publicEditions = EDITIONS.map((edition) => ({
                 ? process.env.EDITION_07_URL || 'http://127.0.0.1:4325/'
                 : edition.number === 8
                   ? process.env.EDITION_08_URL || 'http://127.0.0.1:4326/'
-                  : null
+                  : edition.number === 9
+                    ? process.env.EDITION_09_URL || 'http://127.0.0.1:4327/'
+                    : null
 }));
 const frameSources = [...new Set(publicEditions.filter((edition) => edition.url).map((edition) => new URL(edition.url).origin))].join(' ');
 const server = createServer(async (req, res) => {

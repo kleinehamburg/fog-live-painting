@@ -569,6 +569,121 @@ function drawMaskAriaThumbnail(context) {
   context.stroke();
 }
 
+function drawDougongGaudiThumbnail(context) {
+  context.save();
+  context.beginPath();
+  context.rect(0, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#f1e5cd';
+  context.fillRect(0, 0, 47, 94);
+
+  // Spanish sun behind a Chinese dougong bracket stack.
+  context.fillStyle = '#e2a437';
+  context.beginPath();
+  context.arc(24, 18, 9, 0, Math.PI * 2);
+  context.fill();
+  context.strokeStyle = '#c9572d';
+  context.lineWidth = 2;
+  for (let i = 0; i < 8; i += 1) {
+    const angle = (i / 8) * Math.PI * 2;
+    context.beginPath();
+    context.moveTo(24 + Math.cos(angle) * 12, 18 + Math.sin(angle) * 12);
+    context.lineTo(24 + Math.cos(angle) * 17, 18 + Math.sin(angle) * 17);
+    context.stroke();
+  }
+  // Banner blocks, arms and dou blocks.
+  for (let tier = 0; tier < 3; tier += 1) {
+    const y = 64 - tier * 15;
+    const half = 17 - tier * 3;
+    context.fillStyle = tier % 2 ? '#1b343b' : '#ae2a25';
+    context.strokeStyle = '#211916';
+    context.lineWidth = 2;
+    context.beginPath();
+    context.moveTo(24 - half, y);
+    context.quadraticCurveTo(24 - half + 5, y + 6, 24 - half + 10, y);
+    context.lineTo(24 + half - 10, y);
+    context.quadraticCurveTo(24 + half - 5, y + 6, 24 + half, y);
+    context.lineTo(24 + half - 4, y + 10);
+    context.lineTo(24 - half + 4, y + 10);
+    context.closePath();
+    context.fill();
+    context.stroke();
+    context.fillStyle = '#dbaa43';
+    context.fillRect(20, y - 7, 8, 7);
+  }
+  context.fillStyle = '#ae2a25';
+  context.fillRect(5, 72, 38, 12);
+  context.fillStyle = '#211916';
+  context.fillRect(8, 72, 3, 18);
+  context.fillRect(37, 72, 3, 18);
+  context.restore();
+
+  context.save();
+  context.beginPath();
+  context.rect(47, 0, 47, 94);
+  context.clip();
+  const gaudiSky = context.createLinearGradient(47, 0, 94, 94);
+  gaudiSky.addColorStop(0, '#f6ecd8');
+  gaudiSky.addColorStop(0.6, '#b9d8cf');
+  gaudiSky.addColorStop(1, '#3f8b72');
+  context.fillStyle = gaudiSky;
+  context.fillRect(47, 0, 47, 94);
+
+  // Mosaic sky fragments.
+  const tiles = [[54, 14, '#176b87'], [82, 18, '#e2a437'], [60, 30, '#c9572d'], [86, 40, '#7c4b9a'], [53, 62, '#3f8b72']];
+  tiles.forEach(([x, y, color], i) => {
+    context.save();
+    context.translate(x, y);
+    context.rotate(i * 0.7);
+    context.fillStyle = color;
+    context.fillRect(-4, -3, 8, 6);
+    context.restore();
+  });
+
+  // Organic spire.
+  context.fillStyle = '#176b87';
+  context.strokeStyle = '#2b2320';
+  context.lineWidth = 2;
+  context.beginPath();
+  context.moveTo(64, 86);
+  context.bezierCurveTo(60, 60, 64, 32, 72, 14);
+  context.bezierCurveTo(79, 34, 82, 60, 78, 86);
+  context.closePath();
+  context.fill();
+  context.stroke();
+  context.fillStyle = '#e2a437';
+  context.beginPath();
+  context.ellipse(72, 44, 8, 4, 0, 0, Math.PI * 2);
+  context.fill();
+  context.beginPath();
+  context.ellipse(70, 62, 10, 4, 0, 0, Math.PI * 2);
+  context.fill();
+  context.fillStyle = '#c9572d';
+  context.beginPath();
+  context.arc(72, 14, 4, 0, Math.PI * 2);
+  context.fill();
+
+  // Catenary arch and hanging mosaic lantern.
+  context.strokeStyle = '#c9572d';
+  context.lineWidth = 4;
+  context.beginPath();
+  context.moveTo(82, 86);
+  context.quadraticCurveTo(88, 51, 94, 86);
+  context.stroke();
+  context.fillStyle = '#e2a437';
+  context.beginPath();
+  context.ellipse(87, 68, 4, 7, 0, 0, Math.PI * 2);
+  context.fill();
+  context.restore();
+
+  context.strokeStyle = '#24262266';
+  context.lineWidth = 1;
+  context.beginPath();
+  context.moveTo(47, 0);
+  context.lineTo(47, 94);
+  context.stroke();
+}
+
 function render() {
   ring.innerHTML = '';
   editions.forEach((edition, index) => {
@@ -596,6 +711,8 @@ function render() {
       drawPorcelainPolkaThumbnail(context);
     } else if (edition.number === 8) {
       drawMaskAriaThumbnail(context);
+    } else if (edition.number === 9) {
+      drawDougongGaudiThumbnail(context);
     } else {
       context.fillStyle = '#e9e2d6';
       context.fillRect(0, 0, 94, 94);

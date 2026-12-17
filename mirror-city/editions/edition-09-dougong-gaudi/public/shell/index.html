@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1d1513">
+  <link rel="icon" href="data:,">
+  <title>Dougong / Gaudí · Sino-Spanish Lens</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="dual-stage">
+    <div class="dual-identity">DOUGONG / GAUDÍ · SINO-SPANISH LENS</div>
+    <nav class="perspective-switch" role="group" aria-label="Choose a Sino-Spanish perspective">
+      <button type="button" data-perspective="cn-es" aria-pressed="true">
+        <small>CHINESE MEDIA · DOUGONG BRACKETRY</small>
+        <b>CHINA → SPAIN</b>
+      </button>
+      <button type="button" data-perspective="es-cn" aria-pressed="false">
+        <small>SPANISH MEDIA · GAUDÍ ARCHITECTURE</small>
+        <b>SPAIN → CHINA</b>
+      </button>
+    </nav>
+    <section class="perspective-surfaces" aria-label="Dougong and Gaudí perspectives">
+      <iframe class="perspective-frame is-active" data-perspective="cn-es" src="/dougong/" title="China to Spain dougong bracket perspective"></iframe>
+      <iframe class="perspective-frame" data-perspective="es-cn" src="/gaudi/" title="Spain to China Gaudí organic architecture perspective"></iframe>
+    </section>
+    <p id="perspective-announcer" class="sr-only" aria-live="polite"></p>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

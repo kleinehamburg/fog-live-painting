@@ -7,13 +7,14 @@ export const EDITIONS = [
   { id: 'edition-06', number: 6, title: 'Cursive / Carving', lens: 'Sino-African mutual media lens', subject: 'Africa / China', port: 4324, status: 'active', visualStyle: 'Chinese cursive calligraphy and African wood carving', dissolveStyle: 'xuan-paper crumple and wildlife migration sweep' },
   { id: 'edition-07', number: 7, title: 'Porcelain / Polka', lens: 'Sino-Japanese mutual media lens', subject: 'Japan / China', port: 4325, status: 'active', visualStyle: 'Chinese blue-and-white porcelain and Japanese polka-dot contemporary art', dissolveStyle: 'porcelain crack-and-shatter and bouncing polka-dot exit' },
   { id: 'edition-08', number: 8, title: 'Mask / Aria', lens: 'Sino-Italian mutual media lens', subject: 'Italy / China', port: 4326, status: 'active', visualStyle: 'Chinese Sichuan face-changing and Italian opera stage', dissolveStyle: 'accelerating mask change and curtain-call reveal' },
-  ...Array.from({ length: 2 }, (_, index) => ({
-    id: `edition-${String(index + 9).padStart(2, '0')}`,
-    number: index + 9,
-    title: `Reserved Lens ${index + 9}`,
+  { id: 'edition-09', number: 9, title: 'Dougong / Gaudí', lens: 'Sino-Spanish mutual media lens', subject: 'Spain / China', port: 4327, status: 'active', visualStyle: 'Chinese dougong bracketry and Gaudí-inspired organic architecture', dissolveStyle: 'sequential dougong dismantle and Gaudí wobble dissolve' },
+  ...Array.from({ length: 1 }, (_, index) => ({
+    id: `edition-${String(index + 10).padStart(2, '0')}`,
+    number: index + 10,
+    title: `Reserved Lens ${index + 10}`,
     lens: 'Reserved lens',
     subject: 'Reserved subject',
-    port: 4327 + index,
+    port: 4328 + index,
     status: 'coming-soon',
     visualStyle: 'reserved',
     dissolveStyle: 'reserved'
