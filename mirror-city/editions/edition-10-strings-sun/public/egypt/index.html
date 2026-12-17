@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#251a13">
+  <link rel="icon" href="data:,">
+  <title>Solar Lens · Egypt / China</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="stage">
+    <section class="frame" id="frame">
+      <canvas id="canvas" width="1920" height="1080" aria-label="Ancient Egyptian mural vision of reported China"></canvas>
+      <header class="topbar">
+        <div class="brand">
+          <p class="kicker">ANCIENT EGYPTIAN MURAL · REPORTED CHINA</p>
+          <h1>SOLAR LENS</h1>
+          <p class="subtitle">CHINA RECAST THROUGH PYRAMIDS, SOLAR DISCS, TEMPLE PYLONS AND GOLDEN SUNLIGHT</p>
+        </div>
+        <div class="actions">
+          <span id="status" class="status">READING</span>
+          <button id="pause" type="button">Pause</button>
+          <button id="hide" type="button">Hide interface</button>
+        </div>
+      </header>
+      <button id="story" class="story" type="button">
+        <span class="story-meta"><small id="sourceName">SOURCE · CONNECTING</small><em>Source text · Arabic / English</em><b id="theme">Generating</b></span>
+        <span id="headline" class="headline">Reading today’s China reports…</span>
+        <span class="story-more">View evidence ＋</span>
+      </button>
+      <button id="dissolve" class="dissolve" type="button">
+        <span>DISSOLVE &amp; REINTERPRET</span>
+        <small>Sunrise · gild the world · regenerate</small>
+      </button>
+      <aside id="details" aria-hidden="true">
+        <button id="close" class="close" type="button">×</button>
+        <p class="kicker">SOURCE EVIDENCE / SOLAR TRANSLATION</p>
+        <h2 id="detailTitle"></h2>
+        <p id="summary" class="summary"></p>
+        <div class="meta"><span id="detailSource"></span><span id="date"></span></div>
+        <div class="translation-card">
+          <small>CAST AS</small>
+          <strong id="themeDetail"></strong>
+          <p id="reasoning"></p>
+          <div id="items" class="items"></div>
+        </div>
+        <p class="note">This is an artistic interpretation of a reported perspective, not an objective portrait of China. The pyramids, solar discs, temple forms, murals and abstract relief marks are original procedural drawings inspired by ancient Egyptian visual language, not reproductions of a specific monument or inscription.</p>
+        <a id="articleLink" target="_blank" rel="noopener noreferrer">VIEW SOURCE REPORT ↗</a>
+        <div class="panel-actions">
+          <button id="refresh" type="button">Regenerate from today’s reports</button>
+          <button id="demo" type="button">Show demonstration mural</button>
+        </div>
+      </aside>
+      <div id="toast" class="toast"></div>
+      <footer><span>REPORTED PERSPECTIVE, CAST IN EGYPTIAN SUNLIGHT</span><span>SOLAR LENS · EDITION 10</span></footer>
+    </section>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

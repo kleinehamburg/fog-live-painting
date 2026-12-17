@@ -8,17 +8,7 @@ export const EDITIONS = [
   { id: 'edition-07', number: 7, title: 'Porcelain / Polka', lens: 'Sino-Japanese mutual media lens', subject: 'Japan / China', port: 4325, status: 'active', visualStyle: 'Chinese blue-and-white porcelain and Japanese polka-dot contemporary art', dissolveStyle: 'porcelain crack-and-shatter and bouncing polka-dot exit' },
   { id: 'edition-08', number: 8, title: 'Mask / Aria', lens: 'Sino-Italian mutual media lens', subject: 'Italy / China', port: 4326, status: 'active', visualStyle: 'Chinese Sichuan face-changing and Italian opera stage', dissolveStyle: 'accelerating mask change and curtain-call reveal' },
   { id: 'edition-09', number: 9, title: 'Dougong / Gaudí', lens: 'Sino-Spanish mutual media lens', subject: 'Spain / China', port: 4327, status: 'active', visualStyle: 'Chinese dougong bracketry and Gaudí-inspired organic architecture', dissolveStyle: 'sequential dougong dismantle and Gaudí wobble dissolve' },
-  ...Array.from({ length: 1 }, (_, index) => ({
-    id: `edition-${String(index + 10).padStart(2, '0')}`,
-    number: index + 10,
-    title: `Reserved Lens ${index + 10}`,
-    lens: 'Reserved lens',
-    subject: 'Reserved subject',
-    port: 4328 + index,
-    status: 'coming-soon',
-    visualStyle: 'reserved',
-    dissolveStyle: 'reserved'
-  }))
+  { id: 'edition-10', number: 10, title: 'Strings / Sun', lens: 'Sino-Egyptian mutual media lens', subject: 'Egypt / China', port: 4328, status: 'active', visualStyle: 'Chinese guzheng and high-mountain river shanshui and ancient Egyptian mural', dissolveStyle: 'mist veil reveal and solar gold rise' }
 ];
 export const getEdition = (id) => EDITIONS.find((edition) => edition.id === id) || null;
 export const getActiveEditions = () => EDITIONS.filter((edition) => edition.status === 'active');

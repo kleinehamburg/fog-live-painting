@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#142b31">
+  <link rel="icon" href="data:,">
+  <title>Strings / Sun · Sino-Egyptian Lens</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="dual-stage">
+    <div class="dual-identity">STRINGS / SUN · SINO-EGYPTIAN LENS</div>
+    <nav class="perspective-switch" role="group" aria-label="Choose a Sino-Egyptian perspective">
+      <button type="button" data-perspective="cn-eg" aria-pressed="true">
+        <small>CHINESE MEDIA · GUZHENG &amp; SHANSHUI</small>
+        <b>CHINA → EGYPT</b>
+      </button>
+      <button type="button" data-perspective="eg-cn" aria-pressed="false">
+        <small>EGYPTIAN MEDIA · ANCIENT MURAL</small>
+        <b>EGYPT → CHINA</b>
+      </button>
+    </nav>
+    <section class="perspective-surfaces" aria-label="Guzheng and Solar perspectives">
+      <iframe class="perspective-frame is-active" data-perspective="cn-eg" src="/guzheng/" title="China to Egypt guzheng and high-mountain river perspective"></iframe>
+      <iframe class="perspective-frame" data-perspective="eg-cn" src="/egypt/" title="Egypt to China ancient Egyptian mural perspective"></iframe>
+    </section>
+    <p id="perspective-announcer" class="sr-only" aria-live="polite"></p>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

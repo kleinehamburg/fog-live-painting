@@ -684,6 +684,124 @@ function drawDougongGaudiThumbnail(context) {
   context.stroke();
 }
 
+function drawStringsSunThumbnail(context) {
+  context.save();
+  context.beginPath();
+  context.rect(0, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#ebe6d8';
+  context.fillRect(0, 0, 47, 94);
+
+  // Ink mountains and waterfall.
+  context.fillStyle = '#235059';
+  context.beginPath();
+  context.moveTo(0, 72);
+  context.lineTo(10, 42);
+  context.lineTo(18, 56);
+  context.lineTo(27, 30);
+  context.lineTo(36, 54);
+  context.lineTo(47, 38);
+  context.lineTo(47, 94);
+  context.lineTo(0, 94);
+  context.closePath();
+  context.fill();
+  context.fillStyle = '#7f9e90';
+  context.beginPath();
+  context.moveTo(0, 82);
+  context.lineTo(15, 62);
+  context.lineTo(28, 74);
+  context.lineTo(47, 56);
+  context.lineTo(47, 94);
+  context.lineTo(0, 94);
+  context.closePath();
+  context.fill();
+  context.strokeStyle = '#f4ecd9';
+  context.lineWidth = 4;
+  context.beginPath();
+  context.moveTo(23, 40);
+  context.bezierCurveTo(19, 52, 26, 66, 21, 82);
+  context.stroke();
+  // River.
+  context.strokeStyle = '#b8d7ce';
+  context.lineWidth = 2;
+  context.beginPath();
+  context.moveTo(7, 88);
+  context.bezierCurveTo(18, 82, 32, 92, 43, 85);
+  context.stroke();
+  // Guzheng silhouette.
+  context.fillStyle = '#25383f';
+  context.strokeStyle = '#d8c59b';
+  context.lineWidth = 2;
+  context.beginPath();
+  context.moveTo(8, 76);
+  context.lineTo(40, 70);
+  context.lineTo(42, 78);
+  context.lineTo(10, 84);
+  context.closePath();
+  context.fill();
+  context.stroke();
+  for (let i = 0; i < 5; i += 1) {
+    context.strokeStyle = '#f4ecd9';
+    context.lineWidth = 1;
+    context.beginPath();
+    context.moveTo(11, 76 + i * 1.4);
+    context.lineTo(39, 71 + i * 1.4);
+    context.stroke();
+  }
+  context.restore();
+
+  context.save();
+  context.beginPath();
+  context.rect(47, 0, 47, 94);
+  context.clip();
+  const sunBg = context.createLinearGradient(47, 0, 94, 94);
+  sunBg.addColorStop(0, '#f1dc9f');
+  sunBg.addColorStop(1, '#b86b35');
+  context.fillStyle = sunBg;
+  context.fillRect(47, 0, 47, 94);
+
+  // Solar disc with wings.
+  context.fillStyle = '#e3ae3e';
+  context.strokeStyle = '#2a2019';
+  context.lineWidth = 2;
+  context.beginPath();
+  context.arc(70, 30, 13, 0, Math.PI * 2);
+  context.fill();
+  context.stroke();
+  context.strokeStyle = '#1d6a7a';
+  context.lineWidth = 4;
+  context.beginPath();
+  context.moveTo(56, 28); context.lineTo(47, 21);
+  context.moveTo(84, 28); context.lineTo(94, 21);
+  context.stroke();
+
+  // Pyramid and Egyptian border.
+  context.fillStyle = '#e3ae3e';
+  context.strokeStyle = '#2a2019';
+  context.lineWidth = 1.5;
+  context.beginPath();
+  context.moveTo(56, 77);
+  context.lineTo(70, 50);
+  context.lineTo(86, 77);
+  context.closePath();
+  context.fill();
+  context.stroke();
+  context.fillStyle = '#1d6a7a';
+  context.fillRect(47, 84, 47, 5);
+  context.fillStyle = '#f5e8c7';
+  context.fillRect(47, 89, 47, 5);
+  context.fillStyle = '#c96a31';
+  for (let x = 51; x < 94; x += 10) context.fillRect(x, 84, 5, 5);
+  context.restore();
+
+  context.strokeStyle = '#24262266';
+  context.lineWidth = 1;
+  context.beginPath();
+  context.moveTo(47, 0);
+  context.lineTo(47, 94);
+  context.stroke();
+}
+
 function render() {
   ring.innerHTML = '';
   editions.forEach((edition, index) => {
@@ -713,6 +831,8 @@ function render() {
       drawMaskAriaThumbnail(context);
     } else if (edition.number === 9) {
       drawDougongGaudiThumbnail(context);
+    } else if (edition.number === 10) {
+      drawStringsSunThumbnail(context);
     } else {
       context.fillStyle = '#e9e2d6';
       context.fillRect(0, 0, 94, 94);

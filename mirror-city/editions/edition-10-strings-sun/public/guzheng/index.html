@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#203b40">
+  <link rel="icon" href="data:,">
+  <title>Guzheng Lens · China / Egypt</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="stage">
+    <section class="frame" id="frame">
+      <canvas id="canvas" width="1920" height="1080" aria-label="Chinese guzheng and high-mountain river vision of reported Egypt"></canvas>
+      <header class="topbar">
+        <div class="brand">
+          <p class="kicker">GUZHENG · HIGH MOUNTAINS &amp; FLOWING WATER · REPORTED EGYPT</p>
+          <h1>GUZHENG LENS</h1>
+          <p class="subtitle">EGYPT HEARD THROUGH PLUCKED STRINGS, MIST, RIVER AND DISTANT PYRAMIDS</p>
+        </div>
+        <div class="actions">
+          <span id="status" class="status">READING</span>
+          <button id="sound" type="button" aria-pressed="false" title="Toggle original synthesized guzheng phrase">Sound: Off</button>
+          <button id="pause" type="button">Pause</button>
+          <button id="hide" type="button">Hide interface</button>
+        </div>
+      </header>
+      <button id="story" class="story" type="button">
+        <span class="story-meta"><small id="sourceName">SOURCE · CONNECTING</small><em>Source text · Chinese</em><b id="theme">Generating</b></span>
+        <span id="headline" class="headline">Reading today’s Egypt reports…</span>
+        <span class="story-more">View evidence ＋</span>
+      </button>
+      <button id="dissolve" class="dissolve" type="button">
+        <span>DISSOLVE &amp; REINTERPRET</span>
+        <small>Mist gathers, veils and re-opens · regenerate</small>
+      </button>
+      <aside id="details" aria-hidden="true">
+        <button id="close" class="close" type="button">×</button>
+        <p class="kicker">SOURCE EVIDENCE / GUZHENG TRANSLATION</p>
+        <h2 id="detailTitle"></h2>
+        <p id="summary" class="summary"></p>
+        <div class="meta"><span id="detailSource"></span><span id="date"></span></div>
+        <div class="translation-card">
+          <small>PLAYED AS</small>
+          <strong id="themeDetail"></strong>
+          <p id="reasoning"></p>
+          <div id="items" class="items"></div>
+        </div>
+        <p class="note">This is an artistic interpretation of a reported perspective, not an objective portrait of Egypt. The guzheng scale, glissandi, bends and harmonics are original Web Audio synthesis, not a recording or a reproduction of a specific composition.</p>
+        <a id="articleLink" target="_blank" rel="noopener noreferrer">VIEW SOURCE REPORT ↗</a>
+        <div class="panel-actions">
+          <button id="refresh" type="button">Regenerate from today’s reports</button>
+          <button id="demo" type="button">Show demonstration landscape</button>
+        </div>
+      </aside>
+      <div id="toast" class="toast"></div>
+      <footer><span>REPORTED PERSPECTIVE, PLAYED THROUGH MOUNTAINS AND WATER</span><span>GUZHENG LENS · EDITION 10</span></footer>
+    </section>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
