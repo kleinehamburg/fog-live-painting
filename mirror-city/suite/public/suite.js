@@ -125,6 +125,67 @@ function drawLanternSymphonyThumbnail(context) {
   context.stroke();
 }
 
+function drawCutCompositionThumbnail(context) {
+  context.save();
+  context.beginPath();
+  context.rect(0, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#f2dfb8';
+  context.fillRect(0, 0, 47, 94);
+  context.fillStyle = '#b52e22';
+  for (let petal = 0; petal < 8; petal += 1) {
+    context.save();
+    context.translate(24, 47);
+    context.rotate(petal * Math.PI / 4);
+    context.beginPath();
+    context.ellipse(0, -18, 6, 17, 0, 0, Math.PI * 2);
+    context.fill();
+    context.restore();
+  }
+  context.fillStyle = '#f2dfb8';
+  context.beginPath();
+  context.arc(24, 47, 7, 0, Math.PI * 2);
+  context.fill();
+  context.restore();
+
+  context.save();
+  context.beginPath();
+  context.rect(47, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#f1e7d3';
+  context.fillRect(47, 0, 47, 94);
+  context.fillStyle = '#f2c84b';
+  context.beginPath();
+  context.moveTo(55, 68);
+  context.lineTo(88, 58);
+  context.lineTo(72, 82);
+  context.closePath();
+  context.fill();
+  context.strokeStyle = '#173b8f';
+  context.lineWidth = 5;
+  context.beginPath();
+  context.arc(70, 37, 17, 0, Math.PI * 2);
+  context.stroke();
+  context.strokeStyle = '#d6322f';
+  context.lineWidth = 3;
+  context.beginPath();
+  context.moveTo(51, 84);
+  context.lineTo(92, 12);
+  context.stroke();
+  context.fillStyle = '#171b27';
+  context.beginPath();
+  context.arc(82, 73, 4, 0, Math.PI * 2);
+  context.fill();
+  context.restore();
+
+  context.strokeStyle = '#24262266';
+  context.lineWidth = 1;
+  context.beginPath();
+  context.moveTo(47, 0);
+  context.lineTo(47, 94);
+  context.stroke();
+}
+
 function render() {
   const rect = ring.getBoundingClientRect();
   const positions = positionLenses({
@@ -148,6 +209,8 @@ function render() {
       drawCombinedThumbnail(context);
     } else if (edition.number === 2) {
       drawLanternSymphonyThumbnail(context);
+    } else if (edition.number === 3) {
+      drawCutCompositionThumbnail(context);
     } else {
       context.fillStyle = '#e9e2d6';
       context.fillRect(0, 0, 94, 94);

@@ -1,13 +1,14 @@
 export const EDITIONS = [
   { id: 'edition-01', number: 1, title: 'Dual Lens', lens: 'Two-way political lens', subject: 'United States / China', port: 4318, status: 'active', visualStyle: 'ink-and-drip dual map', dissolveStyle: 'ink fireworks and paint rain' },
   { id: 'edition-02', number: 2, title: 'Lantern / Symphony', lens: 'Sino-German mutual media lens', subject: 'Germany / China', port: 4319, status: 'active', visualStyle: 'Lingnan fish-lantern and symphonic score dual work', dissolveStyle: 'water ripples and orchestral exit' },
-  ...Array.from({ length: 8 }, (_, index) => ({
-    id: `edition-${String(index + 3).padStart(2, '0')}`,
-    number: index + 3,
-    title: `Reserved Lens ${index + 3}`,
+  { id: 'edition-03', number: 3, title: 'Cut / Composition', lens: 'Sino-Russian mutual media lens', subject: 'Russia / China', port: 4321, status: 'active', visualStyle: 'Chinese paper-cutting and Kandinsky-inspired non-objective composition', dissolveStyle: 'segmented paper cut fall and point-line-plane escape' },
+  ...Array.from({ length: 7 }, (_, index) => ({
+    id: `edition-${String(index + 4).padStart(2, '0')}`,
+    number: index + 4,
+    title: `Reserved Lens ${index + 4}`,
     lens: 'Reserved lens',
     subject: 'Reserved subject',
-    port: 4321 + index,
+    port: 4322 + index,
     status: 'coming-soon',
     visualStyle: 'reserved',
     dissolveStyle: 'reserved'

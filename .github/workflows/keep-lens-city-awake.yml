@@ -25,3 +25,23 @@ jobs:
             --max-time 180 \
             https://mirror-city-suite.onrender.com/api/editions \
             > /dev/null
+
+      - name: Warm active editions
+        continue-on-error: true
+        run: |
+          for url in \
+            https://mirror-city-edition-01.onrender.com/api/health \
+            https://mirror-city-edition-02.onrender.com/api/health \
+            https://mirror-city-edition-03.onrender.com/api/health
+          do
+            curl \
+              --fail \
+              --silent \
+              --show-error \
+              --retry 3 \
+              --retry-delay 8 \
+              --retry-all-errors \
+              --max-time 90 \
+              "$url" \
+              > /dev/null || true
+          done
