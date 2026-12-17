@@ -1,22 +1,126 @@
+const WIDTH = 1920;
+const HEIGHT = 1080;
+const backgroundCache = new WeakMap();
+const itemCache = new WeakMap();
+
+function createSurface(width, height) {
+  if (typeof OffscreenCanvas !== 'undefined') return new OffscreenCanvas(width, height);
+  const surface = document.createElement('canvas');
+  surface.width = width;
+  surface.height = height;
+  return surface;
+}
+
 function drawBurst(ctx, burst, time) {
-  ctx.save(); ctx.translate(burst.x, burst.y); ctx.rotate((burst.rotation + Math.sin(time * 0.3 + burst.x) * 1.2) * Math.PI / 180); ctx.fillStyle = burst.color; ctx.strokeStyle = '#171717'; ctx.lineWidth = 7;
-  ctx.beginPath(); for (let i = 0; i < 24; i += 1) { const r = i % 2 ? burst.radius * 0.72 : burst.radius; const a = i * Math.PI / 12; if (i === 0) ctx.moveTo(Math.cos(a) * r, Math.sin(a) * r); else ctx.lineTo(Math.cos(a) * r, Math.sin(a) * r); } ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#171717'; ctx.font = `900 ${Math.round(burst.radius * 0.34)}px Arial Black, Arial`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(burst.text, 0, 0); ctx.restore();
+  ctx.save();
+  ctx.translate(burst.x, burst.y);
+  ctx.rotate((burst.rotation + Math.sin(time * 0.3 + burst.x) * 1.2) * Math.PI / 180);
+  ctx.fillStyle = burst.color;
+  ctx.strokeStyle = '#171717';
+  ctx.lineWidth = 7;
+  ctx.beginPath();
+  for (let i = 0; i < 24; i += 1) {
+    const r = i % 2 ? burst.radius * 0.72 : burst.radius;
+    const a = i * Math.PI / 12;
+    if (i === 0) ctx.moveTo(Math.cos(a) * r, Math.sin(a) * r);
+    else ctx.lineTo(Math.cos(a) * r, Math.sin(a) * r);
+  }
+  ctx.closePath();
+  ctx.fill();
+  ctx.stroke();
+  ctx.fillStyle = '#171717';
+  ctx.font = `900 ${Math.round(burst.radius * 0.34)}px Arial Black, Arial`;
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText(burst.text, 0, 0);
+  ctx.restore();
 }
+
 function drawHalftone(ctx, field) {
-  ctx.save(); ctx.translate(field.x, field.y); ctx.rotate(field.angle); ctx.fillStyle = field.color; ctx.globalAlpha = 0.65; for (let y = -field.radius; y <= field.radius; y += field.spacing) for (let x = -field.radius; x <= field.radius; x += field.spacing) { const d = Math.hypot(x, y); if (d <= field.radius) { const r = Math.max(1, 4.5 * (1 - d / field.radius) + 1); ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); } } ctx.restore();
+  ctx.save();
+  ctx.translate(field.x, field.y);
+  ctx.rotate(field.angle);
+  ctx.fillStyle = field.color;
+  ctx.globalAlpha = 0.65;
+  for (let y = -field.radius; y <= field.radius; y += field.spacing) {
+    for (let x = -field.radius; x <= field.radius; x += field.spacing) {
+      const d = Math.hypot(x, y);
+      if (d <= field.radius) {
+        const r = Math.max(1, 4.5 * (1 - d / field.radius) + 1);
+        ctx.beginPath();
+        ctx.arc(x, y, r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+  }
+  ctx.restore();
 }
+
+function paintPopBackground(ctx, collage) {
+  ctx.fillStyle = '#f5ecd8';
+  ctx.fillRect(0, 0, WIDTH, HEIGHT);
+
+  ctx.save();
+  ctx.globalAlpha = 0.32;
+  if (collage.wallpaper === 'checker' || collage.wallpaper === 'checks') {
+    const size = 92;
+    for (let y = 0; y < collage.floor; y += size) {
+      for (let x = 0; x < WIDTH; x += size) {
+        if (((x / size) + (y / size)) % 2 === 0) {
+          ctx.fillStyle = collage.palette[3];
+          ctx.fillRect(x, y, size, size);
+        }
+      }
+    }
+  } else {
+    for (let x = 0; x < WIDTH; x += 86) {
+      ctx.fillStyle = collage.palette[(x / 86) % 2 ? 0 : 4];
+      ctx.fillRect(x, 0, 43, collage.floor);
+    }
+  }
+  ctx.restore();
+
+  ctx.fillStyle = collage.palette[3];
+  ctx.beginPath();
+  ctx.moveTo(0, collage.floor);
+  ctx.lineTo(WIDTH, collage.floor);
+  ctx.lineTo(WIDTH, HEIGHT);
+  ctx.lineTo(0, HEIGHT);
+  ctx.closePath();
+  ctx.fill();
+
+  ctx.strokeStyle = '#171717';
+  ctx.lineWidth = 7;
+  ctx.beginPath();
+  ctx.moveTo(0, collage.floor);
+  ctx.lineTo(WIDTH, collage.floor);
+  ctx.stroke();
+  for (let i = -5; i <= 5; i += 1) {
+    ctx.beginPath();
+    ctx.moveTo(960 + i * 105, collage.floor);
+    ctx.lineTo(960 + i * 230, HEIGHT);
+    ctx.stroke();
+  }
+
+  collage.halftones.forEach((field) => drawHalftone(ctx, field));
+}
+
+function getBackgroundLayer(collage) {
+  let layer = backgroundCache.get(collage);
+  if (!layer) {
+    layer = createSurface(WIDTH, HEIGHT);
+    paintPopBackground(layer.getContext('2d'), collage);
+    backgroundCache.set(collage, layer);
+  }
+  return layer;
+}
+
 export function drawPopBackground(ctx, collage, frame = {}) {
   const time = frame.time || 0;
-  ctx.fillStyle = '#f5ecd8'; ctx.fillRect(0, 0, 1920, 1080);
-  ctx.save(); ctx.globalAlpha = 0.32;
-  if (collage.wallpaper === 'checker' || collage.wallpaper === 'checks') { const size = 92; for (let y = 0; y < collage.floor; y += size) for (let x = 0; x < 1920; x += size) if (((x / size) + (y / size)) % 2 === 0) { ctx.fillStyle = collage.palette[3]; ctx.fillRect(x, y, size, size); } }
-  else { for (let x = 0; x < 1920; x += 86) { ctx.fillStyle = collage.palette[(x / 86) % 2 ? 0 : 4]; ctx.fillRect(x, 0, 43, collage.floor); } }
-  ctx.restore();
-  ctx.fillStyle = collage.palette[3]; ctx.beginPath(); ctx.moveTo(0, collage.floor); ctx.lineTo(1920, collage.floor); ctx.lineTo(1920, 1080); ctx.lineTo(0, 1080); ctx.closePath(); ctx.fill();
-  ctx.strokeStyle = '#171717'; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(0, collage.floor); ctx.lineTo(1920, collage.floor); ctx.stroke(); for (let i = -5; i <= 5; i += 1) { ctx.beginPath(); ctx.moveTo(960 + i * 105, collage.floor); ctx.lineTo(960 + i * 230, 1080); ctx.stroke(); }
-  collage.halftones.forEach((field) => drawHalftone(ctx, field));
+  ctx.drawImage(getBackgroundLayer(collage), 0, 0);
   collage.bursts.forEach((burst) => drawBurst(ctx, burst, time));
 }
+
 function paperCard(ctx, w, h, paper = '#fff6dd') { ctx.save(); ctx.shadowColor = 'rgba(0,0,0,0.28)'; ctx.shadowBlur = 0; ctx.shadowOffsetX = 11; ctx.shadowOffsetY = 13; ctx.fillStyle = paper; ctx.strokeStyle = '#171717'; ctx.lineWidth = 7; ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, 9); ctx.fill(); ctx.restore(); ctx.save(); ctx.fillStyle = paper; ctx.strokeStyle = '#171717'; ctx.lineWidth = 7; ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, 9); ctx.fill(); ctx.stroke(); }
 export function drawPopItem(ctx, item, time = 0) {
   const w = item.width, h = item.height, ink = item.ink, accent = item.accent, color = item.color;
@@ -34,6 +138,46 @@ export function drawPopItem(ctx, item, time = 0) {
   else { ctx.fillStyle = color; ctx.strokeStyle = ink; ctx.lineWidth = 6; ctx.beginPath(); ctx.roundRect(-w * 0.34, -h * 0.25, w * 0.68, h * 0.5, 22); ctx.fill(); ctx.stroke(); ctx.fillStyle = accent; ctx.beginPath(); if (item.type === 'lamp') { ctx.arc(0, -h * 0.05, h * 0.2, Math.PI, 0); ctx.fill(); } else for (let i = 0; i < 6; i += 1) { ctx.arc(-w * 0.24 + i * w * 0.095, 0, 8, 0, Math.PI * 2); ctx.fill(); } }
   ctx.restore();
 }
+
+function paintPopItems(ctx, collage) {
+  collage.items.forEach((item) => drawPopItem(ctx, item, 0));
+}
+
+function getItemLayer(collage) {
+  let layer = itemCache.get(collage);
+  if (!layer) {
+    layer = createSurface(WIDTH, HEIGHT);
+    paintPopItems(layer.getContext('2d'), collage);
+    itemCache.set(collage, layer);
+  }
+  return layer;
+}
+
 export function drawPopCollage(ctx, collage, frame = {}, { skipItems = false } = {}) {
-  drawPopBackground(ctx, collage, frame); if (skipItems) return; const time = frame.time || 0; const intro = frame.intro ?? 1; ctx.save(); ctx.globalAlpha = intro; collage.items.forEach((item) => drawPopItem(ctx, item, time)); ctx.restore(); ctx.save(); ctx.globalAlpha = 0.62; ctx.fillStyle = '#171717'; ctx.font = '900 12px Arial'; ctx.fillText(`${collage.sceneKey.replaceAll('-', ' ').toUpperCase()} · ${collage.items.length} CUT-OUTS`, 62, 1038); ctx.textAlign = 'right'; ctx.fillText('POP COLLAGE · REPORTED CHINA', 1858, 1038); ctx.restore();
+  drawPopBackground(ctx, collage, frame);
+  if (skipItems) return;
+
+  const time = frame.time || 0;
+  const intro = frame.intro ?? 1;
+  const motion = frame.reducedMotion ? 0 : 1;
+  const driftX = Math.sin(time * 0.26) * 1.4 * motion;
+  const driftY = Math.sin(time * 0.39 + 0.8) * 1.8 * motion;
+  const tilt = Math.sin(time * 0.21) * 0.0022 * motion;
+
+  ctx.save();
+  ctx.globalAlpha = intro;
+  ctx.translate(WIDTH / 2 + driftX, HEIGHT / 2 + driftY);
+  ctx.rotate(tilt);
+  ctx.translate(-WIDTH / 2, -HEIGHT / 2);
+  ctx.drawImage(getItemLayer(collage), 0, 0);
+  ctx.restore();
+
+  ctx.save();
+  ctx.globalAlpha = 0.62;
+  ctx.fillStyle = '#171717';
+  ctx.font = '900 12px Arial';
+  ctx.fillText(`${collage.sceneKey.replaceAll('-', ' ').toUpperCase()} · ${collage.items.length} CUT-OUTS`, 62, 1038);
+  ctx.textAlign = 'right';
+  ctx.fillText('POP COLLAGE · REPORTED CHINA', 1858, 1038);
+  ctx.restore();
 }

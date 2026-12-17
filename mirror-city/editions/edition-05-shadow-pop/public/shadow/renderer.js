@@ -59,18 +59,92 @@ function drawPuppet(ctx, puppet, scene, time) {
   ctx.restore();
 }
 
+const staticLayers = new WeakMap();
+
+function createSurface(width, height) {
+  if (typeof OffscreenCanvas !== 'undefined') return new OffscreenCanvas(width, height);
+  const surface = document.createElement('canvas');
+  surface.width = width;
+  surface.height = height;
+  return surface;
+}
+
+function getStaticLayers(scene) {
+  let layers = staticLayers.get(scene);
+  if (layers) return layers;
+
+  const background = createSurface(1920, 1080);
+  const bg = background.getContext('2d');
+  const glow = bg.createRadialGradient(960, 470, 80, 960, 520, 1150);
+  glow.addColorStop(0, '#fff4cf');
+  glow.addColorStop(0.48, scene.screen.color);
+  glow.addColorStop(1, '#c88d53');
+  bg.fillStyle = glow;
+  bg.fillRect(0, 0, 1920, 1080);
+  bg.save();
+  bg.globalAlpha = scene.screen.weave;
+  bg.strokeStyle = '#8c6138';
+  bg.lineWidth = 1;
+  for (let y = 0; y < 1080; y += 4) {
+    bg.beginPath();
+    bg.moveTo(0, y);
+    bg.lineTo(1920, y);
+    bg.stroke();
+  }
+  for (let x = 0; x < 1920; x += 5) {
+    bg.beginPath();
+    bg.moveTo(x, 0);
+    bg.lineTo(x, 1080);
+    bg.stroke();
+  }
+  bg.restore();
+
+  const scenery = createSurface(1920, 1080);
+  const sg = scenery.getContext('2d');
+  scene.props.forEach((prop) => drawProp(sg, prop, scene));
+  scene.rods.forEach((rod) => {
+    sg.save();
+    sg.strokeStyle = 'rgba(51,28,19,0.7)';
+    sg.lineWidth = 7;
+    sg.lineCap = 'round';
+    sg.beginPath();
+    sg.moveTo(rod.x1, rod.y1);
+    sg.lineTo(rod.x2, rod.y2);
+    sg.stroke();
+    sg.strokeStyle = 'rgba(209,151,76,0.45)';
+    sg.lineWidth = 2;
+    sg.stroke();
+    sg.restore();
+  });
+
+  layers = { background, scenery };
+  staticLayers.set(scene, layers);
+  return layers;
+}
+
+function drawScreenEdge(ctx) {
+  ctx.save();
+  ctx.strokeStyle = SCREEN_EDGE;
+  ctx.lineWidth = 34;
+  ctx.strokeRect(17, 17, 1886, 1046);
+  ctx.lineWidth = 8;
+  ctx.strokeStyle = '#8e462d';
+  ctx.strokeRect(39, 39, 1842, 1002);
+  ctx.fillStyle = 'rgba(255,231,166,0.18)';
+  ctx.fillRect(48, 24, 1824, 12);
+  ctx.restore();
+}
+
 export function drawShadowScene(ctx, scene, frame = {}) {
-  const time = frame.time || 0, intro = frame.intro ?? 1;
-  ctx.clearRect(0, 0, 1920, 1080);
-  const glow = ctx.createRadialGradient(960, 470, 80, 960, 520, 1150);
-  glow.addColorStop(0, '#fff4cf'); glow.addColorStop(0.48, scene.screen.color); glow.addColorStop(1, '#c88d53');
-  ctx.fillStyle = glow; ctx.fillRect(0, 0, 1920, 1080);
-  ctx.save(); ctx.globalAlpha = scene.screen.weave; ctx.strokeStyle = '#8c6138'; ctx.lineWidth = 1; for (let y = 0; y < 1080; y += 4) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(1920, y); ctx.stroke(); } for (let x = 0; x < 1920; x += 5) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, 1080); ctx.stroke(); } ctx.restore();
-  ctx.save(); ctx.globalAlpha = intro;
-  scene.props.forEach((prop) => drawProp(ctx, prop, scene));
-  // Control rods sit behind the leather figures.
-  scene.rods.forEach((rod) => { ctx.save(); ctx.strokeStyle = 'rgba(51,28,19,0.7)'; ctx.lineWidth = 7; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(rod.x1, rod.y1); ctx.lineTo(rod.x2, rod.y2); ctx.stroke(); ctx.strokeStyle = 'rgba(209,151,76,0.45)'; ctx.lineWidth = 2; ctx.stroke(); ctx.restore(); });
+  const time = frame.time || 0;
+  const intro = frame.intro ?? 1;
+  const layers = getStaticLayers(scene);
+
+  ctx.drawImage(layers.background, 0, 0);
+  ctx.save();
+  ctx.globalAlpha = intro;
+  ctx.drawImage(layers.scenery, 0, 0);
   scene.puppets.forEach((puppet) => drawPuppet(ctx, puppet, scene, time));
   ctx.restore();
-  ctx.save(); ctx.strokeStyle = SCREEN_EDGE; ctx.lineWidth = 34; ctx.strokeRect(17, 17, 1886, 1046); ctx.lineWidth = 8; ctx.strokeStyle = '#8e462d'; ctx.strokeRect(39, 39, 1842, 1002); ctx.fillStyle = 'rgba(255,231,166,0.18)'; ctx.fillRect(48, 24, 1824, 12); ctx.restore();
+  drawScreenEdge(ctx);
 }
