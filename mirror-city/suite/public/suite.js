@@ -1,9 +1,5 @@
-import { positionLenses } from '/geometry.js';
-
 let editions = [];
 let selected = 0;
-let rotation = -90;
-let pointer = null;
 
 const ring = document.querySelector('#lens-ring');
 const frame = document.querySelector('#edition-frame');
@@ -452,21 +448,13 @@ function drawPorcelainPolkaThumbnail(context) {
 }
 
 function render() {
-  const rect = ring.getBoundingClientRect();
-  const positions = positionLenses({
-    count: editions.length,
-    rotation,
-    radiusX: rect.width * 0.46,
-    radiusY: rect.height * 0.45,
-    centerX: rect.width / 2,
-    centerY: rect.height / 2
-  });
   ring.innerHTML = '';
   editions.forEach((edition, index) => {
     const button = document.createElement('button');
+    button.type = 'button';
     button.className = `lens ${index === selected ? 'active' : ''} ${edition.status === 'coming-soon' ? 'soon' : ''}`;
-    button.style.left = `${positions[index].x}px`;
-    button.style.top = `${positions[index].y}px`;
+    button.dataset.index = String(index);
+    button.setAttribute('aria-pressed', String(index === selected));
     const canvas = document.createElement('canvas');
     canvas.width = canvas.height = 94;
     const context = canvas.getContext('2d');
@@ -503,24 +491,16 @@ function render() {
   });
 }
 
-function rotate(step) {
-  selected = (selected + step + editions.length) % editions.length;
-  rotation += step * 36;
-  select(selected);
-}
-
 window.addEventListener('resize', render);
-document.addEventListener('pointerdown', (event) => { pointer = event.clientX; });
-document.addEventListener('pointerup', (event) => {
-  if (pointer === null) return;
-  const distance = event.clientX - pointer;
-  if (Math.abs(distance) > 35) rotate(distance < 0 ? 1 : -1);
-  pointer = null;
-});
 window.addEventListener('keydown', (event) => {
-  if (event.key === 'ArrowRight' || event.key === 'ArrowDown') rotate(1);
-  if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') rotate(-1);
-  if (event.key === 'Enter') select(selected);
+  if (event.key === 'ArrowRight') {
+    event.preventDefault();
+    select((selected + 1) % editions.length);
+  }
+  if (event.key === 'ArrowLeft') {
+    event.preventDefault();
+    select((selected - 1 + editions.length) % editions.length);
+  }
 });
 
 init();

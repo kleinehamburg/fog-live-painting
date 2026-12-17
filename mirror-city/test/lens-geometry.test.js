@@ -15,10 +15,19 @@ test('rotation wraps lens positions', () => {
   assert.ok(Math.abs(b[0].y - a[1].y) < 0.001);
 });
 
-test('suite lens ring covers the stage without blocking the embedded edition', async () => {
+test('suite presents ten lenses in a top horizontal strip with click and arrow navigation', async () => {
   const css = await readFile(new URL('../suite/public/styles.css', import.meta.url), 'utf8');
-  assert.match(css, /#lens-ring\{[^}]*position:absolute/);
-  assert.match(css, /#lens-ring\{[^}]*inset:0/);
-  assert.match(css, /#lens-ring\{[^}]*pointer-events:none/);
-  assert.match(css, /\.lens\{[^}]*pointer-events:auto/);
+  const js = await readFile(new URL('../suite/public/suite.js', import.meta.url), 'utf8');
+  const html = await readFile(new URL('../suite/public/index.html', import.meta.url), 'utf8');
+  assert.match(css, /#lens-ring\{[^}]*display:flex/);
+  assert.match(css, /#lens-ring\{[^}]*flex-direction:row/);
+  assert.match(css, /#lens-ring\{[^}]*flex-wrap:nowrap/);
+  assert.match(css, /\.lens\{[^}]*position:relative/);
+  assert.doesNotMatch(css, /\.lens\{[^}]*position:absolute/);
+  assert.match(js, /event\.key === 'ArrowRight'/);
+  assert.match(js, /event\.key === 'ArrowLeft'/);
+  assert.match(js, /button\.onclick = \(\) => select\(index\)/);
+  assert.doesNotMatch(js, /positionLenses\(/);
+  assert.ok(html.indexOf('id="lens-ring"') < html.indexOf('class="screen"'));
+  assert.match(html, /USE ← → TO SWITCH LENSES · CLICK A LENS TO SELECT/);
 });
