@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#e8deca">
+  <title>Composition Lens · Russia / China</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="stage">
+    <section class="frame" id="frame">
+      <canvas id="canvas" width="1920" height="1080" aria-label="Kandinsky-inspired abstract composition representing reported China"></canvas>
+      <header class="topbar">
+        <div><p class="kicker">KANDINSKY-INSPIRED NON-OBJECTIVE · REPORTED CHINA</p><h1>COMPOSITION LENS</h1><p class="subtitle">POINTS, LINES AND PLANES IN A FIELD OF REPORTED TENSION</p></div>
+        <div class="actions"><span id="status" class="status">READING</span><button id="pause" type="button">Pause</button><button id="hide" type="button">Hide interface</button></div>
+      </header>
+      <button id="story" class="story" type="button"><span class="story-meta"><small id="sourceName">SOURCE · CONNECTING</small><em>Source text · Russian</em><b id="theme">Generating</b></span><span id="headline" class="headline">Reading today’s China reports…</span><span class="story-more">View evidence ＋</span></button>
+      <button id="dissolve" class="dissolve" type="button"><span>DISSOLVE &amp; REINTERPRET</span><small>Points, lines and planes flee · same report, new tension</small></button>
+      <aside id="details" aria-hidden="true">
+        <button id="close" class="close" type="button" aria-label="Close source details">×</button>
+        <p class="kicker">SOURCE EVIDENCE / NON-OBJECTIVE TRANSLATION</p>
+        <h2 id="detailTitle"></h2><p id="summary" class="summary"></p>
+        <div class="meta"><span id="detailSource"></span><span id="date"></span></div>
+        <div class="translation-card"><small>COMPOSED INTO</small><strong id="themeDetail"></strong><p id="reasoning"></p><div id="forms" class="forms"></div></div>
+        <p class="note">This is an artistic interpretation of a reported perspective, not an objective portrait of China. The composition uses an original non-objective language and does not reproduce a specific painting.</p>
+        <a id="articleLink" target="_blank" rel="noopener noreferrer">VIEW SOURCE REPORT ↗</a>
+        <div class="panel-actions"><button id="refresh" type="button">Regenerate from today’s reports</button><button id="demo" type="button">Show demonstration composition</button></div>
+      </aside>
+      <div id="toast" class="toast"></div>
+      <footer><span>REPORTED PERSPECTIVE, COMPOSED AS POINTS, LINES AND PLANES</span><span>COMPOSITION LENS · EDITION 03</span></footer>
+    </section>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
