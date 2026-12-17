@@ -1,0 +1,14 @@
+import { createPerspectiveService } from './world-service.js';
+import { collectChinaFranceNews, collectFranceChinaNews } from './sources.js';
+import { buildCnFrSnapshot, buildFrCnSnapshot } from './theme-engine.js';
+import { validateCnFrSnapshot, validateFrCnSnapshot } from './snapshot.js';
+import { CN_FR_PROFILE, FR_CN_PROFILE } from './profiles.js';
+import { handler as createViewHandler } from './static-server.js';
+import { startEdition04Server } from './app.js';
+const stitch = createPerspectiveService({ dataDir: new URL('../data/cn-fr/', import.meta.url), demoUrl: new URL('../data/demo-cn-fr.json', import.meta.url), profile: CN_FR_PROFILE, collect: collectChinaFranceNews, build: buildCnFrSnapshot, validate: validateCnFrSnapshot });
+const impression = createPerspectiveService({ dataDir: new URL('../data/fr-cn/', import.meta.url), demoUrl: new URL('../data/demo-fr-cn.json', import.meta.url), profile: FR_CN_PROFILE, collect: collectFranceChinaNews, build: buildFrCnSnapshot, validate: validateFrCnSnapshot });
+await Promise.all([stitch.init(), impression.init()]);
+const stitchHandler = createViewHandler({ service: stitch, publicDir: new URL('../public/stitch/', import.meta.url) }), impressionHandler = createViewHandler({ service: impression, publicDir: new URL('../public/impression/', import.meta.url) });
+const { url } = await startEdition04Server({ port: Number(process.env.PORT || 4322), host: process.env.HOST || '127.0.0.1', mounts: [{ prefix: '/stitch', handler: stitchHandler }, { prefix: '/impression', handler: impressionHandler }], shellDir: new URL('../public/shell/', import.meta.url), sharedDir: new URL('../../../shared/', import.meta.url), health: () => ({ stitch: stitch.getHealth(), impression: impression.getHealth() }) });
+console.log(`Stitch / Impression running at ${url}`);
+void Promise.allSettled([stitch.refresh(), impression.refresh()]);

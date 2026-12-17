@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { createServer } from 'node:http';
+import { mkdtemp, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { createEdition04Handler } from '../server/app.js';
+const shellDir = await mkdtemp(join(tmpdir(), 'stitch-shell-'));
+await writeFile(join(shellDir, 'index.html'), '<h1>STITCH / IMPRESSION</h1>');
+const sharedDir = await mkdtemp(join(tmpdir(), 'stitch-shared-'));
+await writeFile(join(sharedDir, 'deterministic.js'), 'export const shared = true;');
+const json = (value) => async (req, res) => { res.writeHead(200, { 'content-type': 'application/json' }); res.end(JSON.stringify(value)); };
+test('mounts stitch and impression independently', async () => { const server = createServer(createEdition04Handler({ mounts: [{ prefix: '/stitch', handler: json({ side: 'cn-fr' }) }, { prefix: '/impression', handler: json({ side: 'fr-cn' }) }], shellDir, sharedDir, health: () => ({ stitch: { status: 'live' }, impression: { status: 'cached' } }) })); await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve)); try { const base = `http://127.0.0.1:${server.address().port}`; assert.deepEqual(await (await fetch(`${base}/stitch/api/world`)).json(), { side: 'cn-fr' }); assert.deepEqual(await (await fetch(`${base}/impression/api/world`)).json(), { side: 'fr-cn' }); assert.equal((await fetch(`${base}/shared/deterministic.js`)).status, 200); assert.equal((await (await fetch(`${base}/api/health`)).json()).perspectives.impression.status, 'cached'); } finally { await new Promise((resolve) => server.close(resolve)); } });
+test('a failing impression mount does not block stitch', async () => { const server = createServer(createEdition04Handler({ mounts: [{ prefix: '/stitch', handler: json({ side: 'cn-fr' }) }, { prefix: '/impression', handler: async () => { throw new Error('DOWN'); } }], shellDir, sharedDir, health: () => ({}) })); await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve)); try { const base = `http://127.0.0.1:${server.address().port}`; assert.equal((await fetch(`${base}/stitch/api/world`)).status, 200); assert.equal((await fetch(`${base}/impression/api/world`)).status, 502); assert.equal((await fetch(`${base}/stitch/api/world`)).status, 200); } finally { await new Promise((resolve) => server.close(resolve)); } });
