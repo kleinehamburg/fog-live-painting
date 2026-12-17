@@ -447,6 +447,128 @@ function drawPorcelainPolkaThumbnail(context) {
   context.stroke();
 }
 
+function drawMaskAriaThumbnail(context) {
+  context.save();
+  context.beginPath();
+  context.rect(0, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#1a0d10';
+  context.fillRect(0, 0, 47, 94);
+  const glow = context.createRadialGradient(23, 44, 2, 23, 48, 42);
+  glow.addColorStop(0, '#8e2b2f');
+  glow.addColorStop(1, '#1a0d10');
+  context.fillStyle = glow;
+  context.fillRect(0, 0, 47, 94);
+
+  // Italian tricolor ribbon.
+  context.fillStyle = '#1e7a4c';
+  context.fillRect(5, 9, 12, 7);
+  context.fillStyle = '#f5efe0';
+  context.fillRect(17, 9, 12, 7);
+  context.fillStyle = '#c42832';
+  context.fillRect(29, 9, 12, 7);
+
+  // Sichuan face silhouette.
+  context.fillStyle = '#c42a32';
+  context.strokeStyle = '#e3ac4e';
+  context.lineWidth = 2;
+  context.beginPath();
+  context.moveTo(12, 28);
+  context.bezierCurveTo(5, 35, 7, 58, 16, 70);
+  context.quadraticCurveTo(23, 78, 30, 70);
+  context.bezierCurveTo(39, 58, 41, 35, 34, 28);
+  context.quadraticCurveTo(23, 20, 12, 28);
+  context.closePath();
+  context.fill();
+  context.stroke();
+
+  // Headdress flames and gold ornaments.
+  context.strokeStyle = '#e3ac4e';
+  context.lineWidth = 2;
+  context.beginPath();
+  context.moveTo(14, 27); context.quadraticCurveTo(5, 18, 10, 19);
+  context.moveTo(32, 27); context.quadraticCurveTo(41, 18, 36, 19);
+  context.stroke();
+  context.fillStyle = '#f4ead5';
+  context.beginPath();
+  context.moveTo(23, 30); context.lineTo(28, 38); context.lineTo(23, 45); context.lineTo(18, 38); context.closePath();
+  context.fill();
+
+  // Face markings and eyes.
+  context.fillStyle = '#171214';
+  context.beginPath();
+  context.moveTo(10, 42); context.quadraticCurveTo(17, 34, 22, 43); context.quadraticCurveTo(17, 47, 10, 42);
+  context.moveTo(36, 42); context.quadraticCurveTo(29, 34, 24, 43); context.quadraticCurveTo(29, 47, 36, 42);
+  context.fill();
+  context.strokeStyle = '#171214';
+  context.lineWidth = 2;
+  context.beginPath();
+  context.moveTo(13, 55); context.quadraticCurveTo(23, 64, 33, 55);
+  context.moveTo(23, 45); context.lineTo(23, 52);
+  context.stroke();
+  context.restore();
+
+  context.save();
+  context.beginPath();
+  context.rect(47, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#24101e';
+  context.fillRect(47, 0, 47, 94);
+  const stageGlow = context.createRadialGradient(71, 48, 2, 71, 48, 42);
+  stageGlow.addColorStop(0, '#8a3b3b');
+  stageGlow.addColorStop(1, '#170b12');
+  context.fillStyle = stageGlow;
+  context.fillRect(47, 0, 47, 94);
+
+  // Proscenium curtains and gold frame.
+  context.fillStyle = '#7e1422';
+  context.fillRect(47, 0, 10, 94);
+  context.fillRect(84, 0, 10, 94);
+  context.fillRect(47, 0, 47, 12);
+  context.strokeStyle = '#e3ac4e';
+  context.lineWidth = 2;
+  context.beginPath();
+  context.moveTo(57, 88); context.lineTo(57, 26); context.quadraticCurveTo(70.5, 12, 84, 26); context.lineTo(84, 88);
+  context.stroke();
+
+  // Tenor silhouette in the spotlight.
+  context.fillStyle = '#0f0c12';
+  context.beginPath();
+  context.ellipse(70, 65, 11, 20, 0, 0, Math.PI * 2);
+  context.fill();
+  context.beginPath();
+  context.arc(73, 35, 7, 0, Math.PI * 2);
+  context.fill();
+  context.strokeStyle = '#e3ac4e';
+  context.lineWidth = 2;
+  context.beginPath();
+  context.moveTo(81, 49); context.quadraticCurveTo(89, 39, 87, 29);
+  context.moveTo(63, 56); context.lineTo(52, 49);
+  context.stroke();
+
+  // Floating notes and footlights.
+  context.fillStyle = '#f3d17d';
+  [[54, 23, 2.5], [88, 61, 2.5], [60, 78, 2]].forEach(([x, y, r]) => {
+    context.beginPath();
+    context.arc(x, y, r, 0, Math.PI * 2);
+    context.fill();
+  });
+  context.fillStyle = '#ffe4a0';
+  for (let x = 58; x <= 84; x += 8) {
+    context.beginPath();
+    context.arc(x, 88, 1.7, 0, Math.PI * 2);
+    context.fill();
+  }
+  context.restore();
+
+  context.strokeStyle = '#24262266';
+  context.lineWidth = 1;
+  context.beginPath();
+  context.moveTo(47, 0);
+  context.lineTo(47, 94);
+  context.stroke();
+}
+
 function render() {
   ring.innerHTML = '';
   editions.forEach((edition, index) => {
@@ -472,6 +594,8 @@ function render() {
       drawCursiveCarvingThumbnail(context);
     } else if (edition.number === 7) {
       drawPorcelainPolkaThumbnail(context);
+    } else if (edition.number === 8) {
+      drawMaskAriaThumbnail(context);
     } else {
       context.fillStyle = '#e9e2d6';
       context.fillRect(0, 0, 94, 94);

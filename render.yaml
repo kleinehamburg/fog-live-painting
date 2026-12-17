@@ -157,6 +157,22 @@ services:
         value: production
 
   - type: web
+    name: mirror-city-edition-08
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: mirror-city/editions/edition-08-mask-aria
+    buildCommand: npm install --omit=dev --no-audit --no-fund
+    startCommand: node server/index.js
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_ENV
+        value: production
+
+  - type: web
     name: mirror-city-suite
     runtime: node
     plan: free
@@ -185,3 +201,5 @@ services:
         value: https://mirror-city-edition-06.onrender.com/
       - key: EDITION_07_URL
         value: https://mirror-city-edition-07.onrender.com/
+      - key: EDITION_08_URL
+        value: https://mirror-city-edition-08.onrender.com/

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#350a11">
+  <link rel="icon" href="data:,">
+  <title>Aria Lens · Italy / China</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="stage">
+    <section class="frame" id="frame">
+      <canvas id="canvas" width="1920" height="1080" aria-label="Italian opera stage vision of reported China"></canvas>
+      <header class="topbar">
+        <div class="brand">
+          <p class="kicker">ITALIAN OPERA &amp; TENOR COLORATURA · REPORTED CHINA</p>
+          <h1>ARIA LENS</h1>
+          <p class="subtitle">CHINA SEEN THROUGH STAGE LIGHT, ORCHESTRA AND A LIVING TENOR PHRASE</p>
+        </div>
+        <div class="actions">
+          <span id="status" class="status">READING</span>
+          <button id="sound" type="button" aria-pressed="false" title="Toggle original synthesized tenor aria">Sound: Off</button>
+          <button id="pause" type="button">Pause</button>
+          <button id="hide" type="button">Hide interface</button>
+        </div>
+      </header>
+      <button id="story" class="story" type="button">
+        <span class="story-meta"><small id="sourceName">SOURCE · CONNECTING</small><em>Source text · Italian</em><b id="theme">Generating</b></span>
+        <span id="headline" class="headline">Reading today’s China reports…</span>
+        <span class="story-more">View evidence ＋</span>
+      </button>
+      <button id="dissolve" class="dissolve" type="button">
+        <span>DISSOLVE &amp; REINTERPRET</span>
+        <small>Curtain call · close, bow, reopen</small>
+      </button>
+      <aside id="details" aria-hidden="true">
+        <button id="close" class="close" type="button">×</button>
+        <p class="kicker">SOURCE EVIDENCE / OPERATIC TRANSLATION</p>
+        <h2 id="detailTitle"></h2>
+        <p id="summary" class="summary"></p>
+        <div class="meta"><span id="detailSource"></span><span id="date"></span></div>
+        <div class="translation-card">
+          <small>STAGED AS</small>
+          <strong id="themeDetail"></strong>
+          <p id="reasoning"></p>
+          <div id="items" class="items"></div>
+        </div>
+        <p class="note">This is an artistic interpretation of a reported perspective, not an objective portrait of China. The tenor scale and coloratura are generated live with Web Audio as an original synthesis, not a recording or voice clone.</p>
+        <a id="articleLink" target="_blank" rel="noopener noreferrer">VIEW SOURCE REPORT ↗</a>
+        <div class="panel-actions">
+          <button id="refresh" type="button">Regenerate from today’s reports</button>
+          <button id="demo" type="button">Show demonstration opera</button>
+        </div>
+      </aside>
+      <div id="toast" class="toast"></div>
+      <footer><span>REPORTED PERSPECTIVE, STAGED IN LIGHT AND SOUND</span><span>ARIA LENS · EDITION 08</span></footer>
+    </section>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
