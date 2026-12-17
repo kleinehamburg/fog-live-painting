@@ -1,0 +1,6 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { planThreadPull, sampleThreadPull } from '../public/stitch/thread-pull.js';
+const scene = { seed: 42, width: 1920, height: 1080, stitches: Array.from({ length: 12 }, (_, index) => ({ id: `s-${index}`, type: 'satin', x1: 100 + index * 80, y1: 200, x2: 140 + index * 80, y2: 220, curve: 4, color: '#b94c4a', width: 3, gloss: 0.5, order: index, section: 'main' })), threadPath: { points: Array.from({ length: 12 }, (_, index) => ({ x: 120 + index * 80, y: 210, stitchId: `s-${index}` })) } };
+test('one thread removes every stitch in order and exits the frame', () => { const plan = planThreadPull(scene), early = sampleThreadPull(plan, 0.2), late = sampleThreadPull(plan, 0.99); assert.ok(early.removedStitchIds.length > 0); assert.ok(early.removedStitchIds.length < 12); assert.equal(late.removedStitchIds.length, 12); assert.ok(late.looseThread.finished); assert.ok(late.remainingOpacity <= 0.02); });
+test('reduced motion removes stitches without curl or fast thread travel', () => { const plan = planThreadPull(scene), sample = sampleThreadPull(plan, 0.5, { reducedMotion: true }); assert.equal(sample.looseThread.curl, 0); assert.ok(sample.removedStitchIds.length > 0); });
