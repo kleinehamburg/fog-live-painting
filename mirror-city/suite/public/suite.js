@@ -186,6 +186,61 @@ function drawCutCompositionThumbnail(context) {
   context.stroke();
 }
 
+function drawStitchImpressionThumbnail(context) {
+  context.save();
+  context.beginPath();
+  context.rect(0, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#f4ead8';
+  context.fillRect(0, 0, 47, 94);
+  context.strokeStyle = '#67836e';
+  context.lineWidth = 3;
+  context.beginPath();
+  context.moveTo(6, 78);
+  context.bezierCurveTo(15, 55, 24, 38, 40, 16);
+  context.stroke();
+  [['#bd6a7b', 15, 53], ['#7ca9a0', 27, 38], ['#c8a364', 34, 24]].forEach(([color, x, y]) => {
+    context.fillStyle = color;
+    for (let petal = 0; petal < 6; petal += 1) {
+      context.save();
+      context.translate(x, y);
+      context.rotate(petal * Math.PI / 3);
+      context.beginPath();
+      context.ellipse(0, -6, 3, 7, 0, 0, Math.PI * 2);
+      context.fill();
+      context.restore();
+    }
+  });
+  context.restore();
+
+  context.save();
+  context.beginPath();
+  context.rect(47, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#d9e5e3';
+  context.fillRect(47, 0, 47, 94);
+  const dabs = [['#7395a8', 55, 22, 18], ['#f3d7a3', 68, 34, 20], ['#e8a56a', 83, 22, 15], ['#67836e', 58, 58, 22], ['#bd6a7b', 76, 67, 18], ['#f4ebd7', 58, 78, 17], ['#7395a8', 82, 79, 20]];
+  dabs.forEach(([color, x, y, length]) => {
+    context.save();
+    context.translate(x, y);
+    context.rotate(-0.12);
+    context.globalAlpha = 0.84;
+    context.fillStyle = color;
+    context.beginPath();
+    context.roundRect(-length / 2, -4, length, 8, 4);
+    context.fill();
+    context.restore();
+  });
+  context.restore();
+
+  context.strokeStyle = '#24262266';
+  context.lineWidth = 1;
+  context.beginPath();
+  context.moveTo(47, 0);
+  context.lineTo(47, 94);
+  context.stroke();
+}
+
 function render() {
   const rect = ring.getBoundingClientRect();
   const positions = positionLenses({
@@ -211,6 +266,8 @@ function render() {
       drawLanternSymphonyThumbnail(context);
     } else if (edition.number === 3) {
       drawCutCompositionThumbnail(context);
+    } else if (edition.number === 4) {
+      drawStitchImpressionThumbnail(context);
     } else {
       context.fillStyle = '#e9e2d6';
       context.fillRect(0, 0, 94, 94);

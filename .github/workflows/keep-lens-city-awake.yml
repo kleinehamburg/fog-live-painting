@@ -32,7 +32,8 @@ jobs:
           for url in \
             https://mirror-city-edition-01.onrender.com/api/health \
             https://mirror-city-edition-02.onrender.com/api/health \
-            https://mirror-city-edition-03.onrender.com/api/health
+            https://mirror-city-edition-03.onrender.com/api/health \
+            https://mirror-city-edition-04.onrender.com/api/health
           do
             curl \
               --fail \
