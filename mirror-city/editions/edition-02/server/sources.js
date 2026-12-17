@@ -24,9 +24,10 @@ const decodeEntities = (value = '') => value
   .replace(/&#(\d+);/g, (_, decimal) => String.fromCodePoint(Number(decimal)))
   .replace(/&([a-z]+);/gi, (match, name) => ENTITIES[name.toLowerCase()] ?? match);
 
-const clean = (value = '') => decodeEntities(value
+const clean = (value = '') => decodeEntities(decodeEntities(value
   .replace(/<!\[CDATA\[|\]\]>/g, '')
-  .replace(/<[^>]+>/g, ' '))
+  .replace(/<[^>]+>/g, ' ')))
+  .replace(/<[^>]+>/g, ' ')
   .replace(/\s+/g, ' ')
   .trim();
 
@@ -37,7 +38,7 @@ export function parseUsNewsFeed(xml, baseUrl, fallbackSourceName) {
   const seen = new Set();
   for (const match of xml.matchAll(/<(item|entry)\b[\s\S]*?<\/\1>/gi)) {
     const block = match[0];
-    const title = clean(block.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]);
+    const rawTitle = clean(block.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]);
     const link = clean(block.match(/<link[^>]*>([\s\S]*?)<\/link>/i)?.[1]
       || block.match(/<link[^>]*href=["']([^"']+)/i)?.[1]);
     const summary = clean(block.match(/<(description|summary|content:encoded|content)[^>]*>([\s\S]*?)<\/\1>/i)?.[2] || '');
@@ -45,6 +46,10 @@ export function parseUsNewsFeed(xml, baseUrl, fallbackSourceName) {
     const sourceBlock = block.match(/<source\b([^>]*)>([\s\S]*?)<\/source>/i);
     const sourceName = clean(sourceBlock?.[2]) || fallbackSourceName;
     const sourceUrl = sourceBlock?.[1]?.match(/url=["']([^"']+)["']/i)?.[1] || baseUrl;
+    const publisherSuffix = ` - ${sourceName}`;
+    const title = baseUrl.includes('news.google.com') && sourceName && rawTitle.endsWith(publisherSuffix)
+      ? rawTitle.slice(0, -publisherSuffix.length).trim()
+      : rawTitle;
     if (title.length < 8 || !link) continue;
     const key = title.toLowerCase();
     if (seen.has(key)) continue;

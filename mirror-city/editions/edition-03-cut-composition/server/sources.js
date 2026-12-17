@@ -41,18 +41,16 @@ function mergeArticles(groups) {
 export async function collectChinaRussiaNews(options = {}) {
   const htmlSources = options.htmlSources || CN_HTML_SOURCES;
   const rssSources = options.rssSources || CN_RSS_SOURCES;
-  const [htmlResult, rssResult] = await Promise.all([
+  const fallbackUrl = `https://news.google.com/rss/search?q=${encodeURIComponent(CN_QUERY)}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans`;
+  const fallbackSources = options.skipFallback ? [] : [{ name: 'Chinese headline search', url: fallbackUrl }];
+  const [htmlResult, rssResult, fallbackResult] = await Promise.all([
     htmlSources.length ? collectNews({ ...options, sources: htmlSources, limit: options.limit || 30 }) : { articles: [], errors: [] },
-    rssSources.length ? collectRssNews({ ...options, sources: rssSources }) : { articles: [], errors: [] }
+    rssSources.length ? collectRssNews({ ...options, sources: rssSources }) : { articles: [], errors: [] },
+    fallbackSources.length ? collectRssNews({ ...options, sources: fallbackSources }) : { articles: [], errors: [] }
   ]);
-  let articles = rankRelevant(mergeArticles([htmlResult.articles || [], rssResult.articles || []]), russiaRelevance);
-  const errors = [...(htmlResult.errors || []), ...(rssResult.errors || [])];
-  if (articles.length || options.skipFallback) return { articles, errors };
-
-  const url = `https://news.google.com/rss/search?q=${encodeURIComponent(CN_QUERY)}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans`;
-  const fallback = await collectRssNews({ ...options, sources: [{ name: 'Chinese headline search', url }] });
-  articles = rankRelevant(fallback.articles || [], russiaRelevance);
-  return { articles, errors: [...errors, ...(fallback.errors || [])] };
+  const articles = rankRelevant(mergeArticles([htmlResult.articles || [], rssResult.articles || [], fallbackResult.articles || []]), russiaRelevance);
+  const errors = [...(htmlResult.errors || []), ...(rssResult.errors || []), ...(fallbackResult.errors || [])];
+  return { articles, errors };
 }
 
 export async function collectRussiaChinaNews(options = {}) {

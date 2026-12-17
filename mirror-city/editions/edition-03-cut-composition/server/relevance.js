@@ -10,7 +10,16 @@ export const isRussiaRelatedArticle = (article) => russiaRelevance(article) > 0;
 export const isChinaRelatedArticleRu = (article) => chinaRelevanceRu(article) > 0;
 
 export function rankRelevant(articles, score) {
+  const now = Date.now();
+  const freshness = (article) => {
+    if (!article.publishedAt) return 0;
+    const ageDays = (now - Date.parse(article.publishedAt)) / 86400000;
+    if (ageDays <= 2) return 32;
+    if (ageDays <= 7) return 18;
+    if (ageDays <= 30) return 2;
+    return -45;
+  };
   return [...articles]
     .filter((article) => score(article) > 0)
-    .sort((left, right) => score(right) - score(left) || Date.parse(right.publishedAt || 0) - Date.parse(left.publishedAt || 0));
+    .sort((left, right) => (score(right) * 2 + freshness(right)) - (score(left) * 2 + freshness(left)) || Date.parse(right.publishedAt || 0) - Date.parse(left.publishedAt || 0));
 }

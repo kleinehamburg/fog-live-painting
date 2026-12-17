@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { isRussiaRelatedArticle, isChinaRelatedArticleRu } from '../server/relevance.js';
+import { isRussiaRelatedArticle, isChinaRelatedArticleRu, rankRelevant, russiaRelevance } from '../server/relevance.js';
 import { buildCnRuSnapshot, buildRuCnSnapshot } from '../server/theme-engine.js';
 import { validateCnRuSnapshot, validateRuCnSnapshot } from '../server/snapshot.js';
 import { parseUsNewsFeed } from '../../edition-02/server/sources.js';
@@ -39,4 +39,17 @@ test('Russian RSS retains Cyrillic and HTML entities', () => {
   const [article] = parseUsNewsFeed(xml, 'https://example.ru/', 'Russian source');
   assert.equal(article.title, 'Китай & Россия: новая повестка');
   assert.equal(article.summary, 'Пекин и Москва — диалог.');
+});
+
+test('fresh reporting outranks stale feed entries', () => {
+  const fresh = { ...cnArticle, publishedAt: new Date().toISOString(), title: '俄罗斯最新动态' };
+  const stale = { ...cnArticle, publishedAt: '2024-01-01T00:00:00.000Z', title: '俄罗斯旧闻' };
+  assert.equal(rankRelevant([stale, fresh], russiaRelevance)[0].title, fresh.title);
+});
+
+test('escaped Google News markup is removed from summaries', () => {
+  const xml = `<rss><channel><item><title>Китай и торговля - Lenta.RU</title><link>https://news.google.com/rss/articles/x</link><description>&lt;a href="https://lenta.ru/x"&gt;Китай и торговля&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font&gt;Lenta.RU&lt;/font&gt;</description><pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate><source url="https://lenta.ru">Lenta.RU</source></item></channel></rss>`;
+  const [article] = parseUsNewsFeed(xml, 'https://news.google.com/', 'Russian headline search');
+  assert.equal(article.title, 'Китай и торговля');
+  assert.equal(article.summary, 'Китай и торговля Lenta.RU');
 });
