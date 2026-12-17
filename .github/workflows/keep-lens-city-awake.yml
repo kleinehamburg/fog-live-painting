@@ -35,6 +35,7 @@ jobs:
             https://mirror-city-edition-03.onrender.com/api/health \
             https://mirror-city-edition-04.onrender.com/api/health \
             https://mirror-city-edition-05.onrender.com/api/health
+            https://mirror-city-edition-06.onrender.com/api/health
           do
             curl \
               --fail \

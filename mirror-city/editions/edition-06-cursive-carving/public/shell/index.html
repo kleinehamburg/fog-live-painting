@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17100a">
+  <link rel="icon" href="data:,">
+  <title>Cursive / Carving · Sino-African Lens</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="dual-stage">
+    <div class="dual-identity">CURSIVE / CARVING · SINO-AFRICAN LENS</div>
+    <nav class="perspective-switch" role="group" aria-label="Choose a Sino-African perspective">
+      <button type="button" data-perspective="cn-af" aria-pressed="true">
+        <small>CHINESE MEDIA · CURSIVE CALLIGRAPHY</small>
+        <b>CHINA → AFRICA</b>
+      </button>
+      <button type="button" data-perspective="af-cn" aria-pressed="false">
+        <small>AFRICAN MEDIA · WOOD CARVING</small>
+        <b>AFRICA → CHINA</b>
+      </button>
+    </nav>
+    <section class="perspective-surfaces" aria-label="Cursive and Carving perspectives">
+      <iframe class="perspective-frame is-active" data-perspective="cn-af" src="/cursive/" title="China to Africa cursive-calligraphy perspective"></iframe>
+      <iframe class="perspective-frame" data-perspective="af-cn" src="/carving/" title="Africa to China wood-carving perspective"></iframe>
+    </section>
+    <p id="perspective-announcer" class="sr-only" aria-live="polite"></p>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

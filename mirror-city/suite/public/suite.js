@@ -298,6 +298,83 @@ function drawShadowPopThumbnail(context) {
   context.stroke();
 }
 
+function drawCursiveCarvingThumbnail(context) {
+  context.save();
+  context.beginPath();
+  context.rect(0, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#f2e7d0';
+  context.fillRect(0, 0, 47, 94);
+  context.strokeStyle = '#1d1a17';
+  context.lineCap = 'round';
+  context.lineWidth = 5;
+  context.beginPath();
+  context.moveTo(4, 25);
+  context.bezierCurveTo(15, 4, 29, 33, 44, 13);
+  context.stroke();
+  context.lineWidth = 4;
+  context.beginPath();
+  context.moveTo(4, 52);
+  context.bezierCurveTo(17, 34, 29, 67, 44, 43);
+  context.stroke();
+  context.lineWidth = 3;
+  context.beginPath();
+  context.moveTo(7, 79);
+  context.bezierCurveTo(18, 62, 32, 88, 42, 69);
+  context.stroke();
+  context.fillStyle = '#9d3b2c';
+  context.fillRect(31, 75, 10, 10);
+  context.fillStyle = '#f2e7d0';
+  context.fillRect(34, 78, 4, 4);
+  context.restore();
+
+  context.save();
+  context.beginPath();
+  context.rect(47, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#2a160d';
+  context.fillRect(47, 0, 47, 94);
+  context.strokeStyle = '#c18745';
+  context.lineWidth = 3;
+  context.strokeRect(51, 4, 39, 86);
+  context.fillStyle = '#c18745';
+  context.beginPath();
+  context.ellipse(68, 51, 15, 11, 0, 0, Math.PI * 2);
+  context.fill();
+  context.beginPath();
+  context.arc(80, 45, 8, 0, Math.PI * 2);
+  context.fill();
+  context.strokeStyle = '#c18745';
+  context.lineWidth = 4;
+  context.beginPath();
+  context.moveTo(83, 49);
+  context.quadraticCurveTo(93, 58, 87, 73);
+  context.stroke();
+  context.fillStyle = '#4b2815';
+  context.fillRect(58, 59, 5, 17);
+  context.fillRect(69, 61, 5, 15);
+  context.strokeStyle = '#e8c68d';
+  context.lineWidth = 2;
+  context.beginPath();
+  context.arc(80, 45, 4, 0, Math.PI * 1.5);
+  context.stroke();
+  context.fillStyle = '#e8c68d';
+  context.beginPath();
+  context.moveTo(45, 82);
+  context.lineTo(57, 84);
+  context.lineTo(51, 90);
+  context.closePath();
+  context.fill();
+  context.restore();
+
+  context.strokeStyle = '#24262266';
+  context.lineWidth = 1;
+  context.beginPath();
+  context.moveTo(47, 0);
+  context.lineTo(47, 94);
+  context.stroke();
+}
+
 function render() {
   const rect = ring.getBoundingClientRect();
   const positions = positionLenses({
@@ -327,6 +404,8 @@ function render() {
       drawStitchImpressionThumbnail(context);
     } else if (edition.number === 5) {
       drawShadowPopThumbnail(context);
+    } else if (edition.number === 6) {
+      drawCursiveCarvingThumbnail(context);
     } else {
       context.fillStyle = '#e9e2d6';
       context.fillRect(0, 0, 94, 94);
