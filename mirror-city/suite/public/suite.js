@@ -375,6 +375,82 @@ function drawCursiveCarvingThumbnail(context) {
   context.stroke();
 }
 
+function drawPorcelainPolkaThumbnail(context) {
+  context.save();
+  context.beginPath();
+  context.rect(0, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#f7faf5';
+  context.fillRect(0, 0, 47, 94);
+  context.strokeStyle = '#173b75';
+  context.lineWidth = 2;
+  context.strokeRect(3, 3, 41, 88);
+  context.strokeStyle = '#9ab9d8';
+  context.lineWidth = 1;
+  context.beginPath();
+  context.moveTo(6, 68);
+  for (let x = 6; x <= 44; x += 5) context.quadraticCurveTo(x + 2, 61, x + 5, 68);
+  context.stroke();
+  context.fillStyle = '#78a4d2';
+  context.beginPath();
+  context.moveTo(5, 60);
+  context.quadraticCurveTo(16, 48, 23, 20);
+  context.quadraticCurveTo(32, 46, 44, 60);
+  context.closePath();
+  context.fill();
+  context.fillStyle = '#f7faf5';
+  context.beginPath();
+  context.moveTo(18, 38);
+  context.lineTo(23, 20);
+  context.lineTo(28, 38);
+  context.lineTo(25, 35);
+  context.lineTo(23, 40);
+  context.lineTo(21, 35);
+  context.closePath();
+  context.fill();
+  context.fillStyle = '#275ca2';
+  context.beginPath();
+  context.arc(36, 18, 6, 0, Math.PI * 2);
+  context.fill();
+  context.fillStyle = '#173b75';
+  context.fillRect(31, 74, 9, 9);
+  context.restore();
+
+  context.save();
+  context.beginPath();
+  context.rect(47, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#f6d43a';
+  context.fillRect(47, 0, 47, 94);
+  context.fillStyle = '#e7332f';
+  context.beginPath();
+  context.arc(70, 48, 20, 0, Math.PI * 2);
+  context.fill();
+  context.strokeStyle = '#111111';
+  context.lineWidth = 3;
+  context.stroke();
+  context.fillStyle = '#fff7e8';
+  for (const [x, y, r] of [[61, 40, 4], [72, 36, 5], [78, 47, 4], [68, 52, 5], [58, 55, 3], [72, 62, 3]]) {
+    context.beginPath();
+    context.arc(x, y, r, 0, Math.PI * 2);
+    context.fill();
+  }
+  for (const [x, y, r, color] of [[56, 16, 5, '#111111'], [86, 20, 6, '#2259ad'], [54, 78, 5, '#2259ad'], [86, 72, 7, '#111111'], [64, 86, 3, '#e7332f'], [88, 50, 3, '#111111']]) {
+    context.fillStyle = color;
+    context.beginPath();
+    context.arc(x, y, r, 0, Math.PI * 2);
+    context.fill();
+  }
+  context.restore();
+
+  context.strokeStyle = '#24262266';
+  context.lineWidth = 1;
+  context.beginPath();
+  context.moveTo(47, 0);
+  context.lineTo(47, 94);
+  context.stroke();
+}
+
 function render() {
   const rect = ring.getBoundingClientRect();
   const positions = positionLenses({
@@ -406,6 +482,8 @@ function render() {
       drawShadowPopThumbnail(context);
     } else if (edition.number === 6) {
       drawCursiveCarvingThumbnail(context);
+    } else if (edition.number === 7) {
+      drawPorcelainPolkaThumbnail(context);
     } else {
       context.fillStyle = '#e9e2d6';
       context.fillRect(0, 0, 94, 94);

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d1b2e">
+  <link rel="icon" href="data:,">
+  <title>Porcelain / Polka · Sino-Japanese Lens</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="dual-stage">
+    <div class="dual-identity">PORCELAIN / POLKA · SINO-JAPANESE LENS</div>
+    <nav class="perspective-switch" role="group" aria-label="Choose a Sino-Japanese perspective">
+      <button type="button" data-perspective="cn-jp" aria-pressed="true">
+        <small>CHINESE MEDIA · BLUE-AND-WHITE PORCELAIN</small>
+        <b>CHINA → JAPAN</b>
+      </button>
+      <button type="button" data-perspective="jp-cn" aria-pressed="false">
+        <small>JAPANESE MEDIA · POLKA-DOT ART</small>
+        <b>JAPAN → CHINA</b>
+      </button>
+    </nav>
+    <section class="perspective-surfaces" aria-label="Porcelain and Polka perspectives">
+      <iframe class="perspective-frame is-active" data-perspective="cn-jp" src="/porcelain/" title="China to Japan blue-and-white porcelain perspective"></iframe>
+      <iframe class="perspective-frame" data-perspective="jp-cn" src="/polka/" title="Japan to China polka-dot perspective"></iframe>
+    </section>
+    <p id="perspective-announcer" class="sr-only" aria-live="polite"></p>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
