@@ -241,6 +241,63 @@ function drawStitchImpressionThumbnail(context) {
   context.stroke();
 }
 
+function drawShadowPopThumbnail(context) {
+  context.save();
+  context.beginPath();
+  context.rect(0, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#f1d5a0';
+  context.fillRect(0, 0, 47, 94);
+  context.fillStyle = '#4a2019';
+  context.beginPath();
+  context.moveTo(14, 76);
+  context.lineTo(14, 25);
+  context.lineTo(23, 10);
+  context.lineTo(32, 25);
+  context.lineTo(32, 76);
+  context.closePath();
+  context.fill();
+  context.fillStyle = '#f1d5a0';
+  context.beginPath();
+  context.arc(23, 38, 6, 0, Math.PI * 2);
+  context.fill();
+  context.strokeStyle = '#7b3a25';
+  context.lineWidth = 2;
+  context.beginPath();
+  context.moveTo(18, 74);
+  context.lineTo(7, 94);
+  context.moveTo(28, 74);
+  context.lineTo(42, 94);
+  context.stroke();
+  context.restore();
+
+  context.save();
+  context.beginPath();
+  context.rect(47, 0, 47, 94);
+  context.clip();
+  context.fillStyle = '#f7d83d';
+  context.fillRect(47, 0, 47, 94);
+  context.fillStyle = '#2b66c8';
+  context.fillRect(53, 12, 32, 24);
+  context.fillStyle = '#e83a2c';
+  context.beginPath();
+  context.arc(75, 52, 14, 0, Math.PI * 2);
+  context.fill();
+  context.fillStyle = '#35bca8';
+  context.fillRect(55, 68, 30, 15);
+  context.fillStyle = '#171717';
+  context.font = '900 10px Arial';
+  context.fillText('POP', 58, 30);
+  context.restore();
+
+  context.strokeStyle = '#24262266';
+  context.lineWidth = 1;
+  context.beginPath();
+  context.moveTo(47, 0);
+  context.lineTo(47, 94);
+  context.stroke();
+}
+
 function render() {
   const rect = ring.getBoundingClientRect();
   const positions = positionLenses({
@@ -268,6 +325,8 @@ function render() {
       drawCutCompositionThumbnail(context);
     } else if (edition.number === 4) {
       drawStitchImpressionThumbnail(context);
+    } else if (edition.number === 5) {
+      drawShadowPopThumbnail(context);
     } else {
       context.fillStyle = '#e9e2d6';
       context.fillRect(0, 0, 94, 94);

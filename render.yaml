@@ -109,6 +109,22 @@ services:
         value: production
 
   - type: web
+    name: mirror-city-edition-05
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: mirror-city/editions/edition-05-shadow-pop
+    buildCommand: npm install --omit=dev --no-audit --no-fund
+    startCommand: node server/index.js
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_ENV
+        value: production
+
+  - type: web
     name: mirror-city-suite
     runtime: node
     plan: free
@@ -131,3 +147,5 @@ services:
         value: https://mirror-city-edition-03.onrender.com/
       - key: EDITION_04_URL
         value: https://mirror-city-edition-04.onrender.com/
+      - key: EDITION_05_URL
+        value: https://mirror-city-edition-05.onrender.com/

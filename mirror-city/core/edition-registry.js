@@ -3,13 +3,14 @@ export const EDITIONS = [
   { id: 'edition-02', number: 2, title: 'Lantern / Symphony', lens: 'Sino-German mutual media lens', subject: 'Germany / China', port: 4319, status: 'active', visualStyle: 'Lingnan fish-lantern and symphonic score dual work', dissolveStyle: 'water ripples and orchestral exit' },
   { id: 'edition-03', number: 3, title: 'Cut / Composition', lens: 'Sino-Russian mutual media lens', subject: 'Russia / China', port: 4321, status: 'active', visualStyle: 'Chinese paper-cutting and Kandinsky-inspired non-objective composition', dissolveStyle: 'segmented paper cut fall and point-line-plane escape' },
   { id: 'edition-04', number: 4, title: 'Stitch / Impression', lens: 'Sino-French mutual media lens', subject: 'France / China', port: 4322, status: 'active', visualStyle: 'Su embroidery and Monet-inspired Impressionist painting', dissolveStyle: 'pulled silk thread and atmospheric blur' },
-  ...Array.from({ length: 6 }, (_, index) => ({
-    id: `edition-${String(index + 5).padStart(2, '0')}`,
-    number: index + 5,
-    title: `Reserved Lens ${index + 5}`,
+  { id: 'edition-05', number: 5, title: 'Shadow / Pop', lens: 'Sino-British mutual media lens', subject: 'United Kingdom / China', port: 4323, status: 'active', visualStyle: 'Chinese shadow puppetry and Hamilton-inspired pop collage', dissolveStyle: 'screen flicker blackout and pop melt fade' },
+  ...Array.from({ length: 5 }, (_, index) => ({
+    id: `edition-${String(index + 6).padStart(2, '0')}`,
+    number: index + 6,
+    title: `Reserved Lens ${index + 6}`,
     lens: 'Reserved lens',
     subject: 'Reserved subject',
-    port: 4323 + index,
+    port: 4324 + index,
     status: 'coming-soon',
     visualStyle: 'reserved',
     dissolveStyle: 'reserved'

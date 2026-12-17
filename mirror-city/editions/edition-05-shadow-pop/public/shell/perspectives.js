@@ -1,0 +1,1 @@
+export const PERSPECTIVES=Object.freeze({'cn-uk':{key:'cn-uk',label:'CHINA → UNITED KINGDOM',lens:'Chinese media lens · shadow puppetry'},'uk-cn':{key:'uk-cn',label:'UNITED KINGDOM → CHINA',lens:'British media lens · pop collage'}});export function normalizePerspective(v){return v==='uk-cn'?'uk-cn':'cn-uk'}
