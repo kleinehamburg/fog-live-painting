@@ -1,8 +1,8 @@
-const DEFAULT_RETRY_DELAYS = Object.freeze([0, 2500, 4000, 6000, 8000, 10000, 12000]);
+const DEFAULT_RETRY_DELAYS = Object.freeze([0, 2000, 3500, 5000, 6500, 8000]);
 const LOCAL_RETRY_DELAYS = Object.freeze([0, 400, 800]);
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-export async function wakeEdition(edition, { fetchImpl = globalThis.fetch, wait = sleep, delays, timeoutMs = 8000 } = {}) {
+export async function wakeEdition(edition, { fetchImpl = globalThis.fetch, wait = sleep, delays, timeoutMs = 6500 } = {}) {
   if (!edition || edition.status !== 'active' || !edition.url) {
     return { ok: false, number: edition?.number ?? null, code: 'NOT_ACTIVE' };
   }
