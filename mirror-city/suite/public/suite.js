@@ -1,21 +1,84 @@
 let editions = [];
 let selected = 0;
+let loadToken = 0;
+let readyUrl = '';
 
 const ring = document.querySelector('#lens-ring');
 const frame = document.querySelector('#edition-frame');
+const screen = document.querySelector('#screen');
+const loading = document.querySelector('#lens-loading');
+const loadingTitle = document.querySelector('#lens-loading-title');
+const loadingDetail = document.querySelector('#lens-loading-detail');
 
 async function init() {
   editions = await (await fetch('/api/editions')).json();
   select(0);
 }
 
+function setLoading(edition, detail, state = 'waking') {
+  const number = String(edition.number).padStart(2, '0');
+  loading.hidden = false;
+  loading.dataset.state = state;
+  loadingTitle.textContent = state === 'error' ? `LENS ${number} NEEDS A RETRY` : `WAKING LENS ${number}`;
+  loadingDetail.textContent = detail;
+  screen?.setAttribute('aria-busy', 'true');
+}
+
+function clearLoading() {
+  loading.hidden = true;
+  loading.dataset.state = '';
+  screen?.setAttribute('aria-busy', 'false');
+}
+
+function waitForFrameLoad(url, token) {
+  return new Promise((resolve) => {
+    let settled = false;
+    let timer = 0;
+    const finish = () => {
+      if (settled) return;
+      settled = true;
+      frame.removeEventListener('load', finish);
+      clearTimeout(timer);
+      resolve(token === loadToken && frame.dataset.src === url);
+    };
+    timer = setTimeout(finish, 10000);
+    frame.addEventListener('load', finish);
+    frame.dataset.src = url;
+    frame.src = url;
+  });
+}
+
+async function activateEdition(edition, token) {
+  if (readyUrl === edition.url && frame.dataset.src === edition.url) {
+    clearLoading();
+    return;
+  }
+  setLoading(edition, 'Render’s free instance is waking. The scene will open automatically.');
+  try {
+    const response = await fetch(`/api/wake?number=${edition.number}`, { cache: 'no-store' });
+    let result = {};
+    try { result = await response.json(); } catch {}
+    if (!response.ok || !result.ok) throw new Error(result.error || `WAKE_${response.status}`);
+    if (token !== loadToken) return;
+    loadingDetail.textContent = 'Lens awake · loading scene…';
+    const loaded = await waitForFrameLoad(edition.url, token);
+    if (token !== loadToken) return;
+    if (!loaded) throw new Error('FRAME_TIMEOUT');
+    readyUrl = edition.url;
+    clearLoading();
+  } catch (error) {
+    if (token !== loadToken) return;
+    if (frame.dataset.src === edition.url) {
+      frame.dataset.src = '';
+      frame.src = 'about:blank';
+    }
+    setLoading(edition, 'The free instance is taking longer than usual. Click any lens to try again.', 'error');
+  }
+}
+
 function select(index) {
   selected = index;
   const edition = editions[index];
-  if (edition.status === 'active' && frame.dataset.src !== edition.url) {
-    frame.src = edition.url;
-    frame.dataset.src = edition.url;
-  }
   document.querySelector('#lens').textContent = `Lens: ${edition.lens}`;
   document.querySelector('#subject').textContent = `Subject: ${edition.subject}`;
   document.querySelector('#editionNo').textContent = `EDITION ${String(edition.number).padStart(2, '0')}`;
@@ -24,6 +87,16 @@ function select(index) {
     ? edition.visualStyle.replaceAll('-', ' ')
     : 'COMING SOON';
   render();
+  if (edition.status !== 'active') {
+    loadToken += 1;
+    readyUrl = '';
+    frame.dataset.src = '';
+    frame.removeAttribute('src');
+    clearLoading();
+    return;
+  }
+  const token = ++loadToken;
+  activateEdition(edition, token);
 }
 
 function drawCombinedThumbnail(context) {

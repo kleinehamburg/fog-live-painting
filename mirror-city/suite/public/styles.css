@@ -23,6 +23,15 @@ aside p{margin:0;font-size:9px;text-transform:uppercase;letter-spacing:.1em;colo
 .lens.soon span{font-size:clamp(6px,.5vw,7px);letter-spacing:.02em;line-height:1.05;text-align:center;padding:0 5px}
 .screen{position:relative;width:min(94vw,1280px,calc((100vh - 232px) * 16 / 9));aspect-ratio:16/9;flex:0 0 auto;overflow:hidden;border:1px solid #ffffff2b;background:#e8e1d5;box-shadow:0 20px 70px #0008}
 #edition-frame{width:100%;height:100%;border:0}
+.lens-loading{position:absolute;inset:0;z-index:4;display:grid;place-content:center;justify-items:center;gap:10px;padding:24px;background:radial-gradient(circle at 50% 42%,#20231e 0,#111310 70%);color:#d8d0c2;text-align:center}
+.lens-loading[hidden]{display:none}
+.lens-loading strong{font-family:Georgia,serif;font-size:clamp(18px,2vw,28px);letter-spacing:.04em;color:#f0e9dc}
+.lens-loading small{max-width:460px;font-size:10px;line-height:1.5;letter-spacing:.06em;color:#aaa397}
+.lens-spinner{width:34px;height:34px;border:2px solid #ffffff22;border-top-color:#e1b96b;border-radius:50%;animation:lens-spin .8s linear infinite}
+.lens-loading[data-state="error"] .lens-spinner{animation:none;border-color:#e59d7b88;border-top-color:#e59d7b;transform:rotate(45deg)}
+.lens-loading[data-state="error"] strong{color:#e9b39c}
+@keyframes lens-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.lens-spinner{animation:none}}
 footer{width:min(94vw,1280px);display:flex;justify-content:space-between;gap:12px;color:#7e7b72;font-size:8px;letter-spacing:.12em;margin-top:auto;flex:0 0 auto}
 @media(max-width:860px){main{padding:8px 10px;gap:5px}header{align-items:flex-start;gap:8px}header p,aside p{display:none}h1{font-size:26px}aside h2{font-size:18px}#meta{display:none}#lens-ring{gap:5px;padding:4px 0 6px}.lens{width:44px;height:44px}.screen{width:min(96vw,calc((100vh - 180px) * 16 / 9))}footer{font-size:6px}}
 @media(max-width:640px){.lens{width:30px;height:30px;border-width:1px}.lens.active{transform:scale(1.08);box-shadow:0 0 0 2px #e1b96b2e}#lens-ring{gap:3px}.lens span{font-size:6px}.lens.soon span{font-size:4.5px;padding:0 2px}aside{display:none}.screen{width:96vw}}

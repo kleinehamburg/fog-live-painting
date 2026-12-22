@@ -2,7 +2,7 @@ name: Keep Lens City Suite Awake
 
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '*/5 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -11,7 +11,7 @@ permissions:
 jobs:
   ping:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - name: Wake Lens City suite
         run: |
@@ -26,29 +26,32 @@ jobs:
             https://mirror-city-suite.onrender.com/api/editions \
             > /dev/null
 
-      - name: Warm active editions
-        continue-on-error: true
+      - name: Warm active editions in parallel
         run: |
-          for url in \
-            https://mirror-city-edition-01.onrender.com/api/health \
-            https://mirror-city-edition-02.onrender.com/api/health \
-            https://mirror-city-edition-03.onrender.com/api/health \
-            https://mirror-city-edition-04.onrender.com/api/health \
-            https://mirror-city-edition-05.onrender.com/api/health \
-            https://mirror-city-edition-06.onrender.com/api/health \
-            https://mirror-city-edition-07.onrender.com/api/health \
-            https://mirror-city-edition-08.onrender.com/api/health \
-            https://mirror-city-edition-09.onrender.com/api/health \
+          urls=(
+            https://mirror-city-edition-01.onrender.com/api/health
+            https://mirror-city-edition-02.onrender.com/api/health
+            https://mirror-city-edition-03.onrender.com/api/health
+            https://mirror-city-edition-04.onrender.com/api/health
+            https://mirror-city-edition-05.onrender.com/api/health
+            https://mirror-city-edition-06.onrender.com/api/health
+            https://mirror-city-edition-07.onrender.com/api/health
+            https://mirror-city-edition-08.onrender.com/api/health
+            https://mirror-city-edition-09.onrender.com/api/health
             https://mirror-city-edition-10.onrender.com/api/health
-          do
-            curl \
-              --fail \
-              --silent \
-              --show-error \
-              --retry 3 \
-              --retry-delay 8 \
-              --retry-all-errors \
-              --max-time 90 \
-              "$url" \
-              > /dev/null || true
+          )
+          for url in "${urls[@]}"; do
+            (
+              curl \
+                --fail \
+                --silent \
+                --show-error \
+                --retry 8 \
+                --retry-delay 8 \
+                --retry-all-errors \
+                --max-time 240 \
+                "$url" \
+                > /dev/null 2>&1 || true
+            ) &
           done
+          wait

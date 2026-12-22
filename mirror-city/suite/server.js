@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { EDITIONS } from '../core/edition-registry.js';
+import { wakeEdition } from './wake.js';
 const root = fileURLToPath(new URL('./public/', import.meta.url));
 const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8' };
 const publicEditions = EDITIONS.map((edition) => ({
@@ -30,6 +31,11 @@ const publicEditions = EDITIONS.map((edition) => ({
                       : null
 }));
 const frameSources = [...new Set(publicEditions.filter((edition) => edition.url).map((edition) => new URL(edition.url).origin))].join(' ');
+const json = (res, status, value, headers = {}) => {
+  const body = JSON.stringify(value);
+  res.writeHead(status, { ...headers, 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'content-length': Buffer.byteLength(body) });
+  res.end(body);
+};
 const server = createServer(async (req, res) => {
   try {
     const url = new URL(req.url, 'http://127.0.0.1');
@@ -38,9 +44,16 @@ const server = createServer(async (req, res) => {
       'Content-Security-Policy': `default-src 'self'; script-src 'self'; style-src 'self'; frame-src ${frameSources}; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'`
     };
     if (url.pathname === '/api/editions') {
-      res.writeHead(200, { ...headers, 'content-type': 'application/json; charset=utf-8' });
-      res.end(JSON.stringify(publicEditions));
-      return;
+      if (req.method !== 'GET') return json(res, 405, { code: 'METHOD' }, headers);
+      return json(res, 200, publicEditions, headers);
+    }
+    if (url.pathname === '/api/wake') {
+      if (req.method !== 'GET') return json(res, 405, { code: 'METHOD' }, headers);
+      const number = Number(url.searchParams.get('number'));
+      const edition = publicEditions.find((item) => item.number === number);
+      if (!edition || edition.status !== 'active') return json(res, 404, { ok: false, code: 'NOT_FOUND' }, headers);
+      const result = await wakeEdition(edition);
+      return json(res, result.ok ? 200 : 503, result, headers);
     }
     const rel = url.pathname === '/' ? 'index.html' : url.pathname.replace(/^\/+/, '');
     const body = await readFile(root + rel);

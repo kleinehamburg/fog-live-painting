@@ -22,7 +22,14 @@
       </aside>
     </header>
     <section id="lens-ring" data-edition-count="10" aria-label="Ten lenses"></section>
-    <section class="screen"><iframe id="edition-frame" title="Selected Lens City edition" referrerpolicy="no-referrer"></iframe></section>
+    <section class="screen" id="screen" aria-busy="true">
+      <iframe id="edition-frame" title="Selected Lens City edition" referrerpolicy="no-referrer"></iframe>
+      <div id="lens-loading" class="lens-loading" role="status" aria-live="polite" hidden>
+        <span class="lens-spinner" aria-hidden="true"></span>
+        <strong id="lens-loading-title">WAKING LENS</strong>
+        <small id="lens-loading-detail">Starting a Render free instance…</small>
+      </div>
+    </section>
     <footer><span>USE ← → TO SWITCH LENSES · CLICK A LENS TO SELECT</span><span>10 ACTIVE · 0 COMING SOON</span></footer>
   </main>
   <script type="module" src="/suite.js"></script>
