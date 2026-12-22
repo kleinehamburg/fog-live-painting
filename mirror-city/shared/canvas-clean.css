@@ -1,0 +1,87 @@
+/* Applied by /shared/shell-chrome.js when a perspective is mounted inside an edition player. */
+html.lens-canvas-only,
+html.lens-canvas-only body {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: #070908 !important;
+}
+html.lens-canvas-only body { display: block !important; }
+html.lens-canvas-only .stage {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  gap: 0 !important;
+  place-content: normal !important;
+}
+html.lens-canvas-only .frame,
+html.lens-canvas-only #world-frame {
+  position: relative !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+  background: #070908 !important;
+}
+html.lens-canvas-only .frame::before,
+html.lens-canvas-only .frame::after,
+html.lens-canvas-only #world-frame::before,
+html.lens-canvas-only #world-frame::after {
+  display: none !important;
+  content: none !important;
+}
+html.lens-canvas-only canvas,
+html.lens-canvas-only #canvas,
+html.lens-canvas-only #world-canvas {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  object-fit: fill !important;
+}
+/* Persistent chrome is now owned by the parent edition shell. */
+html.lens-canvas-only header,
+html.lens-canvas-only .topbar,
+html.lens-canvas-only #main-ui,
+html.lens-canvas-only .actions,
+html.lens-canvas-only .top-actions,
+html.lens-canvas-only .story,
+html.lens-canvas-only #story,
+html.lens-canvas-only .story-strip,
+html.lens-canvas-only #story-strip,
+html.lens-canvas-only .dissolve,
+html.lens-canvas-only #dissolve,
+html.lens-canvas-only .dissolve-button,
+html.lens-canvas-only #dissolve-button,
+html.lens-canvas-only footer,
+html.lens-canvas-only .under-caption,
+html.lens-canvas-only .loading-overlay,
+html.lens-canvas-only #loading-overlay,
+html.lens-canvas-only .toast,
+html.lens-canvas-only #toast,
+html.lens-canvas-only #status-message,
+html.lens-canvas-only .restore-ui,
+html.lens-canvas-only #restore-ui,
+html.lens-canvas-only .tooltip,
+html.lens-canvas-only #tooltip,
+html.lens-canvas-only .controls-hint,
+html.lens-canvas-only #controls-hint {
+  display: none !important;
+}
