@@ -2,6 +2,7 @@ let editions = [];
 let selected = 0;
 let loadToken = 0;
 let readyUrl = '';
+let warmingPromise = null;
 
 const ring = document.querySelector('#lens-ring');
 const frame = document.querySelector('#edition-frame');
@@ -10,9 +11,41 @@ const loading = document.querySelector('#lens-loading');
 const loadingTitle = document.querySelector('#lens-loading-title');
 const loadingDetail = document.querySelector('#lens-loading-detail');
 
+function syncMeta(edition) {
+  document.querySelector('#lens').textContent = `Lens: ${edition.lens}`;
+  document.querySelector('#subject').textContent = `Subject: ${edition.subject}`;
+  document.querySelector('#editionNo').textContent = `EDITION ${String(edition.number).padStart(2, '0')}`;
+  document.querySelector('#editionTitle').textContent = edition.title;
+  document.querySelector('#editionStyle').textContent = edition.status === 'active'
+    ? edition.visualStyle.replaceAll('-', ' ')
+    : 'COMING SOON';
+}
+
+function warmRemainingEditions() {
+  if (warmingPromise) return warmingPromise;
+  const queue = editions.filter((edition) => edition.status === 'active' && edition.number !== 1);
+  warmingPromise = (async () => {
+    const worker = async () => {
+      while (queue.length) {
+        const edition = queue.shift();
+        try { await fetch(`/api/wake?number=${edition.number}`, { cache: 'no-store' }); } catch {}
+      }
+    };
+    await Promise.all(Array.from({ length: Math.min(2, queue.length) }, worker));
+  })();
+  return warmingPromise;
+}
+
 async function init() {
   editions = await (await fetch('/api/editions')).json();
-  select(0);
+  selected = 0;
+  const edition = editions[0];
+  syncMeta(edition);
+  render();
+  const token = ++loadToken;
+  activateEdition(edition, token).finally(() => {
+    setTimeout(warmRemainingEditions, 1500);
+  });
 }
 
 function setLoading(edition, detail, state = 'waking') {
@@ -79,13 +112,7 @@ async function activateEdition(edition, token) {
 function select(index) {
   selected = index;
   const edition = editions[index];
-  document.querySelector('#lens').textContent = `Lens: ${edition.lens}`;
-  document.querySelector('#subject').textContent = `Subject: ${edition.subject}`;
-  document.querySelector('#editionNo').textContent = `EDITION ${String(edition.number).padStart(2, '0')}`;
-  document.querySelector('#editionTitle').textContent = edition.title;
-  document.querySelector('#editionStyle').textContent = edition.status === 'active'
-    ? edition.visualStyle.replaceAll('-', ' ')
-    : 'COMING SOON';
+  syncMeta(edition);
   render();
   if (edition.status !== 'active') {
     loadToken += 1;

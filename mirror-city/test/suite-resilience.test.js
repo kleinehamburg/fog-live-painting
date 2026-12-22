@@ -61,10 +61,14 @@ test('suite provides wake retries, loading state and stronger keep-awake coverag
   const workflow = await readFile(new URL('../../.github/workflows/keep-lens-city-awake.yml', import.meta.url), 'utf8');
   assert.match(server, /url\.pathname === '\/api\/wake'/);
   assert.match(server, /wakeEdition\(edition\)/);
+  assert.match(server, /const wakeInFlight = new Map\(\)/);
   assert.match(suiteJs, /\/api\/wake\?number=/);
   assert.match(suiteJs, /let loadToken = 0/);
   assert.match(suiteJs, /WAKING LENS/);
   assert.match(suiteJs, /NEEDS A RETRY/);
+  assert.match(suiteJs, /warmRemainingEditions/);
+  assert.match(suiteJs, /Math\.min\(2, queue\.length\)/);
+  assert.match(suiteJs, /setTimeout\(warmRemainingEditions, 1500\)/);
   assert.match(html, /id="lens-loading"/);
   assert.match(html, /id="lens-loading-detail"/);
   assert.match(css, /\.lens-loading\{/);

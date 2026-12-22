@@ -31,6 +31,7 @@ const publicEditions = EDITIONS.map((edition) => ({
                       : null
 }));
 const frameSources = [...new Set(publicEditions.filter((edition) => edition.url).map((edition) => new URL(edition.url).origin))].join(' ');
+const wakeInFlight = new Map();
 const json = (res, status, value, headers = {}) => {
   const body = JSON.stringify(value);
   res.writeHead(status, { ...headers, 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'content-length': Buffer.byteLength(body) });
@@ -52,7 +53,13 @@ const server = createServer(async (req, res) => {
       const number = Number(url.searchParams.get('number'));
       const edition = publicEditions.find((item) => item.number === number);
       if (!edition || edition.status !== 'active') return json(res, 404, { ok: false, code: 'NOT_FOUND' }, headers);
-      const result = await wakeEdition(edition);
+      let pending = wakeInFlight.get(number);
+      if (!pending) {
+        pending = wakeEdition(edition).catch((error) => ({ ok: false, number, error: String(error?.message || 'WAKE_FAILED') }));
+        wakeInFlight.set(number, pending);
+        pending.finally(() => { if (wakeInFlight.get(number) === pending) wakeInFlight.delete(number); });
+      }
+      const result = await pending;
       return json(res, result.ok ? 200 : 503, result, headers);
     }
     const rel = url.pathname === '/' ? 'index.html' : url.pathname.replace(/^\/+/, '');
