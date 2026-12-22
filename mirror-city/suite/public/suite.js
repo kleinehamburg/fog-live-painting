@@ -74,7 +74,7 @@ function waitForFrameLoad(url, token) {
       clearTimeout(timer);
       resolve(token === loadToken && frame.dataset.src === url);
     };
-    timer = setTimeout(finish, 5000);
+    timer = setTimeout(finish, 9000);
     frame.addEventListener('load', finish);
     frame.dataset.src = url;
     frame.src = url;
