@@ -2,13 +2,13 @@
   "mode": "live",
   "source": "CNEMC",
   "observedAt": "2026-12-22T23:00:00",
-  "fetchedAt": "2026-12-22T16:01:21.328Z",
-  "meanPm25": 56,
+  "fetchedAt": "2026-12-22T16:08:43.244Z",
+  "meanPm25": 58.5,
   "meanAqi": 91,
   "trend": 9,
-  "spread": 0.6,
+  "spread": 0.67,
   "cityCoverage": 338,
-  "stationCount": 47,
+  "stationCount": 48,
   "stations": [
     {
       "id": "北京市-农展馆",
@@ -41,6 +41,17 @@
       "pm25": 106,
       "pm25_24h": 55,
       "aqi": 142,
+      "observedAt": "2026-12-22T23:00:00"
+    },
+    {
+      "id": "唐山市-友谊北路34号",
+      "city": "唐山市",
+      "name": "友谊北路34号",
+      "lat": 39.636026,
+      "lon": 118.130859,
+      "pm25": 128,
+      "pm25_24h": 105,
+      "aqi": 169,
       "observedAt": "2026-12-22T23:00:00"
     },
     {
